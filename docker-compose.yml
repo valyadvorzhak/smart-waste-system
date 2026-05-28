@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  # 1. Брокер повідомлень (поштове відділення)
+  mqtt-broker:
+    image: eclipse-mosquitto:2
+    container_name: waste-mqtt-broker
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    command: mosquitto -c /mosquitto-no-auth.conf
+    volumes:
+      - ./mosquitto.conf:/mosquitto-no-auth.conf
+
+  # 2. Наш Node.js мікросервіс сповіщень
+  notification-service:
+    build:
+      context: ./notification_service
+    container_name: waste-notification-service
+    depends_on:
+      - mqtt-broker
+
+  # 3. НОВЕ: База даних PostgreSQL для core_service
+  postgres-db:
+    image: postgres:15
+    container_name: waste-postgres-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: root
+      POSTGRES_DB: smartwaste_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+# Це потрібно, щоб дані бази не видалялися при перезапуску ПК
+volumes:
+  postgres_data:

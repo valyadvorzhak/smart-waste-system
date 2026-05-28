@@ -1,0 +1,45 @@
+# =========================
+# 1. Секрети та конфігурації
+# =========================
+.env
+.env.*
+secrets/
+*.pem
+*.key
+
+# =========================
+# 2. Python (AI, Core, Logistics)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+# Віртуальні середовища
+venv/
+.venv/
+env/
+# Логи розпізнавання YOLO (якщо вони генеруються)
+runs/
+
+# =========================
+# 3. Node.js (Notification Service)
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+
+# =========================
+# 4. Docker та База даних
+# =========================
+postgres_data/
+db_data/
+*.log
+
+# =========================
+# 5. Системні файли та IDE
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
