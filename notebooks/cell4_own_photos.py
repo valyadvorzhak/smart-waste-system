@@ -28,6 +28,12 @@ def shot_time(p):
 EXT = ('.jpg', '.jpeg', '.png', '.webp')   # HEIC is not readable by OpenCV: export as JPEG
 data = []   # (path, fraction, item_id)
 for f in FR:
+    # option 1: one subfolder per item (glass/item01/*.jpg) – the item is the subfolder
+    subs = sorted(d for d in glob.glob(f'{PH}/{f}/*') if os.path.isdir(d))
+    for d in subs:
+        for p in sorted(p for p in glob.glob(f'{d}/*') if p.lower().endswith(EXT)):
+            data.append((p, f, f'{f}_{os.path.basename(d)}'))
+    # option 2: photos directly in the class folder – 4 consecutive shots (by EXIF time) form an item
     ps = sorted([p for p in glob.glob(f'{PH}/{f}/*') if p.lower().endswith(EXT)], key=lambda p: (shot_time(p), p))
     item, prev = 0, None
     for k, p in enumerate(ps):
