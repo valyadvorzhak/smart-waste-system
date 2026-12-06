@@ -2,7 +2,7 @@
 
 Each fraction is collected by its own trucks, so the CVRP is solved independently for
 every fraction f over the containers V_f that need service. Three solvers are provided:
-  * nearest_neighbor – greedy baseline used in the coursework;
+  * nearest_neighbor – greedy baseline of the previous system version;
   * savings          – Clarke–Wright savings with 2-opt improvement (no dependencies);
   * ortools          – Google OR-Tools routing with guided local search (if installed).
 """

@@ -56,7 +56,7 @@ def aggregate(frames: Sequence[Iterable[Detection]], tau=0.5, tau_low=0.25, rho=
 
 
 def first_hit(frames: Sequence[Iterable[Detection]], tau=0.5, phi=to_fraction) -> list:
-    """Baseline of the coursework: a fraction is reported if it appears in any frame."""
+    """Baseline (previous system version): a fraction is reported if it appears in any frame."""
     out = set()
     for dets in frames:
         for f, v in frame_scores(dets, phi).items():
