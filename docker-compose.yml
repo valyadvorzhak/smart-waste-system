@@ -1,38 +1,65 @@
-version: '3.8'
-
+# Smart Waste System – diploma version: CV events + sensor digital twin + fraction-aware routing.
+# Run:  docker compose up --build      Dashboard: http://localhost:8000/ui/
 services:
-  # 1. Брокер повідомлень (поштове відділення)
   mqtt-broker:
     image: eclipse-mosquitto:2
     container_name: waste-mqtt-broker
-    ports:
-      - "1883:1883"
-      - "9001:9001"
+    ports: ["1883:1883"]
     command: mosquitto -c /mosquitto-no-auth.conf
-    volumes:
-      - ./mosquitto.conf:/mosquitto-no-auth.conf
+    volumes: ["./mosquitto.conf:/mosquitto-no-auth.conf"]
 
-  # 2. Наш Node.js мікросервіс сповіщень
-  notification-service:
-    build:
-      context: ./notification_service
-    container_name: waste-notification-service
-    depends_on:
-      - mqtt-broker
-
-  # 3. НОВЕ: База даних PostgreSQL для core_service
   postgres-db:
     image: postgres:15
     container_name: waste-postgres-db
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: root
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-root}
       POSTGRES_DB: smartwaste_db
-    ports:
-      - "5432:5432"
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
+    ports: ["5432:5432"]
+    volumes: ["postgres_data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 3s
+      retries: 20
 
-# Це потрібно, щоб дані бази не видалялися при перезапуску ПК
+  core-service:
+    build: {context: ., dockerfile: core_service/Dockerfile}
+    environment:
+      DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD:-root}@postgres-db:5432/smartwaste_db
+      MQTT_HOST: mqtt-broker
+      LOGISTICS_URL: http://logistics-service:8003
+    ports: ["8000:8000"]
+    depends_on:
+      postgres-db: {condition: service_healthy}
+      mqtt-broker: {condition: service_started}
+
+  logistics-service:
+    build: {context: ., dockerfile: logistics_service/Dockerfile}
+    ports: ["8003:8003"]
+
+  ai-service:
+    build: {context: ., dockerfile: ai_service/Dockerfile}
+    environment:
+      CORE_URL: http://core-service:8000
+      MODEL_PATH: models/best.pt
+    ports: ["8002:8002"]
+    depends_on: [core-service]
+
+  sensor-emulator:
+    build: {context: ., dockerfile: sensor_emulator/Dockerfile}
+    environment:
+      MQTT_HOST: mqtt-broker
+      SPEED: "60"            # simulated hours per real minute
+      SENSOR_FAILURE: "0.05"
+    depends_on: [mqtt-broker, core-service]
+
+  notification-service:
+    build: {context: ./notification_service}
+    environment:
+      MQTT_URL: mqtt://mqtt-broker:1883
+      TELEGRAM_TOKEN: ${TELEGRAM_TOKEN:-}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:-}
+    depends_on: [mqtt-broker]
+
 volumes:
   postgres_data:

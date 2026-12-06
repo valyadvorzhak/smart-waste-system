@@ -1,60 +1,63 @@
-from sqlalchemy import Column, Integer, String, Float, ForeignKey, DateTime
-from sqlalchemy.orm import relationship
 from datetime import datetime
+
+from sqlalchemy import JSON, Boolean, Column, DateTime, Float, ForeignKey, Integer, String
+from sqlalchemy.orm import relationship
+
 from database import Base
 
 
-class City(Base):
-    __tablename__ = "cities"
-
-    id = Column(Integer, primary_key=True, index=True)
-    name = Column(String, unique=True, index=True)
-    districts = relationship("District", back_populates="city")
-
-
-class District(Base):
-    __tablename__ = "districts"
-
-    id = Column(Integer, primary_key=True, index=True)
-    name = Column(String, index=True)
-    city_id = Column(Integer, ForeignKey("cities.id"))
-
-    city = relationship("City", back_populates="districts")
-    bins = relationship("Bin", back_populates="district")
+class Site(Base):
+    """Container site (контейнерний майданчик) with an optional camera."""
+    __tablename__ = "sites"
+    id = Column(String, primary_key=True)
+    name = Column(String)
+    lat = Column(Float)
+    lon = Column(Float)
+    camera = Column(Boolean, default=True)
+    containers = relationship("Container", back_populates="site")
+    events = relationship("Event", back_populates="site")
 
 
-class Bin(Base):
-    __tablename__ = "bins"
-
-    id = Column(Integer, primary_key=True, index=True)
-    address = Column(String)
-    latitude = Column(Float, nullable=True)
-    longitude = Column(Float, nullable=True)
-    district_id = Column(Integer, ForeignKey("districts.id"))
-
-    district = relationship("District", back_populates="bins")
-    fill_history = relationship("FillHistory", back_populates="bin")
-    trash_logs = relationship("TrashLog", back_populates="bin")
+class Container(Base):
+    __tablename__ = "containers"
+    id = Column(String, primary_key=True)
+    site_id = Column(String, ForeignKey("sites.id"))
+    fraction = Column(String, index=True)
+    volume_m3 = Column(Float, default=1.1)
+    fill_level = Column(Float, default=0.0)        # last sensor reading 0..1
+    fill_rate = Column(Float, default=0.0)         # estimated share per hour
+    updated_at = Column(DateTime, default=datetime.utcnow)
+    site = relationship("Site", back_populates="containers")
 
 
 class FillHistory(Base):
     __tablename__ = "fill_history"
-
-    id = Column(Integer, primary_key=True, index=True)
-    bin_id = Column(Integer, ForeignKey("bins.id"))
-    fill_level = Column(Integer)
-    timestamp = Column(DateTime, default=datetime.utcnow)
-
-    bin = relationship("Bin", back_populates="fill_history")
+    id = Column(Integer, primary_key=True)
+    container_id = Column(String, ForeignKey("containers.id"), index=True)
+    fill_level = Column(Float)
+    timestamp = Column(DateTime, default=datetime.utcnow, index=True)
 
 
-class TrashLog(Base):
-    __tablename__ = "trash_logs"
-
-    id = Column(Integer, primary_key=True, index=True)
-    bin_id = Column(Integer, ForeignKey("bins.id"))
-    trash_type = Column(String)
+class Event(Base):
+    """CV event produced by temporal aggregation over an episode (not a single frame)."""
+    __tablename__ = "events"
+    id = Column(Integer, primary_key=True)
+    site_id = Column(String, ForeignKey("sites.id"), index=True)
+    type = Column(String)          # contamination | litter | overflow | uncertain
+    fraction = Column(String, nullable=True)
     confidence = Column(Float)
-    timestamp = Column(DateTime, default=datetime.utcnow)
+    support = Column(Float)        # a_f – share of frames supporting the decision
+    n_frames = Column(Integer)
+    details = Column(JSON, default=dict)
+    status = Column(String, default="new")  # new | confirmed | rejected | resolved
+    created_at = Column(DateTime, default=datetime.utcnow, index=True)
+    site = relationship("Site", back_populates="events")
 
-    bin = relationship("Bin", back_populates="trash_logs")
+
+class RoutePlan(Base):
+    __tablename__ = "route_plans"
+    id = Column(Integer, primary_key=True)
+    created_at = Column(DateTime, default=datetime.utcnow)
+    solver = Column(String)
+    total_km = Column(Float)
+    plan = Column(JSON)

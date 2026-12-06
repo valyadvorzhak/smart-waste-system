@@ -1,59 +1,60 @@
+"""Logistics service: fraction-aware CVRP planning (OR-Tools when available, savings+2-opt otherwise)."""
+import os
+
+import uvicorn
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-import math
-import uvicorn
+
+import vrp
 
 app = FastAPI(title="Smart Waste Logistics API")
-
-DEPOT = {"name": "Автопарк", "x": 0, "y": 0}
-BINS_DB = {
-    1: {"type": "plastic", "address": "Вул. Центральна, 15", "x": 2, "y": 5},
-    2: {"type": "paper", "address": "Вул. Шкільна, 8", "x": 8, "y": 1},
-    3: {"type": "glass", "address": "Парк Шевченка", "x": 3, "y": 8},
-    4: {"type": "metal", "address": "Промзона", "x": 9, "y": 9},
-    99: {"type": "mixed", "address": "Невідома локація", "x": 5, "y": 5}
-}
+DEFAULT_DEPOT = (float(os.getenv("DEPOT_LAT", 49.5800)), float(os.getenv("DEPOT_LON", 25.6350)))
 
 
-class RouteRequest(BaseModel):
-    full_bins: list[int]
+class StopIn(BaseModel):
+    id: str
+    lat: float
+    lon: float
+    demand_m3: float
+    fraction: str
 
 
-def calculate_distance(p1, p2):
-    return math.sqrt((p2["x"] - p1["x"]) ** 2 + (p2["y"] - p1["y"]) ** 2)
+class PlanRequest(BaseModel):
+    stops: list[StopIn]
+    depot: tuple[float, float] | None = None
+    capacity_m3: float = 25.0
+    solver: str = "ortools"
 
 
-@app.post("/generate-route")
-async def generate_optimal_route(request: RouteRequest):
-    if not request.full_bins:
-        raise HTTPException(status_code=400, detail="Список порожній")
+@app.get("/health")
+def health():
+    return {"status": "ok", "ortools": vrp.HAS_ORTOOLS}
 
-    target_bins = [dict(BINS_DB[b], id=b) for b in request.full_bins if b in BINS_DB]
 
-    if not target_bins:
-        return {"message": "Баки не знайдені"}
+@app.post("/plan")
+def plan(req: PlanRequest):
+    if not req.stops:
+        raise HTTPException(400, "Немає контейнерів для вивезення")
+    if req.solver not in vrp.SOLVERS:
+        raise HTTPException(400, f"Невідомий розв'язувач {req.solver}")
+    stops = [vrp.Stop(s.id, s.lat, s.lon, s.demand_m3, s.fraction) for s in req.stops]
+    result = vrp.plan(req.depot or DEFAULT_DEPOT, stops, req.capacity_m3, req.solver)
+    return {"depot": req.depot or DEFAULT_DEPOT, "by_fraction": result,
+            "total_km": round(sum(p["km"] for p in result.values()), 2)}
 
-    current = DEPOT
-    route = ["Автопарк"]
-    unvisited = target_bins.copy()
 
-    while unvisited:
-        nearest = min(unvisited, key=lambda b: calculate_distance(current, b))
-        route.append(f"Бак #{nearest['id']} ({nearest['address']})")
-        current = nearest
-        unvisited.remove(nearest)
-
-    route.append("Автопарк")
-
-    types = set(b["type"] for b in target_bins)
-    truck = f"Спецмашина ({list(types)[0]})" if len(types) == 1 else "Універсальний сміттєвоз"
-
-    return {
-        "assigned_truck": truck,
-        "route_steps": route,
-        "estimated_time_minutes": 25  # Приблизний час
-    }
+@app.post("/compare")
+def compare(req: PlanRequest):
+    """Same stops, all available solvers – used on the dashboard to show the gain over the greedy baseline."""
+    out = {}
+    for name in vrp.SOLVERS:
+        if name == "ortools" and not vrp.HAS_ORTOOLS:
+            continue
+        stops = [vrp.Stop(s.id, s.lat, s.lon, s.demand_m3, s.fraction) for s in req.stops]
+        r = vrp.plan(req.depot or DEFAULT_DEPOT, stops, req.capacity_m3, name)
+        out[name] = round(sum(p["km"] for p in r.values()), 2)
+    return out
 
 
 if __name__ == "__main__":
-    uvicorn.run("main:app", host="127.0.0.1", port=8003, reload=True)
+    uvicorn.run("main:app", host="0.0.0.0", port=8003)

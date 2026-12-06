@@ -2,4 +2,5 @@ fastapi
 uvicorn
 sqlalchemy
 psycopg2-binary
-paho-mqtt
+paho-mqtt>=2.0
+requests

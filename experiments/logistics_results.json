@@ -1,0 +1,164 @@
+{
+ "policies": [
+  {
+   "config": "fixed (1,2,3,7)",
+   "km": 1636.274,
+   "km_sd": 51.243,
+   "stops": 1680,
+   "stops_sd": 0.0,
+   "trips": 60.3,
+   "trips_sd": 0.949,
+   "overflow_h": 552,
+   "overflow_h_sd": 235.325,
+   "fill_at_pickup": 0.611,
+   "fill_at_pickup_sd": 0.012
+  },
+  {
+   "config": "fixed (1,1,2,7)",
+   "km": 2152.643,
+   "km_sd": 70.139,
+   "stops": 2220,
+   "stops_sd": 0.0,
+   "trips": 78,
+   "trips_sd": 0.0,
+   "overflow_h": 83.5,
+   "overflow_h_sd": 52.981,
+   "fill_at_pickup": 0.46,
+   "fill_at_pickup_sd": 0.009
+  },
+  {
+   "config": "sensor, no failures",
+   "km": 2008.112,
+   "km_sd": 94.556,
+   "stops": 1937.9,
+   "stops_sd": 40.366,
+   "trips": 76.4,
+   "trips_sd": 2.011,
+   "overflow_h": 17.8,
+   "overflow_h_sd": 12.665,
+   "fill_at_pickup": 0.511,
+   "fill_at_pickup_sd": 0.015
+  },
+  {
+   "config": "sensor, 10% failures",
+   "km": 2000.387,
+   "km_sd": 72.853,
+   "stops": 1739.6,
+   "stops_sd": 59.292,
+   "trips": 76.9,
+   "trips_sd": 2.378,
+   "overflow_h": 6617.2,
+   "overflow_h_sd": 1570.523,
+   "fill_at_pickup": 0.522,
+   "fill_at_pickup_sd": 0.009
+  },
+  {
+   "config": "sensor+cv, 10% failures",
+   "km": 2197.574,
+   "km_sd": 87.031,
+   "stops": 1872.1,
+   "stops_sd": 39.057,
+   "trips": 86.4,
+   "trips_sd": 3.502,
+   "overflow_h": 1917.3,
+   "overflow_h_sd": 514.925,
+   "fill_at_pickup": 0.525,
+   "fill_at_pickup_sd": 0.007
+  }
+ ],
+ "solvers": [
+  {
+   "config": "nearest_neighbor",
+   "km": 2239.289,
+   "km_sd": 131.501,
+   "stops": 1937.9,
+   "stops_sd": 40.366,
+   "trips": 76.4,
+   "trips_sd": 2.011,
+   "overflow_h": 17.8,
+   "overflow_h_sd": 12.665,
+   "fill_at_pickup": 0.511,
+   "fill_at_pickup_sd": 0.015
+  },
+  {
+   "config": "savings",
+   "km": 2008.112,
+   "km_sd": 94.556,
+   "stops": 1937.9,
+   "stops_sd": 40.366,
+   "trips": 76.4,
+   "trips_sd": 2.011,
+   "overflow_h": 17.8,
+   "overflow_h_sd": 12.665,
+   "fill_at_pickup": 0.511,
+   "fill_at_pickup_sd": 0.015
+  }
+ ],
+ "recall": [
+  {
+   "config": "recall=0.0",
+   "km": 2050.666,
+   "km_sd": 96.136,
+   "stops": 1750.7,
+   "stops_sd": 58.27,
+   "trips": 79.9,
+   "trips_sd": 3.573,
+   "overflow_h": 6489.2,
+   "overflow_h_sd": 1585.191,
+   "fill_at_pickup": 0.517,
+   "fill_at_pickup_sd": 0.01
+  },
+  {
+   "config": "recall=0.3",
+   "km": 2157.088,
+   "km_sd": 86.421,
+   "stops": 1835.8,
+   "stops_sd": 51.912,
+   "trips": 84.5,
+   "trips_sd": 4.007,
+   "overflow_h": 3057.3,
+   "overflow_h_sd": 757.098,
+   "fill_at_pickup": 0.525,
+   "fill_at_pickup_sd": 0.007
+  },
+  {
+   "config": "recall=0.5",
+   "km": 2179.547,
+   "km_sd": 107.376,
+   "stops": 1853.5,
+   "stops_sd": 48.854,
+   "trips": 85.8,
+   "trips_sd": 4.614,
+   "overflow_h": 2364.4,
+   "overflow_h_sd": 687.13,
+   "fill_at_pickup": 0.527,
+   "fill_at_pickup_sd": 0.008
+  },
+  {
+   "config": "recall=0.7",
+   "km": 2197.574,
+   "km_sd": 87.031,
+   "stops": 1872.1,
+   "stops_sd": 39.057,
+   "trips": 86.4,
+   "trips_sd": 3.502,
+   "overflow_h": 1917.3,
+   "overflow_h_sd": 514.925,
+   "fill_at_pickup": 0.525,
+   "fill_at_pickup_sd": 0.007
+  },
+  {
+   "config": "recall=0.9",
+   "km": 2226.354,
+   "km_sd": 114.946,
+   "stops": 1890.6,
+   "stops_sd": 39.204,
+   "trips": 87.6,
+   "trips_sd": 4.858,
+   "overflow_h": 1561.9,
+   "overflow_h_sd": 361.179,
+   "fill_at_pickup": 0.525,
+   "fill_at_pickup_sd": 0.008
+  }
+ ]
+}

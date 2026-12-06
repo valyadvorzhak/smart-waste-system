@@ -1,46 +1,25 @@
+// Notification service: forwards alerts from MQTT to Telegram (if configured) and to the log.
 const mqtt = require('mqtt');
 const https = require('https');
 
-const client = mqtt.connect('mqtt://waste-mqtt-broker:1883');
+const BROKER = process.env.MQTT_URL || 'mqtt://waste-mqtt-broker:1883';
 const TOPIC = 'waste/alerts';
+const TELEGRAM_TOKEN = process.env.TELEGRAM_TOKEN || '';   // never commit the token
+const CHAT_ID = process.env.TELEGRAM_CHAT_ID || '';
 
-const TELEGRAM_TOKEN = '8640299509:AAEI-k0Tde4bh0-f8Z4W7H8-ri4Xy0O31Xk';
-const CHAT_ID = '118507752';
-
-function sendTelegramMessage(text) {
-    const url = `https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${encodeURIComponent(text)}`;
-
-    https.get(url, (res) => {
-        if (res.statusCode === 200) {
-            console.log('📱 ✅ Повідомлення успішно доставлено в Telegram!');
-        } else {
-            console.log(`📱 ❌ Помилка Telegram. Статус код: ${res.statusCode}`);
-        }
-    }).on('error', (e) => {
-        console.error('📱 ❌ Помилка мережі:', e);
-    });
+function sendTelegram(text) {
+  if (!TELEGRAM_TOKEN || !CHAT_ID) return;
+  const url = `https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${encodeURIComponent(text)}`;
+  https.get(url, (res) => console.log(res.statusCode === 200 ? '📱 доставлено в Telegram' : `📱 помилка Telegram ${res.statusCode}`))
+       .on('error', (e) => console.error('📱 помилка мережі', e.message));
 }
 
-client.on('connect', () => {
-    console.log('✅ Мікросервіс сповіщень успішно підключено до MQTT Broker!');
-    client.subscribe(TOPIC, (err) => {
-        if (!err) {
-            console.log(`Очікую на повідомлення в топіку: ${TOPIC}`);
-        }
-    });
-});
-
+const client = mqtt.connect(BROKER);
+client.on('connect', () => { console.log('✅ Сповіщення підключено до MQTT'); client.subscribe(TOPIC); });
 client.on('message', (topic, message) => {
-    const alertData = JSON.parse(message.toString());
-
-    console.log('\n=========================================');
-    console.log('🚨 НОВЕ СПОВІЩЕННЯ ВІД PYTHON!');
-    console.log(`Номер баку: ${alertData.bin_id}`);
-    console.log(`Повідомлення: ${alertData.message}`);
-    console.log('Відправляємо повідомлення в Telegram...');
-
-    const telegramText = `🚨 СИГНАЛ ТРИВОГИ!\n\n🗑 Бак №${alertData.bin_id}\n📝 Деталі: ${alertData.message}\n⏰ Час: ${new Date().toLocaleString()}`;
-
-    sendTelegramMessage(telegramText);
-    console.log('=========================================\n');
+  let a;
+  try { a = JSON.parse(message.toString()); } catch (e) { return; }
+  const text = `🚨 ${a.message}\n📍 Майданчик: ${a.site_id ?? a.bin_id ?? '—'}\n⏰ ${new Date().toLocaleString('uk-UA')}`;
+  console.log(text);
+  sendTelegram(text);
 });

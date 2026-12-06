@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Waste – диспетчер</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+  :root { --bg:#f6f7f5; --panel:#fff; --ink:#1d2321; --muted:#68716d; --line:#e2e5e1; --accent:#1f6f4a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; align-items:center; gap:16px; padding:10px 16px; border-bottom:1px solid var(--line); background:var(--panel); }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  header .kpi { margin-left:auto; display:flex; gap:18px; color:var(--muted); }
+  header .kpi b { color:var(--ink); font-size:15px; }
+  main { display:grid; grid-template-columns: 1fr 380px; height: calc(100vh - 49px); }
+  #map { height:100%; }
+  aside { overflow:auto; border-left:1px solid var(--line); background:var(--panel); }
+  section { padding:12px 14px; border-bottom:1px solid var(--line); }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:0 0 8px; }
+  button { font:inherit; padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button:disabled { opacity:.5; cursor:default; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  select, input { font:inherit; padding:5px; border:1px solid var(--line); border-radius:6px; }
+  .ev { padding:8px 0; border-top:1px solid var(--line); }
+  .ev:first-child { border-top:0; }
+  .tag { display:inline-block; padding:1px 7px; border-radius:10px; font-size:12px; background:#eef1ee; }
+  .tag.uncertain { background:#fff3d6; } .tag.litter, .tag.overflow { background:#fde4e1; } .tag.contamination { background:#e9e4fb; }
+  .muted { color:var(--muted); font-size:12px; }
+  .bar { height:6px; background:#eef0ed; border-radius:3px; overflow:hidden; width:120px; }
+  .bar i { display:block; height:100%; }
+  .legend span { display:inline-flex; align-items:center; gap:4px; margin-right:10px; font-size:12px; }
+  .legend i { width:10px; height:10px; border-radius:2px; display:inline-block; }
+  table { width:100%; border-collapse:collapse; font-size:13px; } td { padding:3px 0; }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .err { color:#b3261e; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Smart Waste · диспетчер контейнерних майданчиків</h1>
+  <div class="kpi">
+    <span>майданчиків <b id="k-sites">–</b></span>
+    <span>заповнених ≥ 85% <b id="k-full">–</b></span>
+    <span>відкритих подій <b id="k-ev">–</b></span>
+  </div>
+</header>
+<main>
+  <div id="map"></div>
+  <aside>
+    <section>
+      <h2>Планування вивезення</h2>
+      <div class="row">
+        <label>Розв'язувач
+          <select id="solver">
+            <option value="ortools">OR-Tools (GLS)</option>
+            <option value="savings">Clarke–Wright + 2-opt</option>
+            <option value="nearest_neighbor">Найближчий сусід</option>
+          </select></label>
+        <label>θ <input id="theta" type="number" min="0.5" max="1" step="0.05" value="0.85" style="width:64px"></label>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button class="primary" id="plan">Спланувати маршрути</button>
+        <button id="exec" disabled>Виконати (спорожнити)</button>
+      </div>
+      <div id="plan-out" class="muted" style="margin-top:8px"></div>
+      <div class="legend" id="legend" style="margin-top:8px"></div>
+    </section>
+    <section>
+      <h2>Події комп'ютерного зору</h2>
+      <div id="events" class="muted">завантаження…</div>
+    </section>
+    <section>
+      <h2>Майданчик</h2>
+      <div id="site" class="muted">Оберіть майданчик на мапі</div>
+    </section>
+  </aside>
+</main>
+<script>
+const API = location.origin.includes(':8000') || location.pathname.startsWith('/ui') ? '' : 'http://localhost:8000';
+const COLORS = { other:'#6b6f6c', plastic:'#e0a100', paper:'#2b6cb0', glass:'#2f855a', metal:'#9b2c2c', film:'#b7791f' };
+const NAMES = { other:'змішані', plastic:'пластик', paper:'папір', glass:'скло', metal:'метал', film:'плівка' };
+const TYPES = { litter:'сміття поза контейнером', contamination:'засмічення фракції', overflow:'переповнення', uncertain:'потрібна перевірка' };
+const map = L.map('map').setView([49.5535, 25.5948], 13);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
+const siteLayer = L.layerGroup().addTo(map), routeLayer = L.layerGroup().addTo(map);
+let sites = [], selected = null, lastPlan = null;
+
+document.getElementById('legend').innerHTML = Object.keys(NAMES).filter(k => k !== 'film' && k !== 'metal')
+  .map(k => `<span><i style="background:${COLORS[k]}"></i>${NAMES[k]}</span>`).join('');
+
+const j = (url, opt) => fetch(API + url, opt).then(r => r.ok ? r.json() : r.text().then(t => Promise.reject(t)));
+const pct = x => Math.round(x * 100) + '%';
+const fillColor = x => x >= 0.85 ? '#c53030' : x >= 0.6 ? '#dd6b20' : '#2f855a';
+
+function renderSites() {
+  siteLayer.clearLayers();
+  let full = 0;
+  for (const s of sites) {
+    const mx = Math.max(...s.containers.map(c => c.fill_level));
+    full += s.containers.filter(c => c.fill_level >= 0.85).length;
+    const m = L.circleMarker([s.lat, s.lon], { radius: 8, weight: s.open_events.length ? 3 : 1,
+      color: s.open_events.length ? '#7b1fa2' : '#333', fillColor: fillColor(mx), fillOpacity: .9 });
+    m.bindTooltip(`${s.name} · макс. ${pct(mx)}${s.open_events.length ? ' · подій: ' + s.open_events.length : ''}`);
+    m.on('click', () => { selected = s.id; renderSite(); });
+    siteLayer.addLayer(m);
+  }
+  document.getElementById('k-sites').textContent = sites.length;
+  document.getElementById('k-full').textContent = full;
+  renderSite();
+}
+
+function renderSite() {
+  const s = sites.find(x => x.id === selected);
+  const el = document.getElementById('site');
+  if (!s) return;
+  el.innerHTML = `<b>${s.name}</b> <span class="muted">${s.id}</span><table>` + s.containers.map(c =>
+    `<tr><td>${NAMES[c.fraction] || c.fraction}</td><td><div class="bar"><i style="width:${pct(c.fill_level)};background:${fillColor(c.fill_level)}"></i></div></td>
+     <td class="num">${pct(c.fill_level)}</td></tr>`).join('') + '</table>';
+}
+
+function renderEvents(evs) {
+  const open = evs.filter(e => e.status === 'new' || e.status === 'confirmed');
+  document.getElementById('k-ev').textContent = open.length;
+  const el = document.getElementById('events');
+  if (!evs.length) { el.textContent = 'Подій поки немає. Надішліть відео з майданчика в AI-сервіс (/analyze-episode).'; return; }
+  el.innerHTML = evs.slice(0, 20).map(e => `<div class="ev">
+    <span class="tag ${e.type}">${TYPES[e.type] || e.type}</span> ${e.fraction ? NAMES[e.fraction] || e.fraction : ''}
+    <div class="muted">${e.site_id} · ${new Date(e.created_at + 'Z').toLocaleString('uk-UA')} · підтримка ${pct(e.support || 0)} з ${e.n_frames} кадрів · ${e.status}</div>
+    ${e.status === 'new' ? `<div class="row" style="margin-top:4px"><button data-id="${e.id}" data-s="confirmed">Підтвердити</button>
+      <button data-id="${e.id}" data-s="rejected">Відхилити</button></div>` : ''}</div>`).join('');
+  el.querySelectorAll('button[data-id]').forEach(b => b.onclick = () =>
+    j(`/api/events/${b.dataset.id}`, { method:'PATCH', headers:{'Content-Type':'application/json'}, body: JSON.stringify({status:b.dataset.s}) }).then(refresh));
+}
+
+function renderPlan(p) {
+  routeLayer.clearLayers();
+  const out = document.getElementById('plan-out');
+  if (!p || !p.by_fraction || !Object.keys(p.by_fraction).length) { out.textContent = p && p.message ? p.message : ''; return; }
+  for (const [f, r] of Object.entries(p.by_fraction))
+    for (const line of r.polylines) routeLayer.addLayer(L.polyline(line, { color: COLORS[f] || '#000', weight: 4, opacity: .8 }));
+  L.marker(p.depot).bindTooltip('Автопарк').addTo(routeLayer);
+  out.innerHTML = `Разом <b>${p.total_km} км</b>, ` + Object.entries(p.by_fraction).map(([f, r]) =>
+    `${NAMES[f] || f}: ${r.trips.length} рейс(и), ${r.trips.flat().length} конт., ${r.km} км`).join('; ');
+}
+
+async function refresh() {
+  try {
+    [sites] = await Promise.all([j('/api/sites')]);
+    renderSites();
+    renderEvents(await j('/api/events'));
+  } catch (e) { document.getElementById('events').innerHTML = `<span class="err">Core API недоступний: ${e}</span>`; }
+}
+
+document.getElementById('plan').onclick = async () => {
+  const b = document.getElementById('plan'); b.disabled = true;
+  try {
+    lastPlan = await j('/api/routes/plan', { method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ solver: document.getElementById('solver').value, theta: +document.getElementById('theta').value }) });
+    renderPlan(lastPlan);
+    document.getElementById('exec').disabled = !lastPlan.id;
+  } catch (e) { document.getElementById('plan-out').innerHTML = `<span class="err">${e}</span>`; }
+  b.disabled = false;
+};
+document.getElementById('exec').onclick = async () => {
+  if (!lastPlan || !lastPlan.id) return;
+  const r = await j(`/api/routes/${lastPlan.id}/execute`, { method:'POST' });
+  document.getElementById('plan-out').textContent = `Спорожнено контейнерів: ${r.emptied}`;
+  document.getElementById('exec').disabled = true; routeLayer.clearLayers(); refresh();
+};
+refresh();
+setInterval(refresh, 5000);
+</script>
+</body>
+</html>
