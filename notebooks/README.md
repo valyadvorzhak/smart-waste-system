@@ -11,3 +11,4 @@
 Результати зберігаються на Google Drive у `Dyplom/` (`experiments.jsonl`, `runs/`, `eval/`, `mlflow/mlflow.db`).
 | `cell7_tiling.py` | обробка зображень фрагментами (sliced inference), вибір на валідації |
 | `cell8_segmentation.py` | YOLOv8n-seg на масках TACO проти FastSAM / MobileSAM, частка площі засміченості |
+| `cell9_size_scope.py` | якість у межах області застосування (середні/великі об’єкти, без фракції «інше») |
