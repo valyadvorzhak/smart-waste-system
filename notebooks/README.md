@@ -9,3 +9,5 @@
 | `cell5_events_extra.py` | порівняння правил за однакової повноти, стійкість хибних спрацювань, журнал MLflow |
 
 Результати зберігаються на Google Drive у `Dyplom/` (`experiments.jsonl`, `runs/`, `eval/`, `mlflow/mlflow.db`).
+| `cell7_tiling.py` | обробка зображень фрагментами (sliced inference), вибір на валідації |
+| `cell8_segmentation.py` | YOLOv8n-seg на масках TACO проти FastSAM / MobileSAM, частка площі засміченості |
