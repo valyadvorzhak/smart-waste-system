@@ -2,8 +2,8 @@
  "policies": [
   {
    "config": "fixed (1,2,3,7)",
-   "km": 1636.274,
-   "km_sd": 51.243,
+   "km": 2290.449,
+   "km_sd": 52.324,
    "stops": 1680,
    "stops_sd": 0.0,
    "trips": 60.3,
@@ -15,8 +15,8 @@
   },
   {
    "config": "fixed (1,1,2,7)",
-   "km": 2152.643,
-   "km_sd": 70.139,
+   "km": 3020.96,
+   "km_sd": 67.778,
    "stops": 2220,
    "stops_sd": 0.0,
    "trips": 78,
@@ -28,8 +28,8 @@
   },
   {
    "config": "sensor, no failures",
-   "km": 2008.112,
-   "km_sd": 94.556,
+   "km": 2928.4,
+   "km_sd": 59.664,
    "stops": 1937.9,
    "stops_sd": 40.366,
    "trips": 76.4,
@@ -41,8 +41,8 @@
   },
   {
    "config": "sensor, 10% failures",
-   "km": 2000.387,
-   "km_sd": 72.853,
+   "km": 2927.707,
+   "km_sd": 51.817,
    "stops": 1739.6,
    "stops_sd": 59.292,
    "trips": 76.9,
@@ -54,8 +54,8 @@
   },
   {
    "config": "sensor+cv, 10% failures",
-   "km": 2197.574,
-   "km_sd": 87.031,
+   "km": 3203.154,
+   "km_sd": 86.508,
    "stops": 1872.1,
    "stops_sd": 39.057,
    "trips": 86.4,
@@ -69,8 +69,8 @@
  "solvers": [
   {
    "config": "nearest_neighbor",
-   "km": 2239.289,
-   "km_sd": 131.501,
+   "km": 3156.132,
+   "km_sd": 131.132,
    "stops": 1937.9,
    "stops_sd": 40.366,
    "trips": 76.4,
@@ -82,12 +82,25 @@
   },
   {
    "config": "savings",
-   "km": 2008.112,
-   "km_sd": 94.556,
+   "km": 2928.4,
+   "km_sd": 59.664,
    "stops": 1937.9,
    "stops_sd": 40.366,
    "trips": 76.4,
    "trips_sd": 2.011,
+   "overflow_h": 17.8,
+   "overflow_h_sd": 12.665,
+   "fill_at_pickup": 0.511,
+   "fill_at_pickup_sd": 0.015
+  },
+  {
+   "config": "ortools",
+   "km": 2888.71,
+   "km_sd": 60.644,
+   "stops": 1937.9,
+   "stops_sd": 40.366,
+   "trips": 76.2,
+   "trips_sd": 1.932,
    "overflow_h": 17.8,
    "overflow_h_sd": 12.665,
    "fill_at_pickup": 0.511,
@@ -97,8 +110,8 @@
  "recall": [
   {
    "config": "recall=0.0",
-   "km": 2050.666,
-   "km_sd": 96.136,
+   "km": 2999.226,
+   "km_sd": 90.316,
    "stops": 1750.7,
    "stops_sd": 58.27,
    "trips": 79.9,
@@ -110,8 +123,8 @@
   },
   {
    "config": "recall=0.3",
-   "km": 2157.088,
-   "km_sd": 86.421,
+   "km": 3144.762,
+   "km_sd": 111.393,
    "stops": 1835.8,
    "stops_sd": 51.912,
    "trips": 84.5,
@@ -123,8 +136,8 @@
   },
   {
    "config": "recall=0.5",
-   "km": 2179.547,
-   "km_sd": 107.376,
+   "km": 3170.773,
+   "km_sd": 120.914,
    "stops": 1853.5,
    "stops_sd": 48.854,
    "trips": 85.8,
@@ -136,8 +149,8 @@
   },
   {
    "config": "recall=0.7",
-   "km": 2197.574,
-   "km_sd": 87.031,
+   "km": 3203.154,
+   "km_sd": 86.508,
    "stops": 1872.1,
    "stops_sd": 39.057,
    "trips": 86.4,
@@ -149,8 +162,8 @@
   },
   {
    "config": "recall=0.9",
-   "km": 2226.354,
-   "km_sd": 114.946,
+   "km": 3245.865,
+   "km_sd": 133.711,
    "stops": 1890.6,
    "stops_sd": 39.204,
    "trips": 87.6,
