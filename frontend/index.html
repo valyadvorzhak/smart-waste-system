@@ -83,7 +83,7 @@ const API = location.origin.includes(':8000') || location.pathname.startsWith('/
 const COLORS = { other:'#6b6f6c', plastic:'#e0a100', paper:'#2b6cb0', glass:'#2f855a', metal:'#9b2c2c', film:'#b7791f' };
 const NAMES = { other:'змішані', plastic:'пластик', paper:'папір', glass:'скло', metal:'метал', film:'плівка' };
 const TYPES = { litter:'сміття поза контейнером', contamination:'засмічення фракції', overflow:'переповнення', uncertain:'потрібна перевірка' };
-const map = L.map('map').setView([49.5535, 25.5948], 13);
+const map = L.map('map').setView([48.288, 25.94], 13);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
 const siteLayer = L.layerGroup().addTo(map), routeLayer = L.layerGroup().addTo(map);
 let sites = [], selected = null, lastPlan = null;

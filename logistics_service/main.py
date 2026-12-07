@@ -8,7 +8,7 @@ from pydantic import BaseModel
 import vrp
 
 app = FastAPI(title="Smart Waste Logistics API")
-DEFAULT_DEPOT = (float(os.getenv("DEPOT_LAT", 49.5800)), float(os.getenv("DEPOT_LON", 25.6350)))
+DEFAULT_DEPOT = (float(os.getenv("DEPOT_LAT", 48.3225)), float(os.getenv("DEPOT_LON", 25.9515)))
 
 
 class StopIn(BaseModel):

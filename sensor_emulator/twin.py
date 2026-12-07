@@ -9,8 +9,19 @@ import math
 import random
 from dataclasses import dataclass, field
 
-CENTER = (49.5535, 25.5948)  # Ternopil
-DEPOT = (49.5800, 25.6350)   # vehicle depot (north-east industrial zone)
+CITY = "Чернівці"
+CENTER = (48.2918, 25.9345)  # Chernivtsi, Old Town
+DEPOT = (48.3225, 25.9515)   # vehicle depot (industrial zone on Khotynska St., north bank of the Prut)
+# Residential districts used to place container sites (approximate centres; sites are spread
+# within SITE_RADIUS_KM of a district centre so that none falls into the river, parks or the airfield).
+DISTRICTS = {
+    "Центр": (48.2918, 25.9345), "Університет": (48.2945, 25.9285), "Руська": (48.2880, 25.9550),
+    "Калічанка": (48.2970, 25.9660), "Проспект Незалежності": (48.2740, 25.9420),
+    "Південний масив": (48.2620, 25.9530), "Південний масив (захід)": (48.2650, 25.9380),
+    "Гравітон": (48.2810, 25.9850), "Клокучка": (48.3030, 25.9040), "Роша": (48.2930, 25.8930),
+    "Стинка": (48.2770, 25.9020), "Буковинська": (48.2690, 25.9290), "Садгора": (48.3375, 25.9720),
+}
+SITE_RADIUS_KM = 0.3
 
 # fraction -> (container volume m3, daily fill range as share of volume)
 FRACTION_SPEC = {
@@ -68,11 +79,13 @@ class City:
 def make_city(n_sites=30, seed=0, sensor_failure=0.0):
     rng = random.Random(seed)
     cs = []
+    names = list(DISTRICTS)
     for s in range(n_sites):
-        r = 2.2 * math.sqrt(rng.random())  # km from the centre
+        c_lat, c_lon = DISTRICTS[names[s % len(names)]]
+        r = SITE_RADIUS_KM * math.sqrt(rng.random())  # km from the district centre
         a = rng.random() * 2 * math.pi
-        lat = CENTER[0] + r * math.cos(a) / 111.0
-        lon = CENTER[1] + r * math.sin(a) / (111.0 * math.cos(math.radians(CENTER[0])))
+        lat = c_lat + r * math.cos(a) / 111.0
+        lon = c_lon + r * math.sin(a) / (111.0 * math.cos(math.radians(c_lat)))
         density = rng.uniform(0.7, 1.4)  # residential density of the district
         for f, (vol, (lo, hi)) in FRACTION_SPEC.items():
             daily = rng.uniform(lo, hi) * density
@@ -84,3 +97,24 @@ def make_city(n_sites=30, seed=0, sensor_failure=0.0):
                 c.stuck_value = rng.uniform(0.1, 0.4)
             cs.append(c)
     return City(cs, rng=rng)
+
+
+def export_sites(path, n_sites=30, seed=0):
+    """Write the twin's sites (seed 0) to data/sites.json used by core_service and the emulator."""
+    import json
+    city = make_city(n_sites=n_sites, seed=seed)
+    sites = {}
+    for c in city.containers:
+        st = sites.setdefault(c.site_id, {"id": c.site_id, "name": f"Майданчик {c.site_id[1:]}",
+                                          "lat": round(c.lat, 6), "lon": round(c.lon, 6),
+                                          "camera": True, "containers": []})
+        st["containers"].append({"id": c.id, "fraction": c.fraction, "volume_m3": c.volume_m3,
+                                 "rate_per_h": round(c.rate, 5), "initial_fill": round(c.x, 3)})
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"city": CITY, "depot": {"lat": DEPOT[0], "lon": DEPOT[1]}, "sites": list(sites.values())},
+                  f, ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    import os
+    export_sites(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "sites.json"))
