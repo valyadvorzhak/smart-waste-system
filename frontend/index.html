@@ -82,14 +82,16 @@
 const API = location.origin.includes(':8000') || location.pathname.startsWith('/ui') ? '' : 'http://localhost:8000';
 const COLORS = { other:'#6b6f6c', plastic:'#e0a100', paper:'#2b6cb0', glass:'#2f855a', metal:'#9b2c2c', film:'#b7791f' };
 const NAMES = { other:'змішані', plastic:'пластик', paper:'папір', glass:'скло', metal:'метал', film:'плівка' };
+// containers: metal cans and film go to the plastic container (common practice in Ukrainian cities)
+const CNAMES = { other:'змішані', plastic:'пластик і метал', paper:'папір', glass:'скло' };
 const TYPES = { litter:'сміття поза контейнером', contamination:'засмічення фракції', overflow:'переповнення', uncertain:'потрібна перевірка' };
 const map = L.map('map').setView([48.288, 25.94], 13);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
 const siteLayer = L.layerGroup().addTo(map), routeLayer = L.layerGroup().addTo(map);
 let sites = [], selected = null, lastPlan = null;
 
-document.getElementById('legend').innerHTML = Object.keys(NAMES).filter(k => k !== 'film' && k !== 'metal')
-  .map(k => `<span><i style="background:${COLORS[k]}"></i>${NAMES[k]}</span>`).join('');
+document.getElementById('legend').innerHTML = Object.keys(CNAMES)
+  .map(k => `<span><i style="background:${COLORS[k]}"></i>${CNAMES[k]}</span>`).join('');
 
 const j = (url, opt) => fetch(API + url, opt).then(r => r.ok ? r.json() : r.text().then(t => Promise.reject(t)));
 const pct = x => Math.round(x * 100) + '%';
@@ -117,7 +119,7 @@ function renderSite() {
   const el = document.getElementById('site');
   if (!s) return;
   el.innerHTML = `<b>${s.name}</b> <span class="muted">${s.id}</span><table>` + s.containers.map(c =>
-    `<tr><td>${NAMES[c.fraction] || c.fraction}</td><td><div class="bar"><i style="width:${pct(c.fill_level)};background:${fillColor(c.fill_level)}"></i></div></td>
+    `<tr><td>${CNAMES[c.fraction] || c.fraction}</td><td><div class="bar"><i style="width:${pct(c.fill_level)};background:${fillColor(c.fill_level)}"></i></div></td>
      <td class="num">${pct(c.fill_level)}</td></tr>`).join('') + '</table>';
 }
 
@@ -143,7 +145,7 @@ function renderPlan(p) {
     for (const line of r.polylines) routeLayer.addLayer(L.polyline(line, { color: COLORS[f] || '#000', weight: 4, opacity: .8 }));
   L.marker(p.depot).bindTooltip('Автопарк').addTo(routeLayer);
   out.innerHTML = `Разом <b>${p.total_km} км</b>, ` + Object.entries(p.by_fraction).map(([f, r]) =>
-    `${NAMES[f] || f}: ${r.trips.length} рейс(и), ${r.trips.flat().length} конт., ${r.km} км`).join('; ');
+    `${CNAMES[f] || f}: ${r.trips.length} рейс(и), ${r.trips.flat().length} конт., ${r.km} км`).join('; ');
 }
 
 async function refresh() {

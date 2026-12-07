@@ -15,7 +15,7 @@ from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from ultralytics import YOLO
 
 from aggregation import aggregate, first_hit
-from waste_fractions import to_fraction
+from waste_fractions import container_of, to_fraction
 
 MODEL_PATH = os.getenv("MODEL_PATH", "models/best.pt")
 CORE_URL = os.getenv("CORE_URL", "http://127.0.0.1:8000")
@@ -112,8 +112,8 @@ async def analyze_episode(files: list[UploadFile] = File(...), site_id: str = Fo
     if res.uncertain:
         events.append({"type": "uncertain", "fraction": None, "confidence": 0.0, "support": 0.0})
     for f in res.accepted:
-        if expected_fraction and f == expected_fraction:
-            continue
+        if expected_fraction and container_of(f) == container_of(expected_fraction):
+            continue  # e.g. a can in the "plastic and metal" container is not contamination
         events.append({"type": "contamination" if expected_fraction else "litter", "fraction": f,
                        "confidence": res.confidence[f], "support": res.support[f]})
     sent = []
