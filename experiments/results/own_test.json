@@ -1,0 +1,611 @@
+{
+ "ultralytics": "8.4.230",
+ "A_criterion": {
+  "E01": {
+   "mAP50": 0.1442,
+   "ci95": [
+    0.1038,
+    0.2046
+   ]
+  },
+  "E07": {
+   "mAP50": 0.1273,
+   "ci95": [
+    0.0977,
+    0.184
+   ]
+  },
+  "E10": {
+   "mAP50": 0.2193,
+   "ci95": [
+    0.1671,
+    0.3114
+   ]
+  },
+  "E07_minus_E01": {
+   "diff": -0.0169,
+   "ci95": [
+    -0.046,
+    0.0146
+   ],
+   "criterion_met": false
+  },
+  "E10_minus_E01": {
+   "diff": 0.0751,
+   "ci95": [
+    0.0315,
+    0.14
+   ],
+   "criterion_met": true
+  }
+ },
+ "B_inventory": {
+  "plastic": {
+   "photos": 123,
+   "items": 14
+  },
+  "film": {
+   "photos": 45,
+   "items": 8
+  },
+  "paper": {
+   "photos": 115,
+   "items": 14
+  },
+  "glass": {
+   "photos": 93,
+   "items": 13
+  },
+  "metal": {
+   "photos": 106,
+   "items": 9
+  },
+  "other": {
+   "photos": 13,
+   "items": 2
+  }
+ },
+ "B_photos": {
+  "E01": {
+   "photo_acc": 0.473,
+   "ci95_items": [
+    0.379,
+    0.556
+   ],
+   "found_rate": 0.931,
+   "per_fraction": {
+    "plastic": {
+     "acc": 0.732,
+     "items": 14
+    },
+    "film": {
+     "acc": 0.778,
+     "items": 8
+    },
+    "paper": {
+     "acc": 0.583,
+     "items": 14
+    },
+    "glass": {
+     "acc": 0.0,
+     "items": 13
+    },
+    "metal": {
+     "acc": 0.396,
+     "items": 9
+    },
+    "other": {
+     "acc": 0.0,
+     "items": 2
+    }
+   },
+   "item_majority_acc": 0.567,
+   "cm": {
+    "labels": [
+     "plastic",
+     "film",
+     "paper",
+     "glass",
+     "metal",
+     "other",
+     "none"
+    ],
+    "rows": [
+     "plastic",
+     "film",
+     "paper",
+     "glass",
+     "metal",
+     "other"
+    ],
+    "cm": [
+     [
+      90,
+      19,
+      4,
+      0,
+      6,
+      0,
+      4
+     ],
+     [
+      2,
+      35,
+      1,
+      0,
+      4,
+      0,
+      3
+     ],
+     [
+      12,
+      20,
+      67,
+      0,
+      0,
+      0,
+      16
+     ],
+     [
+      43,
+      16,
+      4,
+      0,
+      22,
+      0,
+      8
+     ],
+     [
+      43,
+      9,
+      9,
+      0,
+      42,
+      0,
+      3
+     ],
+     [
+      4,
+      2,
+      1,
+      0,
+      6,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "E07": {
+   "photo_acc": 0.392,
+   "ci95_items": [
+    0.314,
+    0.473
+   ],
+   "found_rate": 0.919,
+   "per_fraction": {
+    "plastic": {
+     "acc": 0.512,
+     "items": 14
+    },
+    "film": {
+     "acc": 0.8,
+     "items": 8
+    },
+    "paper": {
+     "acc": 0.496,
+     "items": 14
+    },
+    "glass": {
+     "acc": 0.043,
+     "items": 13
+    },
+    "metal": {
+     "acc": 0.321,
+     "items": 9
+    },
+    "other": {
+     "acc": 0.0,
+     "items": 2
+    }
+   },
+   "item_majority_acc": 0.45,
+   "cm": {
+    "labels": [
+     "plastic",
+     "film",
+     "paper",
+     "glass",
+     "metal",
+     "other",
+     "none"
+    ],
+    "rows": [
+     "plastic",
+     "film",
+     "paper",
+     "glass",
+     "metal",
+     "other"
+    ],
+    "cm": [
+     [
+      63,
+      31,
+      4,
+      1,
+      18,
+      0,
+      6
+     ],
+     [
+      6,
+      36,
+      0,
+      0,
+      2,
+      0,
+      1
+     ],
+     [
+      5,
+      35,
+      57,
+      0,
+      1,
+      0,
+      17
+     ],
+     [
+      52,
+      9,
+      5,
+      4,
+      12,
+      0,
+      11
+     ],
+     [
+      50,
+      10,
+      8,
+      0,
+      34,
+      1,
+      3
+     ],
+     [
+      2,
+      0,
+      5,
+      1,
+      3,
+      0,
+      2
+     ]
+    ]
+   }
+  },
+  "E10": {
+   "photo_acc": 0.446,
+   "ci95_items": [
+    0.347,
+    0.552
+   ],
+   "found_rate": 0.998,
+   "per_fraction": {
+    "plastic": {
+     "acc": 0.65,
+     "items": 14
+    },
+    "film": {
+     "acc": 0.956,
+     "items": 8
+    },
+    "paper": {
+     "acc": 0.748,
+     "items": 14
+    },
+    "glass": {
+     "acc": 0.0,
+     "items": 13
+    },
+    "metal": {
+     "acc": 0.113,
+     "items": 9
+    },
+    "other": {
+     "acc": 0.0,
+     "items": 2
+    }
+   },
+   "item_majority_acc": 0.517,
+   "cm": {
+    "labels": [
+     "plastic",
+     "film",
+     "paper",
+     "glass",
+     "metal",
+     "other",
+     "none"
+    ],
+    "rows": [
+     "plastic",
+     "film",
+     "paper",
+     "glass",
+     "metal",
+     "other"
+    ],
+    "cm": [
+     [
+      80,
+      39,
+      3,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      43,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      16,
+      12,
+      86,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      55,
+      22,
+      9,
+      0,
+      5,
+      1,
+      1
+     ],
+     [
+      75,
+      11,
+      8,
+      0,
+      12,
+      0,
+      0
+     ],
+     [
+      6,
+      2,
+      3,
+      0,
+      2,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "episodes_E07": {
+   "single": {
+    "correct": 9,
+    "wrong": 49,
+    "abstain": 0,
+    "nothing": 2
+   },
+   "first_hit": {
+    "correct": 0,
+    "wrong": 59,
+    "abstain": 0,
+    "nothing": 1
+   },
+   "k_of_n": {
+    "correct": 3,
+    "wrong": 2,
+    "abstain": 52,
+    "nothing": 3
+   }
+  },
+  "S3A": {
+   "acc": 0.291,
+   "ci95_items": [
+    0.175,
+    0.417
+   ],
+   "criterion_0.70_met": false,
+   "per_fraction": {
+    "plastic": 0.016,
+    "paper": 1.0,
+    "glass": 0.043,
+    "metal": 0.094,
+    "other": 0.0
+   },
+   "film_predicted_as": {
+    "plastic": 1,
+    "paper": 39,
+    "glass": 0,
+    "metal": 1,
+    "other": 4
+   }
+  }
+ },
+ "C_videos": {
+  "per_video": {
+   "VID_20261207_165808.mp4": {
+    "label": "plastic/12",
+    "frames": 17,
+    "duration_s": 3.3,
+    "frames_with_detection": 12,
+    "frame_top1_correct": 1,
+    "first_hit": "wrong",
+    "k_of_n": "abstain"
+   },
+   "VID_20261207_165824.mp4": {
+    "label": "plastic/12",
+    "frames": 24,
+    "duration_s": 4.7,
+    "frames_with_detection": 9,
+    "frame_top1_correct": 4,
+    "first_hit": "wrong",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_165854.mp4": {
+    "label": "plastic/13",
+    "frames": 117,
+    "duration_s": 23.0,
+    "frames_with_detection": 69,
+    "frame_top1_correct": 0,
+    "first_hit": "wrong",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_165942.mp4": {
+    "label": "metal/02",
+    "frames": 56,
+    "duration_s": 11.0,
+    "frames_with_detection": 17,
+    "frame_top1_correct": 2,
+    "first_hit": "wrong",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170006.mp4": {
+    "label": "metal/02",
+    "frames": 100,
+    "duration_s": 19.7,
+    "frames_with_detection": 41,
+    "frame_top1_correct": 13,
+    "first_hit": "wrong",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170226.mp4": {
+    "label": "glass/06",
+    "frames": 23,
+    "duration_s": 4.5,
+    "frames_with_detection": 0,
+    "frame_top1_correct": 0,
+    "first_hit": "nothing",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170244.mp4": {
+    "label": "glass/06",
+    "frames": 45,
+    "duration_s": 8.9,
+    "frames_with_detection": 37,
+    "frame_top1_correct": 0,
+    "first_hit": "wrong",
+    "k_of_n": "abstain"
+   },
+   "VID_20261207_170344.mp4": {
+    "label": "other/02",
+    "frames": 32,
+    "duration_s": 6.7,
+    "frames_with_detection": 14,
+    "frame_top1_correct": 0,
+    "first_hit": "wrong",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170403.mp4": {
+    "label": "metal/03",
+    "frames": 33,
+    "duration_s": 6.5,
+    "frames_with_detection": 2,
+    "frame_top1_correct": 0,
+    "first_hit": "wrong",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170421.mp4": {
+    "label": "metal/03",
+    "frames": 25,
+    "duration_s": 4.8,
+    "frames_with_detection": 19,
+    "frame_top1_correct": 1,
+    "first_hit": "wrong",
+    "k_of_n": "abstain"
+   },
+   "VID_20261207_170508.mp4": {
+    "label": "metal/05",
+    "frames": 25,
+    "duration_s": 4.9,
+    "frames_with_detection": 20,
+    "frame_top1_correct": 0,
+    "first_hit": "wrong",
+    "k_of_n": "abstain"
+   },
+   "VID_20261207_170540.mp4": {
+    "label": "paper/02",
+    "frames": 24,
+    "duration_s": 4.7,
+    "frames_with_detection": 8,
+    "frame_top1_correct": 7,
+    "first_hit": "wrong",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170556.mp4": {
+    "label": "paper/02",
+    "frames": 14,
+    "duration_s": 2.7,
+    "frames_with_detection": 4,
+    "frame_top1_correct": 4,
+    "first_hit": "correct",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170605.mp4": {
+    "label": "paper/01",
+    "frames": 40,
+    "duration_s": 7.9,
+    "frames_with_detection": 4,
+    "frame_top1_correct": 4,
+    "first_hit": "correct",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170626.mp4": {
+    "label": "paper/01",
+    "frames": 14,
+    "duration_s": 2.7,
+    "frames_with_detection": 0,
+    "frame_top1_correct": 0,
+    "first_hit": "nothing",
+    "k_of_n": "nothing"
+   },
+   "VID_20261207_170741.mp4": {
+    "label": "paper/02",
+    "frames": 39,
+    "duration_s": 7.7,
+    "frames_with_detection": 1,
+    "frame_top1_correct": 1,
+    "first_hit": "correct",
+    "k_of_n": "nothing"
+   }
+  },
+  "summary": {
+   "first_hit": {
+    "correct": 3,
+    "wrong": 11,
+    "abstain": 0,
+    "nothing": 2
+   },
+   "k_of_n": {
+    "correct": 0,
+    "wrong": 0,
+    "abstain": 4,
+    "nothing": 12
+   }
+  },
+  "n_labelled": 16
+ },
+ "D_gpu_ms_median": {
+  "E01": 52.9,
+  "E07": 73.4,
+  "E10": 82.8
+ },
+ "D_gpu": "Tesla T4"
+}

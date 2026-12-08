@@ -1,0 +1,12895 @@
+{
+ "summary": {
+  "E10": {
+   "photos": 495,
+   "correct_all_photos": 0.422,
+   "gallery": [
+    {
+     "photo": "plastic/09/1796685703150.jpg",
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "photo": "film/02/1796753591858.jpg",
+     "truth": "film",
+     "pred": "film",
+     "ok": true
+    },
+    {
+     "photo": "paper/12/1796752669834.jpg",
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "photo": "metal/06/1796754710013.jpg",
+     "truth": "metal",
+     "pred": "metal",
+     "ok": true
+    },
+    {
+     "photo": "plastic/04/1796682117972.jpg",
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "photo": "film/01/1796682022386.jpg",
+     "truth": "film",
+     "pred": "film",
+     "ok": true
+    },
+    {
+     "photo": "paper/11/1796752594899.jpg",
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "photo": "metal/02/1796684474247.jpg",
+     "truth": "metal",
+     "pred": "metal",
+     "ok": true
+    },
+    {
+     "photo": "plastic/11/1796686018945.jpg",
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "photo": "film/03/1796753927611.jpg",
+     "truth": "film",
+     "pred": "film",
+     "ok": true
+    },
+    {
+     "photo": "paper/01/1796686630314.jpg",
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "photo": "metal/05/1796685622241.jpg",
+     "truth": "metal",
+     "pred": "metal",
+     "ok": true
+    },
+    {
+     "photo": "plastic/02/1796681522869 (1).jpg",
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "photo": "plastic/07/1796684773585.jpg",
+     "truth": "plastic",
+     "pred": "film",
+     "ok": false
+    },
+    {
+     "photo": "film/08/1796754595449.jpg",
+     "truth": "film",
+     "pred": "plastic",
+     "ok": false
+    },
+    {
+     "photo": "paper/05/1796722040315.jpg",
+     "truth": "paper",
+     "pred": "plastic",
+     "ok": false
+    }
+   ]
+  },
+  "E07": {
+   "photos": 495,
+   "correct_all_photos": 0.39,
+   "gallery": [
+    {
+     "photo": "plastic/08/1796685108575.jpg",
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "photo": "film/02/1796753591845.jpg",
+     "truth": "film",
+     "pred": "film",
+     "ok": true
+    },
+    {
+     "photo": "paper/06/1796722151184.jpg",
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "photo": "glass/02/1796549342345.jpg",
+     "truth": "glass",
+     "pred": "glass",
+     "ok": true
+    },
+    {
+     "photo": "metal/07/1796754778950.jpg",
+     "truth": "metal",
+     "pred": "metal",
+     "ok": true
+    },
+    {
+     "photo": "plastic/04/1796682117944.jpg",
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "photo": "film/01/1796682022462.jpg",
+     "truth": "film",
+     "pred": "film",
+     "ok": true
+    },
+    {
+     "photo": "paper/12/1796752669875.jpg",
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "photo": "glass/04/1796549342458.jpg",
+     "truth": "glass",
+     "pred": "glass",
+     "ok": true
+    },
+    {
+     "photo": "metal/01/1796636947278.jpg",
+     "truth": "metal",
+     "pred": "metal",
+     "ok": true
+    },
+    {
+     "photo": "plastic/10/1796685851882.jpg",
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "photo": "film/03/1796753927611.jpg",
+     "truth": "film",
+     "pred": "film",
+     "ok": true
+    },
+    {
+     "photo": "paper/10/1796752261750.jpg",
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "photo": "plastic/10/1796685955417.jpg",
+     "truth": "plastic",
+     "pred": "metal",
+     "ok": false
+    },
+    {
+     "photo": "film/04/1796754075706.jpg",
+     "truth": "film",
+     "pred": "plastic",
+     "ok": false
+    },
+    {
+     "photo": "paper/04/1796721829833.jpg",
+     "truth": "paper",
+     "pred": "film",
+     "ok": false
+    }
+   ]
+  },
+  "video_frames_E10": {
+   "frames_with_detection": 75,
+   "correct": 0.24,
+   "gallery": [
+    {
+     "video": "VID_20261207_165824.mp4",
+     "t_s": 2.0,
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "video": "VID_20261207_170626.mp4",
+     "t_s": 2.0,
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "video": "VID_20261207_165854.mp4",
+     "t_s": 1.0,
+     "truth": "plastic",
+     "pred": "plastic",
+     "ok": true
+    },
+    {
+     "video": "VID_20261207_170605.mp4",
+     "t_s": 4.0,
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "video": "VID_20261207_170540.mp4",
+     "t_s": 1.0,
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "video": "VID_20261207_170605.mp4",
+     "t_s": 5.9,
+     "truth": "paper",
+     "pred": "paper",
+     "ok": true
+    },
+    {
+     "video": "VID_20261207_165824.mp4",
+     "t_s": 4.0,
+     "truth": "plastic",
+     "pred": "film",
+     "ok": false
+    },
+    {
+     "video": "VID_20261207_170556.mp4",
+     "t_s": 1.0,
+     "truth": "paper",
+     "pred": "film",
+     "ok": false
+    }
+   ]
+  },
+  "taco_test_E10": {
+   "images": 137,
+   "share_ok_images": 0.277,
+   "gallery": [
+    {
+     "image": "15_jpg.rf.68ad7edda85065c7b89914838c1fa23d.jpg",
+     "tp": 3,
+     "gt": 3,
+     "det": 5,
+     "ok": true
+    },
+    {
+     "image": "391_jpg.rf.2d78e9628ff8ac69ac33e5525bff103b.jpg",
+     "tp": 4,
+     "gt": 5,
+     "det": 8,
+     "ok": true
+    },
+    {
+     "image": "1069_jpg.rf.4a0ba3f5046b6872a9e2e163ff1cf2ba.jpg",
+     "tp": 2,
+     "gt": 3,
+     "det": 4,
+     "ok": true
+    },
+    {
+     "image": "26_jpg.rf.7581aabe16e2a4a305a94571cb90980d.jpg",
+     "tp": 1,
+     "gt": 2,
+     "det": 1,
+     "ok": true
+    },
+    {
+     "image": "46_jpg.rf.737907e71931cfccd4b755dc91817af2.jpg",
+     "tp": 4,
+     "gt": 6,
+     "det": 6,
+     "ok": true
+    },
+    {
+     "image": "1448_jpg.rf.c6cde07eaca3f7df13bfa08958d590d3.jpg",
+     "tp": 2,
+     "gt": 2,
+     "det": 4,
+     "ok": true
+    },
+    {
+     "image": "1406_jpg.rf.2df777fd3b54120afd8182e5ddd2e8df.jpg",
+     "tp": 3,
+     "gt": 3,
+     "det": 4,
+     "ok": true
+    },
+    {
+     "image": "399_jpg.rf.2d9d1ce5047f207c63cec1638dcdf260.jpg",
+     "tp": 1,
+     "gt": 1,
+     "det": 2,
+     "ok": true
+    },
+    {
+     "image": "1374_jpg.rf.1434f2643da1eea7a10600a73d24dadf.jpg",
+     "tp": 2,
+     "gt": 2,
+     "det": 4,
+     "ok": true
+    },
+    {
+     "image": "368_jpg.rf.ee15e7a276af3f5b8c86b7040608cdca.jpg",
+     "tp": 2,
+     "gt": 2,
+     "det": 4,
+     "ok": true
+    },
+    {
+     "image": "347_jpg.rf.8b5a0801c234ce8e66d9d96c3898a42a.jpg",
+     "tp": 4,
+     "gt": 9,
+     "det": 8,
+     "ok": false
+    },
+    {
+     "image": "1239_jpg.rf.f6e737e7ae07a0221a1556cc129c7c0b.jpg",
+     "tp": 8,
+     "gt": 20,
+     "det": 19,
+     "ok": false
+    }
+   ]
+  },
+  "half_containers": [
+   {
+    "photo": "half/01/1796755228571.jpg",
+    "objects": 8,
+    "by_fraction": {
+     "plastic": 3,
+     "film": 2,
+     "paper": 2,
+     "metal": 1
+    },
+    "mask_share_frame": 0.114
+   },
+   {
+    "photo": "half/01/1796755228595.jpg",
+    "objects": 3,
+    "by_fraction": {
+     "paper": 1,
+     "plastic": 1,
+     "other": 1
+    },
+    "mask_share_frame": 0.001
+   },
+   {
+    "photo": "half/01/1796755228613.jpg",
+    "objects": 3,
+    "by_fraction": {
+     "paper": 1,
+     "plastic": 1,
+     "glass": 1
+    },
+    "mask_share_frame": 0.01
+   },
+   {
+    "photo": "half/02/1796755306137.jpg",
+    "objects": 22,
+    "by_fraction": {
+     "film": 7,
+     "paper": 8,
+     "metal": 2,
+     "plastic": 4,
+     "other": 1
+    },
+    "mask_share_frame": 0.01
+   },
+   {
+    "photo": "half/02/1796755306156.jpg",
+    "objects": 12,
+    "by_fraction": {
+     "plastic": 2,
+     "paper": 6,
+     "film": 4
+    },
+    "mask_share_frame": 0.006
+   },
+   {
+    "photo": "half/02/1796755306171.jpg",
+    "objects": 24,
+    "by_fraction": {
+     "paper": 8,
+     "plastic": 7,
+     "film": 5,
+     "other": 2,
+     "metal": 2
+    },
+    "mask_share_frame": 0.003
+   },
+   {
+    "photo": "half/03/1796755349520.jpg",
+    "objects": 13,
+    "by_fraction": {
+     "plastic": 2,
+     "paper": 4,
+     "film": 6,
+     "metal": 1
+    },
+    "mask_share_frame": 0.125
+   },
+   {
+    "photo": "half/03/1796755349537.jpg",
+    "objects": 11,
+    "by_fraction": {
+     "film": 3,
+     "plastic": 4,
+     "paper": 3,
+     "metal": 1
+    },
+    "mask_share_frame": 0.005
+   },
+   {
+    "photo": "half/03/1796755349553.jpg",
+    "objects": 7,
+    "by_fraction": {
+     "metal": 1,
+     "paper": 3,
+     "plastic": 3
+    },
+    "mask_share_frame": 0.024
+   }
+  ]
+ },
+ "predictions_top5": {
+  "E10": {
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441301.jpg": [
+    [
+     "film",
+     0.863
+    ],
+    [
+     "plastic",
+     0.305
+    ],
+    [
+     "paper",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441318.jpg": [
+    [
+     "plastic",
+     0.923
+    ],
+    [
+     "film",
+     0.289
+    ],
+    [
+     "plastic",
+     0.262
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441332.jpg": [
+    [
+     "film",
+     0.817
+    ],
+    [
+     "plastic",
+     0.417
+    ],
+    [
+     "film",
+     0.277
+    ],
+    [
+     "paper",
+     0.266
+    ],
+    [
+     "paper",
+     0.254
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441347.jpg": [
+    [
+     "film",
+     0.859
+    ],
+    [
+     "plastic",
+     0.34
+    ],
+    [
+     "film",
+     0.323
+    ],
+    [
+     "paper",
+     0.273
+    ],
+    [
+     "film",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441360.jpg": [
+    [
+     "plastic",
+     0.775
+    ],
+    [
+     "film",
+     0.642
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441374.jpg": [
+    [
+     "plastic",
+     0.946
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441389.jpg": [
+    [
+     "plastic",
+     0.768
+    ],
+    [
+     "film",
+     0.433
+    ],
+    [
+     "plastic",
+     0.372
+    ],
+    [
+     "plastic",
+     0.322
+    ],
+    [
+     "plastic",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522793 (1).jpg": [
+    [
+     "paper",
+     0.708
+    ],
+    [
+     "film",
+     0.588
+    ],
+    [
+     "film",
+     0.581
+    ],
+    [
+     "film",
+     0.522
+    ],
+    [
+     "plastic",
+     0.449
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522793.jpg": [
+    [
+     "paper",
+     0.708
+    ],
+    [
+     "film",
+     0.588
+    ],
+    [
+     "film",
+     0.581
+    ],
+    [
+     "film",
+     0.522
+    ],
+    [
+     "plastic",
+     0.449
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522809 (1).jpg": [
+    [
+     "film",
+     0.75
+    ],
+    [
+     "paper",
+     0.55
+    ],
+    [
+     "plastic",
+     0.509
+    ],
+    [
+     "film",
+     0.508
+    ],
+    [
+     "paper",
+     0.507
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522809.jpg": [
+    [
+     "film",
+     0.75
+    ],
+    [
+     "paper",
+     0.55
+    ],
+    [
+     "plastic",
+     0.509
+    ],
+    [
+     "film",
+     0.508
+    ],
+    [
+     "paper",
+     0.507
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522824 (1).jpg": [
+    [
+     "film",
+     0.69
+    ],
+    [
+     "plastic",
+     0.602
+    ],
+    [
+     "paper",
+     0.333
+    ],
+    [
+     "film",
+     0.33
+    ],
+    [
+     "plastic",
+     0.315
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522824.jpg": [
+    [
+     "film",
+     0.69
+    ],
+    [
+     "plastic",
+     0.602
+    ],
+    [
+     "paper",
+     0.333
+    ],
+    [
+     "film",
+     0.33
+    ],
+    [
+     "plastic",
+     0.315
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522839 (1).jpg": [
+    [
+     "film",
+     0.74
+    ],
+    [
+     "plastic",
+     0.539
+    ],
+    [
+     "paper",
+     0.377
+    ],
+    [
+     "film",
+     0.332
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522839.jpg": [
+    [
+     "film",
+     0.74
+    ],
+    [
+     "plastic",
+     0.539
+    ],
+    [
+     "paper",
+     0.377
+    ],
+    [
+     "film",
+     0.332
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522854 (1).jpg": [
+    [
+     "plastic",
+     0.752
+    ],
+    [
+     "film",
+     0.681
+    ],
+    [
+     "paper",
+     0.386
+    ],
+    [
+     "metal",
+     0.385
+    ],
+    [
+     "paper",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522854.jpg": [
+    [
+     "plastic",
+     0.752
+    ],
+    [
+     "film",
+     0.681
+    ],
+    [
+     "paper",
+     0.386
+    ],
+    [
+     "metal",
+     0.385
+    ],
+    [
+     "paper",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522869 (1).jpg": [
+    [
+     "plastic",
+     0.951
+    ],
+    [
+     "plastic",
+     0.475
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522869.jpg": [
+    [
+     "plastic",
+     0.951
+    ],
+    [
+     "plastic",
+     0.475
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522883 (1).jpg": [
+    [
+     "plastic",
+     0.91
+    ],
+    [
+     "plastic",
+     0.542
+    ],
+    [
+     "film",
+     0.298
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522883.jpg": [
+    [
+     "plastic",
+     0.91
+    ],
+    [
+     "plastic",
+     0.542
+    ],
+    [
+     "film",
+     0.298
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522899 (1).jpg": [
+    [
+     "film",
+     0.696
+    ],
+    [
+     "plastic",
+     0.69
+    ],
+    [
+     "film",
+     0.67
+    ],
+    [
+     "film",
+     0.564
+    ],
+    [
+     "paper",
+     0.511
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522899.jpg": [
+    [
+     "film",
+     0.696
+    ],
+    [
+     "plastic",
+     0.69
+    ],
+    [
+     "film",
+     0.67
+    ],
+    [
+     "film",
+     0.564
+    ],
+    [
+     "paper",
+     0.511
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522914 (1).jpg": [
+    [
+     "plastic",
+     0.775
+    ],
+    [
+     "film",
+     0.639
+    ],
+    [
+     "film",
+     0.466
+    ],
+    [
+     "paper",
+     0.454
+    ],
+    [
+     "film",
+     0.421
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522914.jpg": [
+    [
+     "plastic",
+     0.775
+    ],
+    [
+     "film",
+     0.639
+    ],
+    [
+     "film",
+     0.466
+    ],
+    [
+     "paper",
+     0.454
+    ],
+    [
+     "film",
+     0.421
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522929 (1).jpg": [
+    [
+     "film",
+     0.675
+    ],
+    [
+     "paper",
+     0.631
+    ],
+    [
+     "film",
+     0.393
+    ],
+    [
+     "metal",
+     0.324
+    ],
+    [
+     "plastic",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522929.jpg": [
+    [
+     "film",
+     0.675
+    ],
+    [
+     "paper",
+     0.631
+    ],
+    [
+     "film",
+     0.393
+    ],
+    [
+     "metal",
+     0.324
+    ],
+    [
+     "plastic",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776397.jpg": [
+    [
+     "plastic",
+     0.924
+    ],
+    [
+     "film",
+     0.403
+    ],
+    [
+     "plastic",
+     0.303
+    ],
+    [
+     "paper",
+     0.274
+    ],
+    [
+     "paper",
+     0.272
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776419.jpg": [
+    [
+     "plastic",
+     0.93
+    ],
+    [
+     "paper",
+     0.396
+    ],
+    [
+     "film",
+     0.36
+    ],
+    [
+     "film",
+     0.315
+    ],
+    [
+     "paper",
+     0.287
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776432.jpg": [
+    [
+     "plastic",
+     0.945
+    ],
+    [
+     "film",
+     0.703
+    ],
+    [
+     "film",
+     0.606
+    ],
+    [
+     "paper",
+     0.46
+    ],
+    [
+     "plastic",
+     0.459
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776446.jpg": [
+    [
+     "plastic",
+     0.943
+    ],
+    [
+     "paper",
+     0.255
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776459.jpg": [
+    [
+     "plastic",
+     0.943
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776472.jpg": [
+    [
+     "plastic",
+     0.942
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776485.jpg": [
+    [
+     "plastic",
+     0.895
+    ],
+    [
+     "paper",
+     0.282
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776498.jpg": [
+    [
+     "plastic",
+     0.69
+    ],
+    [
+     "film",
+     0.501
+    ],
+    [
+     "metal",
+     0.495
+    ],
+    [
+     "paper",
+     0.473
+    ],
+    [
+     "plastic",
+     0.409
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776511.jpg": [
+    [
+     "plastic",
+     0.937
+    ],
+    [
+     "film",
+     0.497
+    ],
+    [
+     "film",
+     0.481
+    ],
+    [
+     "paper",
+     0.475
+    ],
+    [
+     "paper",
+     0.361
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117871.jpg": [
+    [
+     "film",
+     0.9
+    ],
+    [
+     "film",
+     0.762
+    ],
+    [
+     "film",
+     0.428
+    ],
+    [
+     "paper",
+     0.424
+    ],
+    [
+     "film",
+     0.374
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117884.jpg": [
+    [
+     "film",
+     0.894
+    ],
+    [
+     "film",
+     0.508
+    ],
+    [
+     "film",
+     0.396
+    ],
+    [
+     "paper",
+     0.391
+    ],
+    [
+     "plastic",
+     0.327
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117895.jpg": [
+    [
+     "film",
+     0.857
+    ],
+    [
+     "film",
+     0.697
+    ],
+    [
+     "film",
+     0.642
+    ],
+    [
+     "film",
+     0.519
+    ],
+    [
+     "plastic",
+     0.517
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117907.jpg": [
+    [
+     "film",
+     0.804
+    ],
+    [
+     "plastic",
+     0.56
+    ],
+    [
+     "paper",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117920.jpg": [
+    [
+     "film",
+     0.863
+    ],
+    [
+     "film",
+     0.66
+    ],
+    [
+     "film",
+     0.411
+    ],
+    [
+     "paper",
+     0.362
+    ],
+    [
+     "plastic",
+     0.358
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117932.jpg": [
+    [
+     "film",
+     0.77
+    ],
+    [
+     "plastic",
+     0.581
+    ],
+    [
+     "paper",
+     0.268
+    ],
+    [
+     "plastic",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117944.jpg": [
+    [
+     "plastic",
+     0.936
+    ],
+    [
+     "plastic",
+     0.491
+    ],
+    [
+     "paper",
+     0.333
+    ],
+    [
+     "film",
+     0.276
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117956.jpg": [
+    [
+     "plastic",
+     0.939
+    ],
+    [
+     "film",
+     0.584
+    ],
+    [
+     "film",
+     0.33
+    ],
+    [
+     "plastic",
+     0.316
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117972.jpg": [
+    [
+     "plastic",
+     0.953
+    ],
+    [
+     "plastic",
+     0.697
+    ],
+    [
+     "film",
+     0.417
+    ],
+    [
+     "film",
+     0.343
+    ],
+    [
+     "film",
+     0.264
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117984.jpg": [
+    [
+     "film",
+     0.826
+    ],
+    [
+     "film",
+     0.563
+    ],
+    [
+     "film",
+     0.381
+    ],
+    [
+     "paper",
+     0.366
+    ],
+    [
+     "film",
+     0.326
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452252.jpg": [
+    [
+     "film",
+     0.819
+    ],
+    [
+     "paper",
+     0.32
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452280.jpg": [
+    [
+     "plastic",
+     0.685
+    ],
+    [
+     "film",
+     0.616
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452298.jpg": [
+    [
+     "film",
+     0.672
+    ],
+    [
+     "plastic",
+     0.593
+    ],
+    [
+     "plastic",
+     0.28
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452313.jpg": [
+    [
+     "film",
+     0.461
+    ],
+    [
+     "plastic",
+     0.32
+    ],
+    [
+     "plastic",
+     0.319
+    ],
+    [
+     "plastic",
+     0.291
+    ],
+    [
+     "film",
+     0.286
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452327.jpg": [
+    [
+     "film",
+     0.809
+    ],
+    [
+     "paper",
+     0.447
+    ],
+    [
+     "film",
+     0.442
+    ],
+    [
+     "film",
+     0.348
+    ],
+    [
+     "plastic",
+     0.304
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452340.jpg": [
+    [
+     "plastic",
+     0.917
+    ],
+    [
+     "film",
+     0.854
+    ],
+    [
+     "film",
+     0.418
+    ],
+    [
+     "paper",
+     0.335
+    ],
+    [
+     "plastic",
+     0.301
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452353.jpg": [
+    [
+     "film",
+     0.822
+    ],
+    [
+     "plastic",
+     0.785
+    ],
+    [
+     "film",
+     0.683
+    ],
+    [
+     "film",
+     0.374
+    ],
+    [
+     "paper",
+     0.357
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682545102.jpg": [
+    [
+     "plastic",
+     0.886
+    ],
+    [
+     "plastic",
+     0.756
+    ],
+    [
+     "film",
+     0.284
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682545115.jpg": [
+    [
+     "plastic",
+     0.896
+    ],
+    [
+     "plastic",
+     0.63
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682545128.jpg": [
+    [
+     "plastic",
+     0.89
+    ],
+    [
+     "film",
+     0.633
+    ],
+    [
+     "plastic",
+     0.551
+    ],
+    [
+     "film",
+     0.483
+    ],
+    [
+     "film",
+     0.458
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682545140.jpg": [
+    [
+     "plastic",
+     0.925
+    ],
+    [
+     "plastic",
+     0.545
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682979288.jpg": [
+    [
+     "plastic",
+     0.94
+    ],
+    [
+     "plastic",
+     0.775
+    ],
+    [
+     "plastic",
+     0.76
+    ],
+    [
+     "film",
+     0.599
+    ],
+    [
+     "film",
+     0.579
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/06/1796683655720.jpg": [
+    [
+     "film",
+     0.806
+    ],
+    [
+     "film",
+     0.742
+    ],
+    [
+     "film",
+     0.653
+    ],
+    [
+     "plastic",
+     0.467
+    ],
+    [
+     "paper",
+     0.44
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/06/1796683655736.jpg": [
+    [
+     "film",
+     0.893
+    ],
+    [
+     "plastic",
+     0.391
+    ],
+    [
+     "plastic",
+     0.372
+    ],
+    [
+     "paper",
+     0.317
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/06/1796683655750.jpg": [
+    [
+     "film",
+     0.833
+    ],
+    [
+     "plastic",
+     0.553
+    ],
+    [
+     "paper",
+     0.291
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/06/1796683655764.jpg": [
+    [
+     "film",
+     0.767
+    ],
+    [
+     "plastic",
+     0.614
+    ],
+    [
+     "plastic",
+     0.608
+    ],
+    [
+     "paper",
+     0.383
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773541.jpg": [
+    [
+     "film",
+     0.839
+    ],
+    [
+     "plastic",
+     0.469
+    ],
+    [
+     "plastic",
+     0.441
+    ],
+    [
+     "paper",
+     0.396
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773558.jpg": [
+    [
+     "film",
+     0.914
+    ],
+    [
+     "paper",
+     0.363
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773573.jpg": [
+    [
+     "film",
+     0.88
+    ],
+    [
+     "plastic",
+     0.316
+    ],
+    [
+     "paper",
+     0.312
+    ],
+    [
+     "plastic",
+     0.29
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773585.jpg": [
+    [
+     "film",
+     0.926
+    ],
+    [
+     "paper",
+     0.35
+    ],
+    [
+     "plastic",
+     0.328
+    ],
+    [
+     "film",
+     0.293
+    ],
+    [
+     "plastic",
+     0.263
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773598.jpg": [
+    [
+     "film",
+     0.91
+    ],
+    [
+     "film",
+     0.813
+    ],
+    [
+     "film",
+     0.729
+    ],
+    [
+     "film",
+     0.595
+    ],
+    [
+     "plastic",
+     0.552
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773611.jpg": [
+    [
+     "plastic",
+     0.763
+    ],
+    [
+     "plastic",
+     0.525
+    ],
+    [
+     "film",
+     0.485
+    ],
+    [
+     "paper",
+     0.294
+    ],
+    [
+     "paper",
+     0.26
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773624.jpg": [
+    [
+     "film",
+     0.781
+    ],
+    [
+     "plastic",
+     0.749
+    ],
+    [
+     "plastic",
+     0.405
+    ],
+    [
+     "film",
+     0.277
+    ],
+    [
+     "paper",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773637.jpg": [
+    [
+     "plastic",
+     0.894
+    ],
+    [
+     "film",
+     0.409
+    ],
+    [
+     "film",
+     0.359
+    ],
+    [
+     "paper",
+     0.327
+    ],
+    [
+     "film",
+     0.297
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684985332.jpg": [
+    [
+     "plastic",
+     0.876
+    ],
+    [
+     "film",
+     0.492
+    ],
+    [
+     "film",
+     0.313
+    ],
+    [
+     "plastic",
+     0.305
+    ],
+    [
+     "paper",
+     0.283
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684985345.jpg": [
+    [
+     "plastic",
+     0.873
+    ],
+    [
+     "film",
+     0.598
+    ],
+    [
+     "plastic",
+     0.443
+    ],
+    [
+     "paper",
+     0.313
+    ],
+    [
+     "film",
+     0.291
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685108520.jpg": [
+    [
+     "plastic",
+     0.945
+    ],
+    [
+     "plastic",
+     0.42
+    ],
+    [
+     "film",
+     0.287
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685108544.jpg": [
+    [
+     "plastic",
+     0.861
+    ],
+    [
+     "film",
+     0.528
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685108560.jpg": [
+    [
+     "plastic",
+     0.854
+    ],
+    [
+     "plastic",
+     0.409
+    ],
+    [
+     "film",
+     0.388
+    ],
+    [
+     "film",
+     0.282
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685108575.jpg": [
+    [
+     "plastic",
+     0.919
+    ],
+    [
+     "film",
+     0.546
+    ],
+    [
+     "plastic",
+     0.344
+    ],
+    [
+     "plastic",
+     0.272
+    ],
+    [
+     "film",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685163338.jpg": [
+    [
+     "plastic",
+     0.878
+    ],
+    [
+     "plastic",
+     0.624
+    ],
+    [
+     "film",
+     0.445
+    ],
+    [
+     "paper",
+     0.272
+    ],
+    [
+     "plastic",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685163357.jpg": [
+    [
+     "plastic",
+     0.911
+    ],
+    [
+     "film",
+     0.373
+    ],
+    [
+     "film",
+     0.27
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685163371.jpg": [
+    [
+     "plastic",
+     0.844
+    ],
+    [
+     "film",
+     0.581
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685163385.jpg": [
+    [
+     "plastic",
+     0.828
+    ],
+    [
+     "plastic",
+     0.803
+    ],
+    [
+     "film",
+     0.305
+    ],
+    [
+     "film",
+     0.284
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685207395.jpg": [
+    [
+     "film",
+     0.855
+    ],
+    [
+     "film",
+     0.53
+    ],
+    [
+     "plastic",
+     0.498
+    ],
+    [
+     "film",
+     0.416
+    ],
+    [
+     "film",
+     0.383
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685207410.jpg": [
+    [
+     "film",
+     0.905
+    ],
+    [
+     "film",
+     0.755
+    ],
+    [
+     "film",
+     0.7
+    ],
+    [
+     "film",
+     0.62
+    ],
+    [
+     "film",
+     0.557
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703119.jpg": [
+    [
+     "plastic",
+     0.957
+    ],
+    [
+     "film",
+     0.487
+    ],
+    [
+     "film",
+     0.322
+    ],
+    [
+     "film",
+     0.316
+    ],
+    [
+     "film",
+     0.283
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703136.jpg": [
+    [
+     "plastic",
+     0.945
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703150.jpg": [
+    [
+     "plastic",
+     0.961
+    ],
+    [
+     "film",
+     0.46
+    ],
+    [
+     "paper",
+     0.286
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703164.jpg": [
+    [
+     "plastic",
+     0.961
+    ],
+    [
+     "film",
+     0.84
+    ],
+    [
+     "paper",
+     0.323
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703177.jpg": [
+    [
+     "plastic",
+     0.957
+    ],
+    [
+     "plastic",
+     0.278
+    ],
+    [
+     "film",
+     0.255
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787368.jpg": [
+    [
+     "film",
+     0.887
+    ],
+    [
+     "plastic",
+     0.52
+    ],
+    [
+     "film",
+     0.468
+    ],
+    [
+     "paper",
+     0.367
+    ],
+    [
+     "paper",
+     0.354
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787387.jpg": [
+    [
+     "plastic",
+     0.794
+    ],
+    [
+     "film",
+     0.687
+    ],
+    [
+     "paper",
+     0.335
+    ],
+    [
+     "plastic",
+     0.305
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787403.jpg": [
+    [
+     "film",
+     0.848
+    ],
+    [
+     "plastic",
+     0.423
+    ],
+    [
+     "paper",
+     0.396
+    ],
+    [
+     "film",
+     0.395
+    ],
+    [
+     "paper",
+     0.277
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787418.jpg": [
+    [
+     "film",
+     0.802
+    ],
+    [
+     "plastic",
+     0.546
+    ],
+    [
+     "plastic",
+     0.457
+    ],
+    [
+     "paper",
+     0.327
+    ],
+    [
+     "paper",
+     0.283
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787431.jpg": [
+    [
+     "plastic",
+     0.93
+    ],
+    [
+     "plastic",
+     0.696
+    ],
+    [
+     "plastic",
+     0.332
+    ],
+    [
+     "film",
+     0.323
+    ],
+    [
+     "film",
+     0.316
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685851912.jpg": [
+    [
+     "film",
+     0.887
+    ],
+    [
+     "plastic",
+     0.52
+    ],
+    [
+     "film",
+     0.468
+    ],
+    [
+     "paper",
+     0.367
+    ],
+    [
+     "paper",
+     0.354
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685851866.jpg": [
+    [
+     "plastic",
+     0.811
+    ],
+    [
+     "film",
+     0.547
+    ],
+    [
+     "paper",
+     0.416
+    ],
+    [
+     "film",
+     0.354
+    ],
+    [
+     "other",
+     0.327
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685851882.jpg": [
+    [
+     "plastic",
+     0.929
+    ],
+    [
+     "other",
+     0.406
+    ],
+    [
+     "paper",
+     0.402
+    ],
+    [
+     "film",
+     0.392
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685851897.jpg": [
+    [
+     "plastic",
+     0.946
+    ],
+    [
+     "other",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955354.jpg": [
+    [
+     "film",
+     0.769
+    ],
+    [
+     "paper",
+     0.383
+    ],
+    [
+     "plastic",
+     0.336
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955368.jpg": [
+    [
+     "film",
+     0.57
+    ],
+    [
+     "plastic",
+     0.537
+    ],
+    [
+     "film",
+     0.408
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955380.jpg": [
+    [
+     "plastic",
+     0.89
+    ],
+    [
+     "film",
+     0.318
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955392.jpg": [
+    [
+     "plastic",
+     0.843
+    ],
+    [
+     "film",
+     0.482
+    ],
+    [
+     "paper",
+     0.277
+    ],
+    [
+     "film",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955404.jpg": [
+    [
+     "plastic",
+     0.89
+    ],
+    [
+     "film",
+     0.439
+    ],
+    [
+     "paper",
+     0.436
+    ],
+    [
+     "film",
+     0.399
+    ],
+    [
+     "film",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955417.jpg": [
+    [
+     "plastic",
+     0.903
+    ],
+    [
+     "other",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018932.jpg": [
+    [
+     "plastic",
+     0.892
+    ],
+    [
+     "film",
+     0.314
+    ],
+    [
+     "paper",
+     0.285
+    ],
+    [
+     "film",
+     0.262
+    ],
+    [
+     "film",
+     0.262
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018945.jpg": [
+    [
+     "plastic",
+     0.952
+    ],
+    [
+     "plastic",
+     0.379
+    ],
+    [
+     "film",
+     0.332
+    ],
+    [
+     "film",
+     0.322
+    ],
+    [
+     "film",
+     0.285
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018959.jpg": [
+    [
+     "plastic",
+     0.734
+    ],
+    [
+     "paper",
+     0.602
+    ],
+    [
+     "film",
+     0.525
+    ],
+    [
+     "film",
+     0.289
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018972.jpg": [
+    [
+     "paper",
+     0.852
+    ],
+    [
+     "film",
+     0.485
+    ],
+    [
+     "film",
+     0.313
+    ],
+    [
+     "film",
+     0.285
+    ],
+    [
+     "plastic",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018986.jpg": [
+    [
+     "film",
+     0.673
+    ],
+    [
+     "plastic",
+     0.663
+    ],
+    [
+     "paper",
+     0.428
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018999.jpg": [
+    [
+     "paper",
+     0.665
+    ],
+    [
+     "plastic",
+     0.634
+    ],
+    [
+     "film",
+     0.608
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686019013.jpg": [
+    [
+     "plastic",
+     0.801
+    ],
+    [
+     "paper",
+     0.495
+    ],
+    [
+     "film",
+     0.402
+    ],
+    [
+     "film",
+     0.389
+    ],
+    [
+     "film",
+     0.344
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156654.jpg": [
+    [
+     "plastic",
+     0.896
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156669.jpg": [
+    [
+     "film",
+     0.679
+    ],
+    [
+     "paper",
+     0.309
+    ],
+    [
+     "film",
+     0.267
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156683.jpg": [
+    [
+     "plastic",
+     0.794
+    ],
+    [
+     "film",
+     0.586
+    ],
+    [
+     "film",
+     0.433
+    ],
+    [
+     "film",
+     0.332
+    ],
+    [
+     "plastic",
+     0.304
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156697.jpg": [
+    [
+     "plastic",
+     0.795
+    ],
+    [
+     "film",
+     0.59
+    ],
+    [
+     "plastic",
+     0.4
+    ],
+    [
+     "plastic",
+     0.264
+    ],
+    [
+     "film",
+     0.261
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156712.jpg": [
+    [
+     "plastic",
+     0.872
+    ],
+    [
+     "plastic",
+     0.819
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156725.jpg": [
+    [
+     "plastic",
+     0.774
+    ],
+    [
+     "film",
+     0.595
+    ],
+    [
+     "plastic",
+     0.395
+    ],
+    [
+     "film",
+     0.327
+    ],
+    [
+     "paper",
+     0.306
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156739.jpg": [
+    [
+     "plastic",
+     0.906
+    ],
+    [
+     "plastic",
+     0.447
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311080.jpg": [
+    [
+     "plastic",
+     0.947
+    ],
+    [
+     "film",
+     0.396
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311095.jpg": [
+    [
+     "plastic",
+     0.934
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311110.jpg": [
+    [
+     "film",
+     0.689
+    ],
+    [
+     "plastic",
+     0.535
+    ],
+    [
+     "plastic",
+     0.377
+    ],
+    [
+     "paper",
+     0.286
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311122.jpg": [
+    [
+     "film",
+     0.772
+    ],
+    [
+     "plastic",
+     0.512
+    ],
+    [
+     "paper",
+     0.367
+    ],
+    [
+     "paper",
+     0.35
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311135.jpg": [
+    [
+     "plastic",
+     0.802
+    ],
+    [
+     "film",
+     0.496
+    ],
+    [
+     "paper",
+     0.33
+    ],
+    [
+     "paper",
+     0.305
+    ],
+    [
+     "film",
+     0.298
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/14/1796686531344.jpg": [
+    [
+     "film",
+     0.753
+    ],
+    [
+     "paper",
+     0.575
+    ],
+    [
+     "paper",
+     0.533
+    ],
+    [
+     "plastic",
+     0.524
+    ],
+    [
+     "film",
+     0.501
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/14/1796686531358.jpg": [
+    [
+     "plastic",
+     0.711
+    ],
+    [
+     "film",
+     0.572
+    ],
+    [
+     "film",
+     0.561
+    ],
+    [
+     "plastic",
+     0.543
+    ],
+    [
+     "plastic",
+     0.504
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022386.jpg": [
+    [
+     "film",
+     0.911
+    ],
+    [
+     "paper",
+     0.428
+    ],
+    [
+     "film",
+     0.385
+    ],
+    [
+     "film",
+     0.3
+    ],
+    [
+     "film",
+     0.255
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022399.jpg": [
+    [
+     "film",
+     0.826
+    ],
+    [
+     "film",
+     0.563
+    ],
+    [
+     "film",
+     0.381
+    ],
+    [
+     "paper",
+     0.366
+    ],
+    [
+     "film",
+     0.326
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022412.jpg": [
+    [
+     "film",
+     0.468
+    ],
+    [
+     "film",
+     0.399
+    ],
+    [
+     "film",
+     0.37
+    ],
+    [
+     "film",
+     0.367
+    ],
+    [
+     "film",
+     0.294
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022424.jpg": [
+    [
+     "paper",
+     0.426
+    ],
+    [
+     "film",
+     0.41
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022437.jpg": [
+    [
+     "film",
+     0.645
+    ],
+    [
+     "film",
+     0.371
+    ],
+    [
+     "film",
+     0.367
+    ],
+    [
+     "paper",
+     0.309
+    ],
+    [
+     "paper",
+     0.299
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022449.jpg": [
+    [
+     "film",
+     0.868
+    ],
+    [
+     "paper",
+     0.598
+    ],
+    [
+     "film",
+     0.272
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022462.jpg": [
+    [
+     "film",
+     0.844
+    ],
+    [
+     "paper",
+     0.426
+    ],
+    [
+     "film",
+     0.265
+    ],
+    [
+     "plastic",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591735.jpg": [
+    [
+     "film",
+     0.931
+    ],
+    [
+     "film",
+     0.437
+    ],
+    [
+     "paper",
+     0.417
+    ],
+    [
+     "paper",
+     0.411
+    ],
+    [
+     "film",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591764.jpg": [
+    [
+     "film",
+     0.935
+    ],
+    [
+     "paper",
+     0.405
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591782.jpg": [
+    [
+     "film",
+     0.923
+    ],
+    [
+     "paper",
+     0.388
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591796.jpg": [
+    [
+     "film",
+     0.799
+    ],
+    [
+     "paper",
+     0.756
+    ],
+    [
+     "film",
+     0.279
+    ],
+    [
+     "film",
+     0.253
+    ],
+    [
+     "paper",
+     0.251
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591809.jpg": [
+    [
+     "film",
+     0.887
+    ],
+    [
+     "paper",
+     0.394
+    ],
+    [
+     "film",
+     0.366
+    ],
+    [
+     "plastic",
+     0.29
+    ],
+    [
+     "film",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591821.jpg": [
+    [
+     "film",
+     0.91
+    ],
+    [
+     "paper",
+     0.321
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591834.jpg": [
+    [
+     "film",
+     0.927
+    ],
+    [
+     "paper",
+     0.437
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591845.jpg": [
+    [
+     "film",
+     0.901
+    ],
+    [
+     "paper",
+     0.484
+    ],
+    [
+     "film",
+     0.418
+    ],
+    [
+     "film",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591858.jpg": [
+    [
+     "film",
+     0.938
+    ],
+    [
+     "film",
+     0.432
+    ],
+    [
+     "film",
+     0.378
+    ],
+    [
+     "film",
+     0.356
+    ],
+    [
+     "film",
+     0.34
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591870.jpg": [
+    [
+     "film",
+     0.82
+    ],
+    [
+     "film",
+     0.304
+    ],
+    [
+     "film",
+     0.262
+    ],
+    [
+     "paper",
+     0.25
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591882.jpg": [
+    [
+     "film",
+     0.903
+    ],
+    [
+     "paper",
+     0.382
+    ],
+    [
+     "plastic",
+     0.279
+    ],
+    [
+     "film",
+     0.27
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591894.jpg": [
+    [
+     "film",
+     0.921
+    ],
+    [
+     "paper",
+     0.306
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591906.jpg": [
+    [
+     "film",
+     0.927
+    ],
+    [
+     "paper",
+     0.297
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591918.jpg": [
+    [
+     "film",
+     0.884
+    ],
+    [
+     "paper",
+     0.365
+    ],
+    [
+     "plastic",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/03/1796753927563.jpg": [
+    [
+     "film",
+     0.856
+    ],
+    [
+     "film",
+     0.499
+    ],
+    [
+     "paper",
+     0.464
+    ],
+    [
+     "paper",
+     0.377
+    ],
+    [
+     "film",
+     0.262
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/03/1796753927593.jpg": [
+    [
+     "film",
+     0.843
+    ],
+    [
+     "film",
+     0.42
+    ],
+    [
+     "film",
+     0.416
+    ],
+    [
+     "paper",
+     0.336
+    ],
+    [
+     "film",
+     0.313
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/03/1796753927611.jpg": [
+    [
+     "film",
+     0.905
+    ],
+    [
+     "paper",
+     0.369
+    ],
+    [
+     "plastic",
+     0.363
+    ],
+    [
+     "paper",
+     0.327
+    ],
+    [
+     "film",
+     0.301
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/03/1796753927626.jpg": [
+    [
+     "film",
+     0.903
+    ],
+    [
+     "paper",
+     0.346
+    ],
+    [
+     "plastic",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/04/1796754075655.jpg": [
+    [
+     "film",
+     0.879
+    ],
+    [
+     "film",
+     0.724
+    ],
+    [
+     "paper",
+     0.455
+    ],
+    [
+     "paper",
+     0.295
+    ],
+    [
+     "plastic",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/04/1796754075688.jpg": [
+    [
+     "film",
+     0.872
+    ],
+    [
+     "plastic",
+     0.499
+    ],
+    [
+     "paper",
+     0.257
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/04/1796754075706.jpg": [
+    [
+     "film",
+     0.877
+    ],
+    [
+     "paper",
+     0.417
+    ],
+    [
+     "plastic",
+     0.305
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150589.jpg": [
+    [
+     "film",
+     0.503
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150614.jpg": [
+    [
+     "film",
+     0.758
+    ],
+    [
+     "film",
+     0.265
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150632.jpg": [
+    [
+     "film",
+     0.603
+    ],
+    [
+     "film",
+     0.395
+    ],
+    [
+     "film",
+     0.31
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150646.jpg": [
+    [
+     "film",
+     0.649
+    ],
+    [
+     "plastic",
+     0.397
+    ],
+    [
+     "plastic",
+     0.34
+    ],
+    [
+     "film",
+     0.301
+    ],
+    [
+     "film",
+     0.289
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150658.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258002.jpg": [
+    [
+     "film",
+     0.825
+    ],
+    [
+     "paper",
+     0.452
+    ],
+    [
+     "film",
+     0.402
+    ],
+    [
+     "paper",
+     0.29
+    ],
+    [
+     "paper",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258016.jpg": [
+    [
+     "film",
+     0.888
+    ],
+    [
+     "plastic",
+     0.553
+    ],
+    [
+     "paper",
+     0.402
+    ],
+    [
+     "paper",
+     0.397
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258029.jpg": [
+    [
+     "film",
+     0.884
+    ],
+    [
+     "paper",
+     0.401
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258042.jpg": [
+    [
+     "film",
+     0.848
+    ],
+    [
+     "paper",
+     0.51
+    ],
+    [
+     "film",
+     0.462
+    ],
+    [
+     "paper",
+     0.388
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258055.jpg": [
+    [
+     "film",
+     0.876
+    ],
+    [
+     "paper",
+     0.394
+    ],
+    [
+     "film",
+     0.289
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258071.jpg": [
+    [
+     "film",
+     0.872
+    ],
+    [
+     "paper",
+     0.485
+    ],
+    [
+     "film",
+     0.26
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/07/1796754444739.jpg": [
+    [
+     "film",
+     0.815
+    ],
+    [
+     "paper",
+     0.542
+    ],
+    [
+     "film",
+     0.421
+    ],
+    [
+     "paper",
+     0.351
+    ],
+    [
+     "film",
+     0.329
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/07/1796754444752.jpg": [
+    [
+     "film",
+     0.803
+    ],
+    [
+     "film",
+     0.582
+    ],
+    [
+     "paper",
+     0.392
+    ],
+    [
+     "film",
+     0.367
+    ],
+    [
+     "plastic",
+     0.325
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/07/1796754444764.jpg": [
+    [
+     "film",
+     0.815
+    ],
+    [
+     "paper",
+     0.381
+    ],
+    [
+     "plastic",
+     0.294
+    ],
+    [
+     "film",
+     0.251
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/08/1796754595449.jpg": [
+    [
+     "plastic",
+     0.755
+    ],
+    [
+     "film",
+     0.548
+    ],
+    [
+     "paper",
+     0.436
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/08/1796754595463.jpg": [
+    [
+     "film",
+     0.713
+    ],
+    [
+     "paper",
+     0.487
+    ],
+    [
+     "metal",
+     0.485
+    ],
+    [
+     "plastic",
+     0.403
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/08/1796754595476.jpg": [
+    [
+     "film",
+     0.837
+    ],
+    [
+     "paper",
+     0.497
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796686630314.jpg": [
+    [
+     "paper",
+     0.937
+    ],
+    [
+     "plastic",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796686630331.jpg": [
+    [
+     "paper",
+     0.913
+    ],
+    [
+     "film",
+     0.434
+    ],
+    [
+     "plastic",
+     0.401
+    ],
+    [
+     "plastic",
+     0.323
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796686630344.jpg": [
+    [
+     "plastic",
+     0.742
+    ],
+    [
+     "paper",
+     0.682
+    ],
+    [
+     "film",
+     0.405
+    ],
+    [
+     "film",
+     0.28
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796686630357.jpg": [
+    [
+     "paper",
+     0.918
+    ],
+    [
+     "plastic",
+     0.365
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656647.jpg": [
+    [
+     "paper",
+     0.593
+    ],
+    [
+     "film",
+     0.41
+    ],
+    [
+     "paper",
+     0.408
+    ],
+    [
+     "film",
+     0.363
+    ],
+    [
+     "paper",
+     0.352
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656696.jpg": [
+    [
+     "paper",
+     0.398
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656712.jpg": [
+    [
+     "paper",
+     0.76
+    ],
+    [
+     "paper",
+     0.743
+    ],
+    [
+     "paper",
+     0.335
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656728.jpg": [
+    [
+     "paper",
+     0.578
+    ],
+    [
+     "paper",
+     0.527
+    ],
+    [
+     "paper",
+     0.51
+    ],
+    [
+     "paper",
+     0.49
+    ],
+    [
+     "plastic",
+     0.265
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656743.jpg": [
+    [
+     "plastic",
+     0.846
+    ],
+    [
+     "paper",
+     0.833
+    ],
+    [
+     "plastic",
+     0.352
+    ],
+    [
+     "paper",
+     0.258
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656758.jpg": [
+    [
+     "paper",
+     0.927
+    ],
+    [
+     "plastic",
+     0.478
+    ],
+    [
+     "film",
+     0.353
+    ],
+    [
+     "film",
+     0.329
+    ],
+    [
+     "plastic",
+     0.297
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656773.jpg": [
+    [
+     "paper",
+     0.909
+    ],
+    [
+     "plastic",
+     0.42
+    ],
+    [
+     "plastic",
+     0.307
+    ],
+    [
+     "film",
+     0.271
+    ],
+    [
+     "plastic",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392050.jpg": [
+    [
+     "film",
+     0.554
+    ],
+    [
+     "paper",
+     0.546
+    ],
+    [
+     "paper",
+     0.412
+    ],
+    [
+     "paper",
+     0.404
+    ],
+    [
+     "paper",
+     0.338
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392065.jpg": [
+    [
+     "paper",
+     0.344
+    ],
+    [
+     "film",
+     0.264
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392079.jpg": [
+    [
+     "paper",
+     0.798
+    ],
+    [
+     "film",
+     0.41
+    ],
+    [
+     "film",
+     0.387
+    ],
+    [
+     "plastic",
+     0.373
+    ],
+    [
+     "film",
+     0.303
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392094.jpg": [
+    [
+     "paper",
+     0.929
+    ],
+    [
+     "paper",
+     0.44
+    ],
+    [
+     "film",
+     0.269
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392110.jpg": [
+    [
+     "paper",
+     0.905
+    ],
+    [
+     "film",
+     0.439
+    ],
+    [
+     "film",
+     0.369
+    ],
+    [
+     "plastic",
+     0.345
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392124.jpg": [
+    [
+     "paper",
+     0.88
+    ],
+    [
+     "plastic",
+     0.579
+    ],
+    [
+     "film",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392150.jpg": [
+    [
+     "paper",
+     0.875
+    ],
+    [
+     "plastic",
+     0.588
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392163.jpg": [
+    [
+     "plastic",
+     0.779
+    ],
+    [
+     "paper",
+     0.727
+    ],
+    [
+     "film",
+     0.322
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392177.jpg": [
+    [
+     "paper",
+     0.903
+    ],
+    [
+     "film",
+     0.703
+    ],
+    [
+     "film",
+     0.514
+    ],
+    [
+     "film",
+     0.489
+    ],
+    [
+     "paper",
+     0.342
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522362.jpg": [
+    [
+     "paper",
+     0.911
+    ],
+    [
+     "plastic",
+     0.279
+    ],
+    [
+     "film",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522484.jpg": [
+    [
+     "paper",
+     0.733
+    ],
+    [
+     "film",
+     0.488
+    ],
+    [
+     "film",
+     0.419
+    ],
+    [
+     "plastic",
+     0.339
+    ],
+    [
+     "film",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522499.jpg": [
+    [
+     "paper",
+     0.919
+    ],
+    [
+     "plastic",
+     0.388
+    ],
+    [
+     "film",
+     0.387
+    ],
+    [
+     "film",
+     0.331
+    ],
+    [
+     "film",
+     0.325
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522513.jpg": [
+    [
+     "paper",
+     0.888
+    ],
+    [
+     "film",
+     0.318
+    ],
+    [
+     "plastic",
+     0.263
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522526.jpg": [
+    [
+     "paper",
+     0.694
+    ],
+    [
+     "plastic",
+     0.596
+    ],
+    [
+     "metal",
+     0.512
+    ],
+    [
+     "film",
+     0.339
+    ],
+    [
+     "film",
+     0.288
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522540.jpg": [
+    [
+     "paper",
+     0.886
+    ],
+    [
+     "plastic",
+     0.427
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522553.jpg": [
+    [
+     "paper",
+     0.885
+    ],
+    [
+     "film",
+     0.492
+    ],
+    [
+     "film",
+     0.316
+    ],
+    [
+     "plastic",
+     0.27
+    ],
+    [
+     "film",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829833.jpg": [
+    [
+     "paper",
+     0.8
+    ],
+    [
+     "film",
+     0.749
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829876.jpg": [
+    [
+     "paper",
+     0.826
+    ],
+    [
+     "film",
+     0.542
+    ],
+    [
+     "plastic",
+     0.424
+    ],
+    [
+     "film",
+     0.419
+    ],
+    [
+     "plastic",
+     0.372
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829892.jpg": [
+    [
+     "paper",
+     0.558
+    ],
+    [
+     "film",
+     0.555
+    ],
+    [
+     "paper",
+     0.551
+    ],
+    [
+     "paper",
+     0.534
+    ],
+    [
+     "film",
+     0.388
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829908.jpg": [
+    [
+     "paper",
+     0.571
+    ],
+    [
+     "paper",
+     0.537
+    ],
+    [
+     "film",
+     0.537
+    ],
+    [
+     "paper",
+     0.501
+    ],
+    [
+     "film",
+     0.317
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829925.jpg": [
+    [
+     "paper",
+     0.89
+    ],
+    [
+     "film",
+     0.542
+    ],
+    [
+     "paper",
+     0.466
+    ],
+    [
+     "film",
+     0.422
+    ],
+    [
+     "plastic",
+     0.399
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829944.jpg": [
+    [
+     "paper",
+     0.928
+    ],
+    [
+     "film",
+     0.647
+    ],
+    [
+     "plastic",
+     0.425
+    ],
+    [
+     "film",
+     0.322
+    ],
+    [
+     "film",
+     0.312
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829962.jpg": [
+    [
+     "paper",
+     0.905
+    ],
+    [
+     "plastic",
+     0.477
+    ],
+    [
+     "film",
+     0.36
+    ],
+    [
+     "plastic",
+     0.317
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829979.jpg": [
+    [
+     "paper",
+     0.864
+    ],
+    [
+     "film",
+     0.453
+    ],
+    [
+     "film",
+     0.387
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040184.jpg": [
+    [
+     "film",
+     0.817
+    ],
+    [
+     "paper",
+     0.542
+    ],
+    [
+     "plastic",
+     0.381
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040229.jpg": [
+    [
+     "film",
+     0.8
+    ],
+    [
+     "paper",
+     0.586
+    ],
+    [
+     "plastic",
+     0.335
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040241.jpg": [
+    [
+     "paper",
+     0.795
+    ],
+    [
+     "film",
+     0.591
+    ],
+    [
+     "paper",
+     0.443
+    ],
+    [
+     "film",
+     0.383
+    ],
+    [
+     "paper",
+     0.383
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040253.jpg": [
+    [
+     "film",
+     0.658
+    ],
+    [
+     "paper",
+     0.598
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040266.jpg": [
+    [
+     "plastic",
+     0.858
+    ],
+    [
+     "paper",
+     0.696
+    ],
+    [
+     "film",
+     0.287
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040278.jpg": [
+    [
+     "paper",
+     0.869
+    ],
+    [
+     "plastic",
+     0.489
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040290.jpg": [
+    [
+     "plastic",
+     0.71
+    ],
+    [
+     "paper",
+     0.465
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040302.jpg": [
+    [
+     "paper",
+     0.924
+    ],
+    [
+     "plastic",
+     0.371
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040315.jpg": [
+    [
+     "plastic",
+     0.917
+    ],
+    [
+     "paper",
+     0.415
+    ],
+    [
+     "plastic",
+     0.339
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151018.jpg": [
+    [
+     "film",
+     0.77
+    ],
+    [
+     "paper",
+     0.595
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151115.jpg": [
+    [
+     "paper",
+     0.878
+    ],
+    [
+     "film",
+     0.433
+    ],
+    [
+     "film",
+     0.301
+    ],
+    [
+     "film",
+     0.291
+    ],
+    [
+     "plastic",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151129.jpg": [
+    [
+     "paper",
+     0.781
+    ],
+    [
+     "film",
+     0.472
+    ],
+    [
+     "plastic",
+     0.276
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151143.jpg": [
+    [
+     "paper",
+     0.523
+    ],
+    [
+     "film",
+     0.501
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151156.jpg": [
+    [
+     "paper",
+     0.886
+    ],
+    [
+     "film",
+     0.418
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151170.jpg": [
+    [
+     "paper",
+     0.581
+    ],
+    [
+     "film",
+     0.448
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151184.jpg": [
+    [
+     "paper",
+     0.899
+    ],
+    [
+     "film",
+     0.465
+    ],
+    [
+     "plastic",
+     0.338
+    ],
+    [
+     "paper",
+     0.306
+    ],
+    [
+     "paper",
+     0.27
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151198.jpg": [
+    [
+     "paper",
+     0.908
+    ],
+    [
+     "film",
+     0.386
+    ],
+    [
+     "film",
+     0.361
+    ],
+    [
+     "paper",
+     0.277
+    ],
+    [
+     "plastic",
+     0.273
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151212.jpg": [
+    [
+     "paper",
+     0.749
+    ],
+    [
+     "film",
+     0.627
+    ],
+    [
+     "plastic",
+     0.382
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151225.jpg": [
+    [
+     "paper",
+     0.917
+    ],
+    [
+     "film",
+     0.547
+    ],
+    [
+     "film",
+     0.455
+    ],
+    [
+     "plastic",
+     0.392
+    ],
+    [
+     "film",
+     0.309
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151238.jpg": [
+    [
+     "paper",
+     0.828
+    ],
+    [
+     "film",
+     0.523
+    ],
+    [
+     "film",
+     0.385
+    ],
+    [
+     "plastic",
+     0.334
+    ],
+    [
+     "paper",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151250.jpg": [
+    [
+     "paper",
+     0.86
+    ],
+    [
+     "film",
+     0.411
+    ],
+    [
+     "plastic",
+     0.354
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290327.jpg": [
+    [
+     "film",
+     0.496
+    ],
+    [
+     "film",
+     0.419
+    ],
+    [
+     "film",
+     0.356
+    ],
+    [
+     "paper",
+     0.339
+    ],
+    [
+     "paper",
+     0.307
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290361.jpg": [
+    [
+     "paper",
+     0.676
+    ],
+    [
+     "paper",
+     0.376
+    ],
+    [
+     "paper",
+     0.343
+    ],
+    [
+     "paper",
+     0.317
+    ],
+    [
+     "film",
+     0.286
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290375.jpg": [
+    [
+     "paper",
+     0.912
+    ],
+    [
+     "film",
+     0.356
+    ],
+    [
+     "film",
+     0.306
+    ],
+    [
+     "film",
+     0.292
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290389.jpg": [
+    [
+     "paper",
+     0.935
+    ],
+    [
+     "film",
+     0.38
+    ],
+    [
+     "plastic",
+     0.316
+    ],
+    [
+     "film",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290402.jpg": [
+    [
+     "paper",
+     0.85
+    ],
+    [
+     "paper",
+     0.302
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290417.jpg": [
+    [
+     "paper",
+     0.542
+    ],
+    [
+     "film",
+     0.316
+    ],
+    [
+     "paper",
+     0.297
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290430.jpg": [
+    [
+     "paper",
+     0.865
+    ],
+    [
+     "film",
+     0.45
+    ],
+    [
+     "film",
+     0.402
+    ],
+    [
+     "film",
+     0.387
+    ],
+    [
+     "film",
+     0.359
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290444.jpg": [
+    [
+     "paper",
+     0.903
+    ],
+    [
+     "film",
+     0.482
+    ],
+    [
+     "film",
+     0.32
+    ],
+    [
+     "film",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013546.jpg": [
+    [
+     "paper",
+     0.857
+    ],
+    [
+     "film",
+     0.445
+    ],
+    [
+     "paper",
+     0.32
+    ],
+    [
+     "plastic",
+     0.282
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013630.jpg": [
+    [
+     "paper",
+     0.498
+    ],
+    [
+     "film",
+     0.265
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013646.jpg": [
+    [
+     "paper",
+     0.86
+    ],
+    [
+     "plastic",
+     0.35
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013661.jpg": [
+    [
+     "paper",
+     0.878
+    ],
+    [
+     "plastic",
+     0.65
+    ],
+    [
+     "film",
+     0.331
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013676.jpg": [
+    [
+     "paper",
+     0.919
+    ],
+    [
+     "plastic",
+     0.257
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013692.jpg": [
+    [
+     "paper",
+     0.771
+    ],
+    [
+     "paper",
+     0.74
+    ],
+    [
+     "paper",
+     0.502
+    ],
+    [
+     "paper",
+     0.341
+    ],
+    [
+     "plastic",
+     0.312
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013709.jpg": [
+    [
+     "paper",
+     0.931
+    ],
+    [
+     "paper",
+     0.349
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132474.jpg": [
+    [
+     "paper",
+     0.736
+    ],
+    [
+     "paper",
+     0.665
+    ],
+    [
+     "plastic",
+     0.66
+    ],
+    [
+     "paper",
+     0.597
+    ],
+    [
+     "film",
+     0.549
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132488.jpg": [
+    [
+     "film",
+     0.757
+    ],
+    [
+     "paper",
+     0.596
+    ],
+    [
+     "paper",
+     0.306
+    ],
+    [
+     "film",
+     0.297
+    ],
+    [
+     "plastic",
+     0.269
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132502.jpg": [
+    [
+     "plastic",
+     0.322
+    ],
+    [
+     "film",
+     0.265
+    ],
+    [
+     "film",
+     0.263
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132515.jpg": [
+    [
+     "paper",
+     0.857
+    ],
+    [
+     "plastic",
+     0.662
+    ],
+    [
+     "film",
+     0.309
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132529.jpg": [
+    [
+     "plastic",
+     0.882
+    ],
+    [
+     "paper",
+     0.626
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132542.jpg": [
+    [
+     "paper",
+     0.867
+    ],
+    [
+     "film",
+     0.461
+    ],
+    [
+     "plastic",
+     0.433
+    ],
+    [
+     "film",
+     0.424
+    ],
+    [
+     "plastic",
+     0.423
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132557.jpg": [
+    [
+     "plastic",
+     0.707
+    ],
+    [
+     "paper",
+     0.696
+    ],
+    [
+     "film",
+     0.347
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132571.jpg": [
+    [
+     "plastic",
+     0.602
+    ],
+    [
+     "paper",
+     0.37
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132585.jpg": [
+    [
+     "plastic",
+     0.587
+    ],
+    [
+     "paper",
+     0.367
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132598.jpg": [
+    [
+     "paper",
+     0.812
+    ],
+    [
+     "plastic",
+     0.76
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132612.jpg": [
+    [
+     "paper",
+     0.877
+    ],
+    [
+     "plastic",
+     0.472
+    ],
+    [
+     "film",
+     0.438
+    ],
+    [
+     "film",
+     0.388
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132625.jpg": [
+    [
+     "plastic",
+     0.906
+    ],
+    [
+     "plastic",
+     0.721
+    ],
+    [
+     "paper",
+     0.525
+    ],
+    [
+     "film",
+     0.322
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261708.jpg": [
+    [
+     "paper",
+     0.922
+    ],
+    [
+     "plastic",
+     0.402
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261722.jpg": [
+    [
+     "paper",
+     0.564
+    ],
+    [
+     "paper",
+     0.361
+    ],
+    [
+     "paper",
+     0.335
+    ],
+    [
+     "film",
+     0.294
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261737.jpg": [
+    [
+     "paper",
+     0.887
+    ],
+    [
+     "plastic",
+     0.675
+    ],
+    [
+     "film",
+     0.565
+    ],
+    [
+     "film",
+     0.435
+    ],
+    [
+     "paper",
+     0.381
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261750.jpg": [
+    [
+     "paper",
+     0.91
+    ],
+    [
+     "film",
+     0.375
+    ],
+    [
+     "plastic",
+     0.36
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261764.jpg": [
+    [
+     "paper",
+     0.734
+    ],
+    [
+     "film",
+     0.697
+    ],
+    [
+     "plastic",
+     0.549
+    ],
+    [
+     "plastic",
+     0.349
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261778.jpg": [
+    [
+     "paper",
+     0.846
+    ],
+    [
+     "plastic",
+     0.635
+    ],
+    [
+     "film",
+     0.402
+    ],
+    [
+     "plastic",
+     0.351
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/ storage emulated 0 Android data com.miui.gallery cache SecurityShare 1796752594930.jpg": [
+    [
+     "paper",
+     0.885
+    ],
+    [
+     "plastic",
+     0.385
+    ],
+    [
+     "paper",
+     0.318
+    ],
+    [
+     "film",
+     0.267
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594899.jpg": [
+    [
+     "paper",
+     0.938
+    ],
+    [
+     "film",
+     0.273
+    ],
+    [
+     "film",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594915.jpg": [
+    [
+     "paper",
+     0.925
+    ],
+    [
+     "film",
+     0.366
+    ],
+    [
+     "paper",
+     0.325
+    ],
+    [
+     "film",
+     0.289
+    ],
+    [
+     "film",
+     0.276
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594946.jpg": [
+    [
+     "paper",
+     0.712
+    ],
+    [
+     "paper",
+     0.57
+    ],
+    [
+     "paper",
+     0.336
+    ],
+    [
+     "paper",
+     0.333
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594962.jpg": [
+    [
+     "paper",
+     0.872
+    ],
+    [
+     "paper",
+     0.264
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594976.jpg": [
+    [
+     "paper",
+     0.765
+    ],
+    [
+     "film",
+     0.354
+    ],
+    [
+     "paper",
+     0.345
+    ],
+    [
+     "plastic",
+     0.324
+    ],
+    [
+     "film",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669793.jpg": [
+    [
+     "paper",
+     0.92
+    ],
+    [
+     "film",
+     0.458
+    ],
+    [
+     "paper",
+     0.347
+    ],
+    [
+     "paper",
+     0.331
+    ],
+    [
+     "film",
+     0.32
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669807.jpg": [
+    [
+     "paper",
+     0.855
+    ],
+    [
+     "paper",
+     0.423
+    ],
+    [
+     "film",
+     0.404
+    ],
+    [
+     "paper",
+     0.33
+    ],
+    [
+     "film",
+     0.311
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669821.jpg": [
+    [
+     "paper",
+     0.934
+    ],
+    [
+     "film",
+     0.451
+    ],
+    [
+     "plastic",
+     0.389
+    ],
+    [
+     "film",
+     0.312
+    ],
+    [
+     "paper",
+     0.295
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669834.jpg": [
+    [
+     "paper",
+     0.94
+    ],
+    [
+     "film",
+     0.439
+    ],
+    [
+     "paper",
+     0.299
+    ],
+    [
+     "plastic",
+     0.287
+    ],
+    [
+     "paper",
+     0.278
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669848.jpg": [
+    [
+     "paper",
+     0.916
+    ],
+    [
+     "paper",
+     0.57
+    ],
+    [
+     "film",
+     0.393
+    ],
+    [
+     "paper",
+     0.314
+    ],
+    [
+     "film",
+     0.306
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669861.jpg": [
+    [
+     "paper",
+     0.904
+    ],
+    [
+     "film",
+     0.344
+    ],
+    [
+     "film",
+     0.331
+    ],
+    [
+     "paper",
+     0.26
+    ],
+    [
+     "film",
+     0.251
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669875.jpg": [
+    [
+     "paper",
+     0.916
+    ],
+    [
+     "paper",
+     0.369
+    ],
+    [
+     "film",
+     0.369
+    ],
+    [
+     "film",
+     0.308
+    ],
+    [
+     "plastic",
+     0.29
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669888.jpg": [
+    [
+     "paper",
+     0.916
+    ],
+    [
+     "film",
+     0.397
+    ],
+    [
+     "film",
+     0.364
+    ],
+    [
+     "plastic",
+     0.308
+    ],
+    [
+     "film",
+     0.255
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669902.jpg": [
+    [
+     "paper",
+     0.934
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815138.jpg": [
+    [
+     "paper",
+     0.905
+    ],
+    [
+     "paper",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815165.jpg": [
+    [
+     "paper",
+     0.898
+    ],
+    [
+     "film",
+     0.271
+    ],
+    [
+     "plastic",
+     0.257
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815183.jpg": [
+    [
+     "paper",
+     0.844
+    ],
+    [
+     "plastic",
+     0.482
+    ],
+    [
+     "film",
+     0.431
+    ],
+    [
+     "metal",
+     0.322
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815197.jpg": [
+    [
+     "plastic",
+     0.76
+    ],
+    [
+     "film",
+     0.514
+    ],
+    [
+     "paper",
+     0.427
+    ],
+    [
+     "film",
+     0.384
+    ],
+    [
+     "metal",
+     0.346
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815211.jpg": [
+    [
+     "paper",
+     0.724
+    ],
+    [
+     "film",
+     0.542
+    ],
+    [
+     "film",
+     0.469
+    ],
+    [
+     "plastic",
+     0.464
+    ],
+    [
+     "plastic",
+     0.33
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815224.jpg": [
+    [
+     "plastic",
+     0.621
+    ],
+    [
+     "paper",
+     0.62
+    ],
+    [
+     "film",
+     0.512
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815237.jpg": [
+    [
+     "plastic",
+     0.86
+    ],
+    [
+     "paper",
+     0.428
+    ],
+    [
+     "film",
+     0.305
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/14/1796753221984.jpg": [
+    [
+     "paper",
+     0.828
+    ],
+    [
+     "paper",
+     0.557
+    ],
+    [
+     "paper",
+     0.432
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/14/1796753222014.jpg": [
+    [
+     "paper",
+     0.406
+    ],
+    [
+     "paper",
+     0.376
+    ],
+    [
+     "paper",
+     0.286
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/14/1796753222032.jpg": [
+    [
+     "paper",
+     0.52
+    ],
+    [
+     "paper",
+     0.361
+    ],
+    [
+     "paper",
+     0.357
+    ],
+    [
+     "paper",
+     0.268
+    ],
+    [
+     "paper",
+     0.251
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/14/1796753222048.jpg": [
+    [
+     "paper",
+     0.462
+    ],
+    [
+     "paper",
+     0.436
+    ],
+    [
+     "paper",
+     0.263
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/01/1796549342241.jpg": [
+    [
+     "paper",
+     0.764
+    ],
+    [
+     "film",
+     0.461
+    ],
+    [
+     "film",
+     0.414
+    ],
+    [
+     "paper",
+     0.326
+    ],
+    [
+     "plastic",
+     0.314
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/01/1796549342256.jpg": [
+    [
+     "film",
+     0.571
+    ],
+    [
+     "paper",
+     0.564
+    ],
+    [
+     "film",
+     0.352
+    ],
+    [
+     "film",
+     0.341
+    ],
+    [
+     "paper",
+     0.34
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/01/1796549342270.jpg": [
+    [
+     "plastic",
+     0.937
+    ],
+    [
+     "plastic",
+     0.576
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/01/1796549342282.jpg": [
+    [
+     "plastic",
+     0.777
+    ],
+    [
+     "film",
+     0.504
+    ],
+    [
+     "paper",
+     0.427
+    ],
+    [
+     "plastic",
+     0.401
+    ],
+    [
+     "plastic",
+     0.397
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342295.jpg": [
+    [
+     "plastic",
+     0.925
+    ],
+    [
+     "plastic",
+     0.427
+    ],
+    [
+     "metal",
+     0.332
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342307.jpg": [
+    [
+     "film",
+     0.634
+    ],
+    [
+     "film",
+     0.357
+    ],
+    [
+     "paper",
+     0.356
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342320.jpg": [
+    [
+     "paper",
+     0.59
+    ],
+    [
+     "plastic",
+     0.357
+    ],
+    [
+     "film",
+     0.351
+    ],
+    [
+     "plastic",
+     0.298
+    ],
+    [
+     "paper",
+     0.254
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342333.jpg": [
+    [
+     "plastic",
+     0.939
+    ],
+    [
+     "plastic",
+     0.269
+    ],
+    [
+     "film",
+     0.255
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342345.jpg": [
+    [
+     "plastic",
+     0.906
+    ],
+    [
+     "metal",
+     0.565
+    ],
+    [
+     "metal",
+     0.293
+    ],
+    [
+     "metal",
+     0.292
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342357.jpg": [
+    [
+     "paper",
+     0.329
+    ],
+    [
+     "paper",
+     0.307
+    ],
+    [
+     "film",
+     0.3
+    ],
+    [
+     "metal",
+     0.25
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342370.jpg": [
+    [
+     "plastic",
+     0.258
+    ],
+    [
+     "plastic",
+     0.25
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342383.jpg": [
+    [
+     "plastic",
+     0.899
+    ],
+    [
+     "film",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342395.jpg": [
+    [
+     "plastic",
+     0.941
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342408.jpg": [
+    [
+     "plastic",
+     0.946
+    ],
+    [
+     "paper",
+     0.497
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342421.jpg": [
+    [
+     "plastic",
+     0.922
+    ],
+    [
+     "paper",
+     0.712
+    ],
+    [
+     "film",
+     0.363
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342433.jpg": [
+    [
+     "plastic",
+     0.912
+    ],
+    [
+     "glass",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342446.jpg": [
+    [
+     "film",
+     0.398
+    ],
+    [
+     "film",
+     0.377
+    ],
+    [
+     "plastic",
+     0.26
+    ],
+    [
+     "film",
+     0.254
+    ],
+    [
+     "film",
+     0.252
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342458.jpg": [
+    [
+     "plastic",
+     0.901
+    ],
+    [
+     "film",
+     0.731
+    ],
+    [
+     "paper",
+     0.472
+    ],
+    [
+     "plastic",
+     0.33
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342471.jpg": [
+    [
+     "film",
+     0.764
+    ],
+    [
+     "film",
+     0.755
+    ],
+    [
+     "film",
+     0.588
+    ],
+    [
+     "plastic",
+     0.55
+    ],
+    [
+     "plastic",
+     0.549
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342484.jpg": [
+    [
+     "plastic",
+     0.884
+    ],
+    [
+     "paper",
+     0.296
+    ],
+    [
+     "film",
+     0.284
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342497.jpg": [
+    [
+     "plastic",
+     0.952
+    ],
+    [
+     "film",
+     0.602
+    ],
+    [
+     "plastic",
+     0.412
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342510.jpg": [
+    [
+     "plastic",
+     0.954
+    ],
+    [
+     "film",
+     0.698
+    ],
+    [
+     "paper",
+     0.559
+    ],
+    [
+     "film",
+     0.459
+    ],
+    [
+     "film",
+     0.332
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342523.jpg": [
+    [
+     "plastic",
+     0.96
+    ],
+    [
+     "paper",
+     0.865
+    ],
+    [
+     "paper",
+     0.712
+    ],
+    [
+     "film",
+     0.588
+    ],
+    [
+     "plastic",
+     0.578
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342535.jpg": [
+    [
+     "film",
+     0.447
+    ],
+    [
+     "film",
+     0.371
+    ],
+    [
+     "film",
+     0.319
+    ],
+    [
+     "paper",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342548.jpg": [
+    [
+     "film",
+     0.638
+    ],
+    [
+     "film",
+     0.486
+    ],
+    [
+     "plastic",
+     0.472
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342560.jpg": [
+    [
+     "plastic",
+     0.721
+    ],
+    [
+     "plastic",
+     0.635
+    ],
+    [
+     "film",
+     0.441
+    ],
+    [
+     "metal",
+     0.393
+    ],
+    [
+     "film",
+     0.352
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342573.jpg": [
+    [
+     "plastic",
+     0.771
+    ],
+    [
+     "film",
+     0.482
+    ],
+    [
+     "plastic",
+     0.451
+    ],
+    [
+     "film",
+     0.325
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342585.jpg": [
+    [
+     "plastic",
+     0.789
+    ],
+    [
+     "film",
+     0.565
+    ],
+    [
+     "plastic",
+     0.301
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342598.jpg": [
+    [
+     "plastic",
+     0.884
+    ],
+    [
+     "film",
+     0.376
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342610.jpg": [
+    [
+     "plastic",
+     0.874
+    ],
+    [
+     "paper",
+     0.33
+    ],
+    [
+     "paper",
+     0.292
+    ],
+    [
+     "film",
+     0.286
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342623.jpg": [
+    [
+     "paper",
+     0.329
+    ],
+    [
+     "film",
+     0.268
+    ],
+    [
+     "paper",
+     0.258
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342635.jpg": [
+    [
+     "film",
+     0.524
+    ],
+    [
+     "plastic",
+     0.498
+    ],
+    [
+     "plastic",
+     0.355
+    ],
+    [
+     "plastic",
+     0.337
+    ],
+    [
+     "film",
+     0.302
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342648.jpg": [
+    [
+     "film",
+     0.689
+    ],
+    [
+     "plastic",
+     0.411
+    ],
+    [
+     "paper",
+     0.278
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342660.jpg": [
+    [
+     "plastic",
+     0.832
+    ],
+    [
+     "film",
+     0.487
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342673.jpg": [
+    [
+     "plastic",
+     0.953
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342685.jpg": [
+    [
+     "plastic",
+     0.828
+    ],
+    [
+     "film",
+     0.356
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342698.jpg": [
+    [
+     "plastic",
+     0.81
+    ],
+    [
+     "film",
+     0.502
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796686867760.jpg": [
+    [
+     "plastic",
+     0.903
+    ],
+    [
+     "other",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796686867780.jpg": [
+    [
+     "plastic",
+     0.894
+    ],
+    [
+     "film",
+     0.491
+    ],
+    [
+     "film",
+     0.443
+    ],
+    [
+     "paper",
+     0.403
+    ],
+    [
+     "film",
+     0.4
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342710.jpg": [
+    [
+     "plastic",
+     0.877
+    ],
+    [
+     "plastic",
+     0.76
+    ],
+    [
+     "film",
+     0.575
+    ],
+    [
+     "plastic",
+     0.395
+    ],
+    [
+     "film",
+     0.39
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342722.jpg": [
+    [
+     "plastic",
+     0.963
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342735.jpg": [
+    [
+     "plastic",
+     0.757
+    ],
+    [
+     "film",
+     0.666
+    ],
+    [
+     "film",
+     0.337
+    ],
+    [
+     "film",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342748.jpg": [
+    [
+     "plastic",
+     0.961
+    ],
+    [
+     "film",
+     0.522
+    ],
+    [
+     "paper",
+     0.267
+    ],
+    [
+     "paper",
+     0.256
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342760.jpg": [
+    [
+     "plastic",
+     0.932
+    ],
+    [
+     "paper",
+     0.739
+    ],
+    [
+     "film",
+     0.658
+    ],
+    [
+     "paper",
+     0.464
+    ],
+    [
+     "film",
+     0.457
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386897.jpg": [
+    [
+     "paper",
+     0.781
+    ],
+    [
+     "plastic",
+     0.558
+    ],
+    [
+     "paper",
+     0.408
+    ],
+    [
+     "paper",
+     0.357
+    ],
+    [
+     "film",
+     0.354
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386918.jpg": [
+    [
+     "plastic",
+     0.662
+    ],
+    [
+     "plastic",
+     0.43
+    ],
+    [
+     "paper",
+     0.397
+    ],
+    [
+     "paper",
+     0.383
+    ],
+    [
+     "glass",
+     0.331
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386935.jpg": [
+    [
+     "plastic",
+     0.957
+    ],
+    [
+     "plastic",
+     0.402
+    ],
+    [
+     "glass",
+     0.32
+    ],
+    [
+     "plastic",
+     0.28
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386950.jpg": [
+    [
+     "film",
+     0.752
+    ],
+    [
+     "paper",
+     0.683
+    ],
+    [
+     "plastic",
+     0.665
+    ],
+    [
+     "plastic",
+     0.563
+    ],
+    [
+     "film",
+     0.423
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386965.jpg": [
+    [
+     "plastic",
+     0.933
+    ],
+    [
+     "film",
+     0.675
+    ],
+    [
+     "film",
+     0.616
+    ],
+    [
+     "film",
+     0.542
+    ],
+    [
+     "film",
+     0.526
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386979.jpg": [
+    [
+     "paper",
+     0.85
+    ],
+    [
+     "film",
+     0.753
+    ],
+    [
+     "paper",
+     0.724
+    ],
+    [
+     "film",
+     0.577
+    ],
+    [
+     "paper",
+     0.498
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386993.jpg": [
+    [
+     "plastic",
+     0.682
+    ],
+    [
+     "paper",
+     0.532
+    ],
+    [
+     "film",
+     0.526
+    ],
+    [
+     "film",
+     0.514
+    ],
+    [
+     "film",
+     0.504
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610220.jpg": [
+    [
+     "paper",
+     0.594
+    ],
+    [
+     "film",
+     0.449
+    ],
+    [
+     "plastic",
+     0.368
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610242.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610260.jpg": [
+    [
+     "paper",
+     0.819
+    ],
+    [
+     "film",
+     0.398
+    ],
+    [
+     "plastic",
+     0.364
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610275.jpg": [
+    [
+     "metal",
+     0.755
+    ],
+    [
+     "other",
+     0.399
+    ],
+    [
+     "glass",
+     0.363
+    ],
+    [
+     "plastic",
+     0.352
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610289.jpg": [
+    [
+     "film",
+     0.571
+    ],
+    [
+     "other",
+     0.542
+    ],
+    [
+     "paper",
+     0.493
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610302.jpg": [
+    [
+     "film",
+     0.312
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610316.jpg": [
+    [
+     "plastic",
+     0.369
+    ],
+    [
+     "plastic",
+     0.342
+    ],
+    [
+     "film",
+     0.323
+    ],
+    [
+     "film",
+     0.321
+    ],
+    [
+     "film",
+     0.256
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610329.jpg": [
+    [
+     "film",
+     0.489
+    ],
+    [
+     "film",
+     0.422
+    ],
+    [
+     "film",
+     0.377
+    ],
+    [
+     "plastic",
+     0.347
+    ],
+    [
+     "plastic",
+     0.311
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610342.jpg": [
+    [
+     "plastic",
+     0.736
+    ],
+    [
+     "plastic",
+     0.588
+    ],
+    [
+     "film",
+     0.542
+    ],
+    [
+     "plastic",
+     0.371
+    ],
+    [
+     "film",
+     0.366
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788747.jpg": [
+    [
+     "paper",
+     0.677
+    ],
+    [
+     "paper",
+     0.529
+    ],
+    [
+     "film",
+     0.523
+    ],
+    [
+     "film",
+     0.487
+    ],
+    [
+     "film",
+     0.468
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788779.jpg": [
+    [
+     "plastic",
+     0.949
+    ],
+    [
+     "film",
+     0.451
+    ],
+    [
+     "film",
+     0.42
+    ],
+    [
+     "paper",
+     0.413
+    ],
+    [
+     "paper",
+     0.262
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788794.jpg": [
+    [
+     "plastic",
+     0.802
+    ],
+    [
+     "film",
+     0.433
+    ],
+    [
+     "paper",
+     0.401
+    ],
+    [
+     "film",
+     0.387
+    ],
+    [
+     "paper",
+     0.326
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788808.jpg": [
+    [
+     "film",
+     0.547
+    ],
+    [
+     "metal",
+     0.483
+    ],
+    [
+     "plastic",
+     0.442
+    ],
+    [
+     "paper",
+     0.396
+    ],
+    [
+     "paper",
+     0.393
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788822.jpg": [
+    [
+     "plastic",
+     0.851
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788836.jpg": [
+    [
+     "plastic",
+     0.923
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637991724.jpg": [
+    [
+     "paper",
+     0.723
+    ],
+    [
+     "paper",
+     0.712
+    ],
+    [
+     "film",
+     0.674
+    ],
+    [
+     "film",
+     0.612
+    ],
+    [
+     "film",
+     0.506
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068879.jpg": [
+    [
+     "film",
+     0.672
+    ],
+    [
+     "paper",
+     0.539
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068895.jpg": [
+    [
+     "plastic",
+     0.473
+    ],
+    [
+     "metal",
+     0.39
+    ],
+    [
+     "paper",
+     0.377
+    ],
+    [
+     "film",
+     0.363
+    ],
+    [
+     "film",
+     0.353
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068910.jpg": [
+    [
+     "plastic",
+     0.884
+    ],
+    [
+     "film",
+     0.272
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068925.jpg": [
+    [
+     "plastic",
+     0.93
+    ],
+    [
+     "plastic",
+     0.434
+    ],
+    [
+     "paper",
+     0.303
+    ],
+    [
+     "film",
+     0.252
+    ],
+    [
+     "film",
+     0.25
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068939.jpg": [
+    [
+     "plastic",
+     0.721
+    ],
+    [
+     "metal",
+     0.655
+    ],
+    [
+     "film",
+     0.448
+    ],
+    [
+     "film",
+     0.315
+    ],
+    [
+     "metal",
+     0.311
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068954.jpg": [
+    [
+     "film",
+     0.512
+    ],
+    [
+     "plastic",
+     0.38
+    ],
+    [
+     "film",
+     0.363
+    ],
+    [
+     "paper",
+     0.337
+    ],
+    [
+     "paper",
+     0.332
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068968.jpg": [
+    [
+     "film",
+     0.673
+    ],
+    [
+     "plastic",
+     0.515
+    ],
+    [
+     "paper",
+     0.324
+    ],
+    [
+     "film",
+     0.289
+    ],
+    [
+     "paper",
+     0.283
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068982.jpg": [
+    [
+     "film",
+     0.797
+    ],
+    [
+     "plastic",
+     0.459
+    ],
+    [
+     "paper",
+     0.395
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068996.jpg": [
+    [
+     "plastic",
+     0.756
+    ],
+    [
+     "film",
+     0.707
+    ],
+    [
+     "film",
+     0.281
+    ],
+    [
+     "paper",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594767.jpg": [
+    [
+     "film",
+     0.621
+    ],
+    [
+     "paper",
+     0.606
+    ],
+    [
+     "film",
+     0.417
+    ],
+    [
+     "paper",
+     0.397
+    ],
+    [
+     "paper",
+     0.385
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594806.jpg": [
+    [
+     "film",
+     0.607
+    ],
+    [
+     "paper",
+     0.522
+    ],
+    [
+     "paper",
+     0.438
+    ],
+    [
+     "film",
+     0.428
+    ],
+    [
+     "film",
+     0.394
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594826.jpg": [
+    [
+     "film",
+     0.449
+    ],
+    [
+     "film",
+     0.417
+    ],
+    [
+     "paper",
+     0.381
+    ],
+    [
+     "paper",
+     0.361
+    ],
+    [
+     "metal",
+     0.36
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594844.jpg": [
+    [
+     "film",
+     0.561
+    ],
+    [
+     "paper",
+     0.483
+    ],
+    [
+     "paper",
+     0.451
+    ],
+    [
+     "film",
+     0.447
+    ],
+    [
+     "paper",
+     0.404
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594859.jpg": [
+    [
+     "plastic",
+     0.889
+    ],
+    [
+     "metal",
+     0.389
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594874.jpg": [
+    [
+     "film",
+     0.771
+    ],
+    [
+     "paper",
+     0.673
+    ],
+    [
+     "plastic",
+     0.509
+    ],
+    [
+     "paper",
+     0.42
+    ],
+    [
+     "film",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594888.jpg": [
+    [
+     "film",
+     0.678
+    ],
+    [
+     "plastic",
+     0.67
+    ],
+    [
+     "other",
+     0.524
+    ],
+    [
+     "paper",
+     0.516
+    ],
+    [
+     "paper",
+     0.338
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594901.jpg": [
+    [
+     "film",
+     0.662
+    ],
+    [
+     "plastic",
+     0.657
+    ],
+    [
+     "plastic",
+     0.38
+    ],
+    [
+     "film",
+     0.269
+    ],
+    [
+     "paper",
+     0.252
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594915.jpg": [
+    [
+     "film",
+     0.627
+    ],
+    [
+     "film",
+     0.622
+    ],
+    [
+     "film",
+     0.464
+    ],
+    [
+     "paper",
+     0.411
+    ],
+    [
+     "paper",
+     0.391
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748124.jpg": [
+    [
+     "plastic",
+     0.764
+    ],
+    [
+     "film",
+     0.308
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748140.jpg": [
+    [
+     "plastic",
+     0.45
+    ],
+    [
+     "paper",
+     0.399
+    ],
+    [
+     "plastic",
+     0.384
+    ],
+    [
+     "plastic",
+     0.311
+    ],
+    [
+     "film",
+     0.283
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748155.jpg": [
+    [
+     "plastic",
+     0.716
+    ],
+    [
+     "metal",
+     0.601
+    ],
+    [
+     "film",
+     0.258
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748169.jpg": [
+    [
+     "metal",
+     0.743
+    ],
+    [
+     "plastic",
+     0.444
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748182.jpg": [
+    [
+     "film",
+     0.644
+    ],
+    [
+     "film",
+     0.606
+    ],
+    [
+     "film",
+     0.495
+    ],
+    [
+     "film",
+     0.476
+    ],
+    [
+     "paper",
+     0.335
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748197.jpg": [
+    [
+     "film",
+     0.552
+    ],
+    [
+     "film",
+     0.372
+    ],
+    [
+     "film",
+     0.283
+    ],
+    [
+     "film",
+     0.276
+    ],
+    [
+     "film",
+     0.265
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748210.jpg": [
+    [
+     "plastic",
+     0.749
+    ],
+    [
+     "film",
+     0.389
+    ],
+    [
+     "film",
+     0.335
+    ],
+    [
+     "paper",
+     0.328
+    ],
+    [
+     "plastic",
+     0.321
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748225.jpg": [
+    [
+     "plastic",
+     0.858
+    ],
+    [
+     "film",
+     0.499
+    ],
+    [
+     "plastic",
+     0.418
+    ],
+    [
+     "metal",
+     0.411
+    ],
+    [
+     "film",
+     0.378
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947264.jpg": [
+    [
+     "film",
+     0.823
+    ],
+    [
+     "paper",
+     0.514
+    ],
+    [
+     "plastic",
+     0.283
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947278.jpg": [
+    [
+     "plastic",
+     0.86
+    ],
+    [
+     "plastic",
+     0.674
+    ],
+    [
+     "film",
+     0.382
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947291.jpg": [
+    [
+     "film",
+     0.88
+    ],
+    [
+     "paper",
+     0.527
+    ],
+    [
+     "plastic",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947304.jpg": [
+    [
+     "paper",
+     0.613
+    ],
+    [
+     "plastic",
+     0.438
+    ],
+    [
+     "film",
+     0.433
+    ],
+    [
+     "film",
+     0.353
+    ],
+    [
+     "metal",
+     0.319
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947317.jpg": [
+    [
+     "plastic",
+     0.609
+    ],
+    [
+     "film",
+     0.596
+    ],
+    [
+     "plastic",
+     0.573
+    ],
+    [
+     "metal",
+     0.38
+    ],
+    [
+     "film",
+     0.296
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947330.jpg": [
+    [
+     "plastic",
+     0.951
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947343.jpg": [
+    [
+     "plastic",
+     0.931
+    ],
+    [
+     "film",
+     0.58
+    ],
+    [
+     "film",
+     0.448
+    ],
+    [
+     "paper",
+     0.383
+    ],
+    [
+     "film",
+     0.317
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947355.jpg": [
+    [
+     "plastic",
+     0.939
+    ],
+    [
+     "film",
+     0.322
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947368.jpg": [
+    [
+     "plastic",
+     0.924
+    ],
+    [
+     "paper",
+     0.263
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947381.jpg": [
+    [
+     "plastic",
+     0.922
+    ],
+    [
+     "paper",
+     0.328
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947394.jpg": [
+    [
+     "plastic",
+     0.936
+    ],
+    [
+     "paper",
+     0.3
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932017.jpg": [
+    [
+     "plastic",
+     0.943
+    ],
+    [
+     "plastic",
+     0.485
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932039.jpg": [
+    [
+     "plastic",
+     0.919
+    ],
+    [
+     "metal",
+     0.25
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932058.jpg": [
+    [
+     "plastic",
+     0.868
+    ],
+    [
+     "metal",
+     0.517
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932073.jpg": [
+    [
+     "plastic",
+     0.956
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932087.jpg": [
+    [
+     "plastic",
+     0.925
+    ],
+    [
+     "film",
+     0.405
+    ],
+    [
+     "metal",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932100.jpg": [
+    [
+     "plastic",
+     0.649
+    ],
+    [
+     "paper",
+     0.62
+    ],
+    [
+     "film",
+     0.442
+    ],
+    [
+     "paper",
+     0.257
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932113.jpg": [
+    [
+     "plastic",
+     0.884
+    ],
+    [
+     "paper",
+     0.788
+    ],
+    [
+     "paper",
+     0.51
+    ],
+    [
+     "plastic",
+     0.426
+    ],
+    [
+     "plastic",
+     0.377
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474205.jpg": [
+    [
+     "paper",
+     0.695
+    ],
+    [
+     "film",
+     0.59
+    ],
+    [
+     "plastic",
+     0.43
+    ],
+    [
+     "metal",
+     0.256
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474221.jpg": [
+    [
+     "plastic",
+     0.865
+    ],
+    [
+     "film",
+     0.593
+    ],
+    [
+     "paper",
+     0.367
+    ],
+    [
+     "metal",
+     0.32
+    ],
+    [
+     "paper",
+     0.306
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474234.jpg": [
+    [
+     "plastic",
+     0.889
+    ],
+    [
+     "film",
+     0.506
+    ],
+    [
+     "paper",
+     0.348
+    ],
+    [
+     "paper",
+     0.346
+    ],
+    [
+     "film",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474247.jpg": [
+    [
+     "metal",
+     0.767
+    ],
+    [
+     "plastic",
+     0.329
+    ],
+    [
+     "film",
+     0.284
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474260.jpg": [
+    [
+     "plastic",
+     0.821
+    ],
+    [
+     "film",
+     0.316
+    ],
+    [
+     "metal",
+     0.309
+    ],
+    [
+     "film",
+     0.26
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474272.jpg": [
+    [
+     "plastic",
+     0.706
+    ],
+    [
+     "film",
+     0.575
+    ],
+    [
+     "paper",
+     0.361
+    ],
+    [
+     "film",
+     0.33
+    ],
+    [
+     "metal",
+     0.277
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474285.jpg": [
+    [
+     "plastic",
+     0.893
+    ],
+    [
+     "film",
+     0.412
+    ],
+    [
+     "film",
+     0.323
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474297.jpg": [
+    [
+     "plastic",
+     0.948
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684536994.jpg": [
+    [
+     "plastic",
+     0.935
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684537012.jpg": [
+    [
+     "plastic",
+     0.943
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684537028.jpg": [
+    [
+     "film",
+     0.789
+    ],
+    [
+     "paper",
+     0.582
+    ],
+    [
+     "paper",
+     0.51
+    ],
+    [
+     "film",
+     0.446
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615590.jpg": [
+    [
+     "plastic",
+     0.946
+    ],
+    [
+     "film",
+     0.396
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615604.jpg": [
+    [
+     "plastic",
+     0.948
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615617.jpg": [
+    [
+     "plastic",
+     0.947
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615630.jpg": [
+    [
+     "plastic",
+     0.947
+    ],
+    [
+     "paper",
+     0.292
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615643.jpg": [
+    [
+     "plastic",
+     0.937
+    ],
+    [
+     "paper",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615656.jpg": [
+    [
+     "plastic",
+     0.938
+    ],
+    [
+     "film",
+     0.575
+    ],
+    [
+     "film",
+     0.55
+    ],
+    [
+     "paper",
+     0.371
+    ],
+    [
+     "film",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615669.jpg": [
+    [
+     "plastic",
+     0.936
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615681.jpg": [
+    [
+     "plastic",
+     0.956
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615694.jpg": [
+    [
+     "plastic",
+     0.876
+    ],
+    [
+     "metal",
+     0.478
+    ],
+    [
+     "film",
+     0.314
+    ],
+    [
+     "film",
+     0.282
+    ],
+    [
+     "film",
+     0.257
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684708160.jpg": [
+    [
+     "film",
+     0.749
+    ],
+    [
+     "plastic",
+     0.688
+    ],
+    [
+     "paper",
+     0.435
+    ],
+    [
+     "paper",
+     0.434
+    ],
+    [
+     "plastic",
+     0.364
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684708174.jpg": [
+    [
+     "plastic",
+     0.884
+    ],
+    [
+     "paper",
+     0.788
+    ],
+    [
+     "paper",
+     0.51
+    ],
+    [
+     "plastic",
+     0.426
+    ],
+    [
+     "plastic",
+     0.377
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305729.jpg": [
+    [
+     "plastic",
+     0.866
+    ],
+    [
+     "metal",
+     0.362
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305749.jpg": [
+    [
+     "plastic",
+     0.752
+    ],
+    [
+     "film",
+     0.517
+    ],
+    [
+     "paper",
+     0.462
+    ],
+    [
+     "metal",
+     0.288
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305765.jpg": [
+    [
+     "plastic",
+     0.897
+    ],
+    [
+     "metal",
+     0.359
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305778.jpg": [
+    [
+     "plastic",
+     0.927
+    ],
+    [
+     "paper",
+     0.251
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305791.jpg": [
+    [
+     "plastic",
+     0.934
+    ],
+    [
+     "film",
+     0.347
+    ],
+    [
+     "paper",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402610.jpg": [
+    [
+     "film",
+     0.823
+    ],
+    [
+     "paper",
+     0.385
+    ],
+    [
+     "plastic",
+     0.305
+    ],
+    [
+     "metal",
+     0.252
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402623.jpg": [
+    [
+     "plastic",
+     0.923
+    ],
+    [
+     "film",
+     0.373
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402636.jpg": [
+    [
+     "plastic",
+     0.927
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402649.jpg": [
+    [
+     "plastic",
+     0.866
+    ],
+    [
+     "metal",
+     0.362
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402662.jpg": [
+    [
+     "plastic",
+     0.934
+    ],
+    [
+     "film",
+     0.347
+    ],
+    [
+     "paper",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485833.jpg": [
+    [
+     "film",
+     0.789
+    ],
+    [
+     "paper",
+     0.621
+    ],
+    [
+     "plastic",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485851.jpg": [
+    [
+     "plastic",
+     0.948
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485865.jpg": [
+    [
+     "film",
+     0.703
+    ],
+    [
+     "plastic",
+     0.681
+    ],
+    [
+     "paper",
+     0.418
+    ],
+    [
+     "metal",
+     0.255
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485878.jpg": [
+    [
+     "film",
+     0.824
+    ],
+    [
+     "paper",
+     0.418
+    ],
+    [
+     "plastic",
+     0.327
+    ],
+    [
+     "film",
+     0.294
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485894.jpg": [
+    [
+     "film",
+     0.767
+    ],
+    [
+     "paper",
+     0.496
+    ],
+    [
+     "metal",
+     0.42
+    ],
+    [
+     "plastic",
+     0.41
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685578872.jpg": [
+    [
+     "plastic",
+     0.928
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685578889.jpg": [
+    [
+     "plastic",
+     0.943
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685578904.jpg": [
+    [
+     "plastic",
+     0.954
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685578918.jpg": [
+    [
+     "plastic",
+     0.938
+    ],
+    [
+     "film",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685622241.jpg": [
+    [
+     "metal",
+     0.7
+    ],
+    [
+     "plastic",
+     0.436
+    ],
+    [
+     "film",
+     0.398
+    ],
+    [
+     "paper",
+     0.395
+    ],
+    [
+     "film",
+     0.37
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685622258.jpg": [
+    [
+     "plastic",
+     0.935
+    ],
+    [
+     "paper",
+     0.642
+    ],
+    [
+     "film",
+     0.497
+    ],
+    [
+     "film",
+     0.396
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685622273.jpg": [
+    [
+     "plastic",
+     0.804
+    ],
+    [
+     "film",
+     0.704
+    ],
+    [
+     "film",
+     0.323
+    ],
+    [
+     "film",
+     0.264
+    ],
+    [
+     "paper",
+     0.261
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754709939.jpg": [
+    [
+     "paper",
+     0.7
+    ],
+    [
+     "film",
+     0.649
+    ],
+    [
+     "film",
+     0.528
+    ],
+    [
+     "paper",
+     0.517
+    ],
+    [
+     "paper",
+     0.474
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754709957.jpg": [
+    [
+     "film",
+     0.695
+    ],
+    [
+     "paper",
+     0.616
+    ],
+    [
+     "paper",
+     0.473
+    ],
+    [
+     "plastic",
+     0.461
+    ],
+    [
+     "metal",
+     0.435
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754709972.jpg": [
+    [
+     "plastic",
+     0.94
+    ],
+    [
+     "paper",
+     0.516
+    ],
+    [
+     "film",
+     0.388
+    ],
+    [
+     "paper",
+     0.33
+    ],
+    [
+     "film",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754709986.jpg": [
+    [
+     "plastic",
+     0.862
+    ],
+    [
+     "film",
+     0.275
+    ],
+    [
+     "film",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754710000.jpg": [
+    [
+     "plastic",
+     0.931
+    ],
+    [
+     "metal",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754710013.jpg": [
+    [
+     "metal",
+     0.902
+    ],
+    [
+     "plastic",
+     0.401
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754710027.jpg": [
+    [
+     "plastic",
+     0.902
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778861.jpg": [
+    [
+     "plastic",
+     0.727
+    ],
+    [
+     "film",
+     0.699
+    ],
+    [
+     "plastic",
+     0.633
+    ],
+    [
+     "paper",
+     0.415
+    ],
+    [
+     "plastic",
+     0.397
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778878.jpg": [
+    [
+     "film",
+     0.751
+    ],
+    [
+     "paper",
+     0.52
+    ],
+    [
+     "plastic",
+     0.473
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778892.jpg": [
+    [
+     "plastic",
+     0.861
+    ],
+    [
+     "film",
+     0.364
+    ],
+    [
+     "film",
+     0.319
+    ],
+    [
+     "film",
+     0.295
+    ],
+    [
+     "paper",
+     0.277
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778906.jpg": [
+    [
+     "plastic",
+     0.836
+    ],
+    [
+     "metal",
+     0.539
+    ],
+    [
+     "film",
+     0.291
+    ],
+    [
+     "film",
+     0.256
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778920.jpg": [
+    [
+     "plastic",
+     0.594
+    ],
+    [
+     "metal",
+     0.524
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778934.jpg": [
+    [
+     "plastic",
+     0.849
+    ],
+    [
+     "metal",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778950.jpg": [
+    [
+     "plastic",
+     0.833
+    ],
+    [
+     "metal",
+     0.504
+    ],
+    [
+     "paper",
+     0.286
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778964.jpg": [
+    [
+     "plastic",
+     0.888
+    ],
+    [
+     "metal",
+     0.47
+    ],
+    [
+     "film",
+     0.25
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872376.jpg": [
+    [
+     "paper",
+     0.687
+    ],
+    [
+     "paper",
+     0.562
+    ],
+    [
+     "film",
+     0.53
+    ],
+    [
+     "film",
+     0.488
+    ],
+    [
+     "metal",
+     0.387
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872392.jpg": [
+    [
+     "paper",
+     0.816
+    ],
+    [
+     "film",
+     0.513
+    ],
+    [
+     "plastic",
+     0.399
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872405.jpg": [
+    [
+     "paper",
+     0.709
+    ],
+    [
+     "film",
+     0.682
+    ],
+    [
+     "plastic",
+     0.329
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872419.jpg": [
+    [
+     "paper",
+     0.658
+    ],
+    [
+     "plastic",
+     0.529
+    ],
+    [
+     "film",
+     0.46
+    ],
+    [
+     "metal",
+     0.379
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872433.jpg": [
+    [
+     "plastic",
+     0.635
+    ],
+    [
+     "paper",
+     0.599
+    ],
+    [
+     "film",
+     0.45
+    ],
+    [
+     "metal",
+     0.405
+    ],
+    [
+     "paper",
+     0.364
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872446.jpg": [
+    [
+     "plastic",
+     0.775
+    ],
+    [
+     "paper",
+     0.515
+    ],
+    [
+     "paper",
+     0.491
+    ],
+    [
+     "film",
+     0.453
+    ],
+    [
+     "film",
+     0.407
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872460.jpg": [
+    [
+     "plastic",
+     0.761
+    ],
+    [
+     "metal",
+     0.602
+    ],
+    [
+     "paper",
+     0.531
+    ],
+    [
+     "film",
+     0.462
+    ],
+    [
+     "film",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872474.jpg": [
+    [
+     "plastic",
+     0.91
+    ],
+    [
+     "paper",
+     0.476
+    ],
+    [
+     "film",
+     0.393
+    ],
+    [
+     "film",
+     0.377
+    ],
+    [
+     "film",
+     0.313
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872488.jpg": [
+    [
+     "plastic",
+     0.905
+    ],
+    [
+     "paper",
+     0.453
+    ],
+    [
+     "film",
+     0.364
+    ],
+    [
+     "film",
+     0.324
+    ],
+    [
+     "film",
+     0.32
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872501.jpg": [
+    [
+     "plastic",
+     0.834
+    ],
+    [
+     "metal",
+     0.324
+    ],
+    [
+     "paper",
+     0.313
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872515.jpg": [
+    [
+     "plastic",
+     0.941
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872528.jpg": [
+    [
+     "plastic",
+     0.931
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872542.jpg": [
+    [
+     "paper",
+     0.734
+    ],
+    [
+     "film",
+     0.623
+    ],
+    [
+     "plastic",
+     0.361
+    ],
+    [
+     "metal",
+     0.311
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872556.jpg": [
+    [
+     "paper",
+     0.776
+    ],
+    [
+     "film",
+     0.405
+    ],
+    [
+     "metal",
+     0.397
+    ],
+    [
+     "film",
+     0.371
+    ],
+    [
+     "plastic",
+     0.32
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872570.jpg": [
+    [
+     "paper",
+     0.81
+    ],
+    [
+     "metal",
+     0.398
+    ],
+    [
+     "film",
+     0.394
+    ],
+    [
+     "plastic",
+     0.257
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872583.jpg": [
+    [
+     "paper",
+     0.827
+    ],
+    [
+     "film",
+     0.529
+    ],
+    [
+     "metal",
+     0.318
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046212.jpg": [
+    [
+     "paper",
+     0.791
+    ],
+    [
+     "film",
+     0.584
+    ],
+    [
+     "plastic",
+     0.476
+    ],
+    [
+     "paper",
+     0.383
+    ],
+    [
+     "film",
+     0.37
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046237.jpg": [
+    [
+     "paper",
+     0.624
+    ],
+    [
+     "film",
+     0.486
+    ],
+    [
+     "film",
+     0.275
+    ],
+    [
+     "paper",
+     0.271
+    ],
+    [
+     "film",
+     0.267
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046253.jpg": [
+    [
+     "plastic",
+     0.94
+    ],
+    [
+     "paper",
+     0.421
+    ],
+    [
+     "paper",
+     0.403
+    ],
+    [
+     "film",
+     0.362
+    ],
+    [
+     "film",
+     0.305
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046267.jpg": [
+    [
+     "plastic",
+     0.953
+    ],
+    [
+     "film",
+     0.325
+    ],
+    [
+     "paper",
+     0.302
+    ],
+    [
+     "film",
+     0.29
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046279.jpg": [
+    [
+     "plastic",
+     0.946
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046291.jpg": [
+    [
+     "film",
+     0.72
+    ],
+    [
+     "paper",
+     0.691
+    ],
+    [
+     "paper",
+     0.605
+    ],
+    [
+     "film",
+     0.303
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046304.jpg": [
+    [
+     "film",
+     0.672
+    ],
+    [
+     "paper",
+     0.623
+    ],
+    [
+     "plastic",
+     0.325
+    ],
+    [
+     "plastic",
+     0.313
+    ],
+    [
+     "metal",
+     0.287
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046316.jpg": [
+    [
+     "plastic",
+     0.885
+    ],
+    [
+     "other",
+     0.409
+    ],
+    [
+     "other",
+     0.328
+    ],
+    [
+     "plastic",
+     0.323
+    ],
+    [
+     "metal",
+     0.29
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046329.jpg": [
+    [
+     "plastic",
+     0.926
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046341.jpg": [
+    [
+     "plastic",
+     0.947
+    ],
+    [
+     "other",
+     0.517
+    ],
+    [
+     "paper",
+     0.336
+    ],
+    [
+     "plastic",
+     0.332
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046354.jpg": [
+    [
+     "plastic",
+     0.945
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046366.jpg": [
+    [
+     "plastic",
+     0.891
+    ],
+    [
+     "other",
+     0.482
+    ],
+    [
+     "other",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046378.jpg": [
+    [
+     "plastic",
+     0.94
+    ],
+    [
+     "paper",
+     0.337
+    ],
+    [
+     "film",
+     0.314
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863659.jpg": [
+    [
+     "plastic",
+     0.872
+    ],
+    [
+     "paper",
+     0.364
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863679.jpg": [
+    [
+     "plastic",
+     0.943
+    ],
+    [
+     "paper",
+     0.566
+    ],
+    [
+     "film",
+     0.382
+    ],
+    [
+     "film",
+     0.348
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863695.jpg": [
+    [
+     "paper",
+     0.722
+    ],
+    [
+     "plastic",
+     0.692
+    ],
+    [
+     "film",
+     0.66
+    ],
+    [
+     "paper",
+     0.454
+    ],
+    [
+     "film",
+     0.429
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863710.jpg": [
+    [
+     "film",
+     0.846
+    ],
+    [
+     "paper",
+     0.732
+    ],
+    [
+     "paper",
+     0.503
+    ],
+    [
+     "film",
+     0.411
+    ],
+    [
+     "film",
+     0.362
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863726.jpg": [
+    [
+     "plastic",
+     0.93
+    ],
+    [
+     "film",
+     0.471
+    ],
+    [
+     "film",
+     0.434
+    ],
+    [
+     "paper",
+     0.357
+    ],
+    [
+     "paper",
+     0.289
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863741.jpg": [
+    [
+     "paper",
+     0.725
+    ],
+    [
+     "film",
+     0.465
+    ],
+    [
+     "plastic",
+     0.441
+    ],
+    [
+     "film",
+     0.4
+    ],
+    [
+     "film",
+     0.279
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863755.jpg": [
+    [
+     "plastic",
+     0.936
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863769.jpg": [
+    [
+     "paper",
+     0.874
+    ],
+    [
+     "film",
+     0.366
+    ],
+    [
+     "plastic",
+     0.299
+    ],
+    [
+     "paper",
+     0.276
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374594.jpg": [
+    [
+     "film",
+     0.753
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374616.jpg": [
+    [
+     "plastic",
+     0.836
+    ],
+    [
+     "metal",
+     0.536
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374633.jpg": [
+    [
+     "plastic",
+     0.742
+    ],
+    [
+     "plastic",
+     0.392
+    ],
+    [
+     "plastic",
+     0.388
+    ],
+    [
+     "plastic",
+     0.358
+    ],
+    [
+     "plastic",
+     0.321
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374649.jpg": [
+    [
+     "metal",
+     0.741
+    ],
+    [
+     "plastic",
+     0.614
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374663.jpg": [
+    [
+     "plastic",
+     0.795
+    ],
+    [
+     "metal",
+     0.59
+    ]
+   ]
+  },
+  "E07": {
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441301.jpg": [
+    [
+     "metal",
+     0.835
+    ],
+    [
+     "film",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441318.jpg": [
+    [
+     "plastic",
+     0.707
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441332.jpg": [
+    [
+     "plastic",
+     0.874
+    ],
+    [
+     "film",
+     0.377
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441347.jpg": [
+    [
+     "film",
+     0.688
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441360.jpg": [
+    [
+     "plastic",
+     0.566
+    ],
+    [
+     "metal",
+     0.419
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441374.jpg": [
+    [
+     "plastic",
+     0.898
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/01/1796681441389.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522793 (1).jpg": [
+    [
+     "metal",
+     0.303
+    ],
+    [
+     "plastic",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522793.jpg": [
+    [
+     "metal",
+     0.303
+    ],
+    [
+     "plastic",
+     0.268
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522809 (1).jpg": [
+    [
+     "film",
+     0.573
+    ],
+    [
+     "film",
+     0.355
+    ],
+    [
+     "metal",
+     0.331
+    ],
+    [
+     "paper",
+     0.315
+    ],
+    [
+     "paper",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522809.jpg": [
+    [
+     "film",
+     0.573
+    ],
+    [
+     "film",
+     0.355
+    ],
+    [
+     "metal",
+     0.331
+    ],
+    [
+     "paper",
+     0.315
+    ],
+    [
+     "paper",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522824 (1).jpg": [
+    [
+     "plastic",
+     0.663
+    ],
+    [
+     "film",
+     0.382
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522824.jpg": [
+    [
+     "plastic",
+     0.663
+    ],
+    [
+     "film",
+     0.382
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522839 (1).jpg": [
+    [
+     "paper",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522839.jpg": [
+    [
+     "paper",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522854 (1).jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522854.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522869 (1).jpg": [
+    [
+     "plastic",
+     0.743
+    ],
+    [
+     "plastic",
+     0.305
+    ],
+    [
+     "film",
+     0.296
+    ],
+    [
+     "film",
+     0.292
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522869.jpg": [
+    [
+     "plastic",
+     0.743
+    ],
+    [
+     "plastic",
+     0.305
+    ],
+    [
+     "film",
+     0.296
+    ],
+    [
+     "film",
+     0.292
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522883 (1).jpg": [
+    [
+     "plastic",
+     0.691
+    ],
+    [
+     "film",
+     0.596
+    ],
+    [
+     "film",
+     0.484
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522883.jpg": [
+    [
+     "plastic",
+     0.691
+    ],
+    [
+     "film",
+     0.596
+    ],
+    [
+     "film",
+     0.484
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522899 (1).jpg": [
+    [
+     "plastic",
+     0.887
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522899.jpg": [
+    [
+     "plastic",
+     0.887
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522914 (1).jpg": [
+    [
+     "paper",
+     0.541
+    ],
+    [
+     "plastic",
+     0.477
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522914.jpg": [
+    [
+     "paper",
+     0.541
+    ],
+    [
+     "plastic",
+     0.477
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522929 (1).jpg": [
+    [
+     "film",
+     0.491
+    ],
+    [
+     "film",
+     0.484
+    ],
+    [
+     "paper",
+     0.428
+    ],
+    [
+     "film",
+     0.372
+    ],
+    [
+     "film",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/02/1796681522929.jpg": [
+    [
+     "film",
+     0.491
+    ],
+    [
+     "film",
+     0.484
+    ],
+    [
+     "paper",
+     0.428
+    ],
+    [
+     "film",
+     0.372
+    ],
+    [
+     "film",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776397.jpg": [
+    [
+     "plastic",
+     0.893
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776419.jpg": [
+    [
+     "metal",
+     0.94
+    ],
+    [
+     "plastic",
+     0.358
+    ],
+    [
+     "film",
+     0.337
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776432.jpg": [
+    [
+     "metal",
+     0.449
+    ],
+    [
+     "film",
+     0.379
+    ],
+    [
+     "plastic",
+     0.371
+    ],
+    [
+     "film",
+     0.352
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776446.jpg": [
+    [
+     "metal",
+     0.891
+    ],
+    [
+     "film",
+     0.448
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776459.jpg": [
+    [
+     "metal",
+     0.694
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776472.jpg": [
+    [
+     "plastic",
+     0.567
+    ],
+    [
+     "metal",
+     0.564
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776485.jpg": [
+    [
+     "plastic",
+     0.78
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776498.jpg": [
+    [
+     "plastic",
+     0.81
+    ],
+    [
+     "paper",
+     0.284
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/03/1796681776511.jpg": [
+    [
+     "plastic",
+     0.936
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117871.jpg": [
+    [
+     "plastic",
+     0.256
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117884.jpg": [
+    [
+     "film",
+     0.515
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117895.jpg": [
+    [
+     "film",
+     0.603
+    ],
+    [
+     "film",
+     0.505
+    ],
+    [
+     "film",
+     0.446
+    ],
+    [
+     "film",
+     0.372
+    ],
+    [
+     "plastic",
+     0.267
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117907.jpg": [
+    [
+     "film",
+     0.901
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117920.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117932.jpg": [
+    [
+     "plastic",
+     0.589
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117944.jpg": [
+    [
+     "plastic",
+     0.961
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117956.jpg": [
+    [
+     "plastic",
+     0.773
+    ],
+    [
+     "film",
+     0.527
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117972.jpg": [
+    [
+     "plastic",
+     0.949
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/04/1796682117984.jpg": [
+    [
+     "film",
+     0.457
+    ],
+    [
+     "film",
+     0.357
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452252.jpg": [
+    [
+     "film",
+     0.851
+    ],
+    [
+     "film",
+     0.274
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452280.jpg": [
+    [
+     "film",
+     0.346
+    ],
+    [
+     "plastic",
+     0.337
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452298.jpg": [
+    [
+     "metal",
+     0.512
+    ],
+    [
+     "plastic",
+     0.405
+    ],
+    [
+     "film",
+     0.303
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452313.jpg": [
+    [
+     "plastic",
+     0.351
+    ],
+    [
+     "plastic",
+     0.285
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452327.jpg": [
+    [
+     "film",
+     0.809
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452340.jpg": [
+    [
+     "film",
+     0.676
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682452353.jpg": [
+    [
+     "film",
+     0.883
+    ],
+    [
+     "plastic",
+     0.282
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682545102.jpg": [
+    [
+     "plastic",
+     0.907
+    ],
+    [
+     "plastic",
+     0.615
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682545115.jpg": [
+    [
+     "plastic",
+     0.824
+    ],
+    [
+     "plastic",
+     0.37
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682545128.jpg": [
+    [
+     "plastic",
+     0.75
+    ],
+    [
+     "plastic",
+     0.444
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682545140.jpg": [
+    [
+     "plastic",
+     0.843
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/05/1796682979288.jpg": [
+    [
+     "plastic",
+     0.933
+    ],
+    [
+     "film",
+     0.607
+    ],
+    [
+     "plastic",
+     0.381
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/06/1796683655720.jpg": [
+    [
+     "film",
+     0.694
+    ],
+    [
+     "film",
+     0.281
+    ],
+    [
+     "film",
+     0.275
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/06/1796683655736.jpg": [
+    [
+     "film",
+     0.806
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/06/1796683655750.jpg": [
+    [
+     "film",
+     0.415
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/06/1796683655764.jpg": [
+    [
+     "film",
+     0.531
+    ],
+    [
+     "plastic",
+     0.347
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773541.jpg": [
+    [
+     "film",
+     0.251
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773558.jpg": [
+    [
+     "metal",
+     0.262
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773573.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773585.jpg": [
+    [
+     "film",
+     0.57
+    ],
+    [
+     "paper",
+     0.392
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773598.jpg": [
+    [
+     "plastic",
+     0.412
+    ],
+    [
+     "plastic",
+     0.411
+    ],
+    [
+     "film",
+     0.404
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773611.jpg": [
+    [
+     "plastic",
+     0.829
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773624.jpg": [
+    [
+     "film",
+     0.756
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684773637.jpg": [
+    [
+     "plastic",
+     0.544
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684985332.jpg": [
+    [
+     "plastic",
+     0.66
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/07/1796684985345.jpg": [
+    [
+     "plastic",
+     0.851
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685108520.jpg": [
+    [
+     "plastic",
+     0.516
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685108544.jpg": [
+    [
+     "plastic",
+     0.541
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685108560.jpg": [
+    [
+     "plastic",
+     0.799
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685108575.jpg": [
+    [
+     "plastic",
+     0.966
+    ],
+    [
+     "plastic",
+     0.527
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685163338.jpg": [
+    [
+     "plastic",
+     0.685
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685163357.jpg": [
+    [
+     "plastic",
+     0.345
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685163371.jpg": [
+    [
+     "metal",
+     0.666
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685163385.jpg": [
+    [
+     "glass",
+     0.492
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685207395.jpg": [
+    [
+     "film",
+     0.609
+    ],
+    [
+     "plastic",
+     0.478
+    ],
+    [
+     "film",
+     0.285
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/08/1796685207410.jpg": [
+    [
+     "film",
+     0.44
+    ],
+    [
+     "film",
+     0.294
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703119.jpg": [
+    [
+     "plastic",
+     0.639
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703136.jpg": [
+    [
+     "plastic",
+     0.561
+    ],
+    [
+     "glass",
+     0.34
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703150.jpg": [
+    [
+     "plastic",
+     0.888
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703164.jpg": [
+    [
+     "plastic",
+     0.895
+    ],
+    [
+     "film",
+     0.569
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685703177.jpg": [
+    [
+     "plastic",
+     0.947
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787368.jpg": [
+    [
+     "plastic",
+     0.575
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787387.jpg": [
+    [
+     "plastic",
+     0.519
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787403.jpg": [
+    [
+     "film",
+     0.537
+    ],
+    [
+     "plastic",
+     0.365
+    ],
+    [
+     "paper",
+     0.279
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787418.jpg": [
+    [
+     "plastic",
+     0.886
+    ],
+    [
+     "plastic",
+     0.422
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685787431.jpg": [
+    [
+     "plastic",
+     0.573
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/09/1796685851912.jpg": [
+    [
+     "plastic",
+     0.575
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685851866.jpg": [
+    [
+     "plastic",
+     0.438
+    ],
+    [
+     "other",
+     0.298
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685851882.jpg": [
+    [
+     "plastic",
+     0.951
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685851897.jpg": [
+    [
+     "plastic",
+     0.938
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955354.jpg": [
+    [
+     "metal",
+     0.524
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955368.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955380.jpg": [
+    [
+     "plastic",
+     0.921
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955392.jpg": [
+    [
+     "plastic",
+     0.929
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955404.jpg": [
+    [
+     "plastic",
+     0.868
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/10/1796685955417.jpg": [
+    [
+     "metal",
+     0.968
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018932.jpg": [
+    [
+     "plastic",
+     0.86
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018945.jpg": [
+    [
+     "plastic",
+     0.942
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018959.jpg": [
+    [
+     "plastic",
+     0.847
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018972.jpg": [
+    [
+     "paper",
+     0.494
+    ],
+    [
+     "film",
+     0.413
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018986.jpg": [
+    [
+     "film",
+     0.93
+    ],
+    [
+     "plastic",
+     0.385
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686018999.jpg": [
+    [
+     "film",
+     0.882
+    ],
+    [
+     "plastic",
+     0.565
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/11/1796686019013.jpg": [
+    [
+     "plastic",
+     0.649
+    ],
+    [
+     "plastic",
+     0.497
+    ],
+    [
+     "film",
+     0.444
+    ],
+    [
+     "film",
+     0.318
+    ],
+    [
+     "plastic",
+     0.296
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156654.jpg": [
+    [
+     "plastic",
+     0.663
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156669.jpg": [
+    [
+     "film",
+     0.529
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156683.jpg": [
+    [
+     "plastic",
+     0.369
+    ],
+    [
+     "plastic",
+     0.3
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156697.jpg": [
+    [
+     "plastic",
+     0.521
+    ],
+    [
+     "film",
+     0.411
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156712.jpg": [
+    [
+     "plastic",
+     0.922
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156725.jpg": [
+    [
+     "film",
+     0.844
+    ],
+    [
+     "plastic",
+     0.605
+    ],
+    [
+     "plastic",
+     0.516
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/12/1796686156739.jpg": [
+    [
+     "plastic",
+     0.627
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311080.jpg": [
+    [
+     "plastic",
+     0.921
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311095.jpg": [
+    [
+     "plastic",
+     0.803
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311110.jpg": [
+    [
+     "plastic",
+     0.308
+    ],
+    [
+     "film",
+     0.284
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311122.jpg": [
+    [
+     "metal",
+     0.677
+    ],
+    [
+     "paper",
+     0.461
+    ],
+    [
+     "metal",
+     0.382
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/13/1796686311135.jpg": [
+    [
+     "metal",
+     0.863
+    ],
+    [
+     "plastic",
+     0.66
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/14/1796686531344.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/plastic/14/1796686531358.jpg": [
+    [
+     "plastic",
+     0.449
+    ],
+    [
+     "plastic",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022386.jpg": [
+    [
+     "film",
+     0.517
+    ],
+    [
+     "other",
+     0.345
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022399.jpg": [
+    [
+     "film",
+     0.457
+    ],
+    [
+     "film",
+     0.357
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022412.jpg": [
+    [
+     "film",
+     0.438
+    ],
+    [
+     "film",
+     0.4
+    ],
+    [
+     "film",
+     0.34
+    ],
+    [
+     "film",
+     0.336
+    ],
+    [
+     "film",
+     0.331
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022424.jpg": [
+    [
+     "film",
+     0.451
+    ],
+    [
+     "paper",
+     0.343
+    ],
+    [
+     "film",
+     0.27
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022437.jpg": [
+    [
+     "film",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022449.jpg": [
+    [
+     "film",
+     0.871
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/01/1796682022462.jpg": [
+    [
+     "film",
+     0.944
+    ],
+    [
+     "film",
+     0.298
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591735.jpg": [
+    [
+     "film",
+     0.919
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591764.jpg": [
+    [
+     "film",
+     0.939
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591782.jpg": [
+    [
+     "film",
+     0.911
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591796.jpg": [
+    [
+     "film",
+     0.825
+    ],
+    [
+     "film",
+     0.274
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591809.jpg": [
+    [
+     "plastic",
+     0.814
+    ],
+    [
+     "film",
+     0.355
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591821.jpg": [
+    [
+     "film",
+     0.917
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591834.jpg": [
+    [
+     "film",
+     0.923
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591845.jpg": [
+    [
+     "film",
+     0.965
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591858.jpg": [
+    [
+     "film",
+     0.805
+    ],
+    [
+     "film",
+     0.255
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591870.jpg": [
+    [
+     "film",
+     0.696
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591882.jpg": [
+    [
+     "film",
+     0.667
+    ],
+    [
+     "paper",
+     0.272
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591894.jpg": [
+    [
+     "film",
+     0.928
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591906.jpg": [
+    [
+     "film",
+     0.888
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/02/1796753591918.jpg": [
+    [
+     "film",
+     0.903
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/03/1796753927563.jpg": [
+    [
+     "film",
+     0.883
+    ],
+    [
+     "plastic",
+     0.385
+    ],
+    [
+     "film",
+     0.355
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/03/1796753927593.jpg": [
+    [
+     "film",
+     0.827
+    ],
+    [
+     "film",
+     0.287
+    ],
+    [
+     "film",
+     0.256
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/03/1796753927611.jpg": [
+    [
+     "film",
+     0.91
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/03/1796753927626.jpg": [
+    [
+     "plastic",
+     0.454
+    ],
+    [
+     "film",
+     0.267
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/04/1796754075655.jpg": [
+    [
+     "plastic",
+     0.899
+    ],
+    [
+     "film",
+     0.53
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/04/1796754075688.jpg": [
+    [
+     "plastic",
+     0.742
+    ],
+    [
+     "film",
+     0.666
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/04/1796754075706.jpg": [
+    [
+     "plastic",
+     0.913
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150589.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150614.jpg": [
+    [
+     "film",
+     0.817
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150632.jpg": [
+    [
+     "film",
+     0.557
+    ],
+    [
+     "film",
+     0.49
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150646.jpg": [
+    [
+     "film",
+     0.401
+    ],
+    [
+     "film",
+     0.395
+    ],
+    [
+     "plastic",
+     0.251
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/05/1796754150658.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258002.jpg": [
+    [
+     "film",
+     0.836
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258016.jpg": [
+    [
+     "film",
+     0.644
+    ],
+    [
+     "plastic",
+     0.596
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258029.jpg": [
+    [
+     "film",
+     0.355
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258042.jpg": [
+    [
+     "film",
+     0.672
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258055.jpg": [
+    [
+     "film",
+     0.756
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/06/1796754258071.jpg": [
+    [
+     "paper",
+     0.337
+    ],
+    [
+     "metal",
+     0.335
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/07/1796754444739.jpg": [
+    [
+     "film",
+     0.536
+    ],
+    [
+     "paper",
+     0.317
+    ],
+    [
+     "film",
+     0.301
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/07/1796754444752.jpg": [
+    [
+     "film",
+     0.709
+    ],
+    [
+     "film",
+     0.344
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/07/1796754444764.jpg": [
+    [
+     "metal",
+     0.393
+    ],
+    [
+     "film",
+     0.287
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/08/1796754595449.jpg": [
+    [
+     "plastic",
+     0.79
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/film/08/1796754595463.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/film/08/1796754595476.jpg": [
+    [
+     "metal",
+     0.501
+    ],
+    [
+     "plastic",
+     0.441
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796686630314.jpg": [
+    [
+     "paper",
+     0.882
+    ],
+    [
+     "film",
+     0.318
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796686630331.jpg": [
+    [
+     "film",
+     0.302
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796686630344.jpg": [
+    [
+     "other",
+     0.382
+    ],
+    [
+     "paper",
+     0.358
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796686630357.jpg": [
+    [
+     "paper",
+     0.876
+    ],
+    [
+     "plastic",
+     0.567
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656647.jpg": [
+    [
+     "film",
+     0.593
+    ],
+    [
+     "film",
+     0.512
+    ],
+    [
+     "film",
+     0.44
+    ],
+    [
+     "film",
+     0.348
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656696.jpg": [
+    [
+     "paper",
+     0.312
+    ],
+    [
+     "film",
+     0.264
+    ],
+    [
+     "paper",
+     0.259
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656712.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656728.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656743.jpg": [
+    [
+     "plastic",
+     0.579
+    ],
+    [
+     "plastic",
+     0.35
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656758.jpg": [
+    [
+     "film",
+     0.465
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/01/1796721656773.jpg": [
+    [
+     "paper",
+     0.843
+    ],
+    [
+     "film",
+     0.591
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392050.jpg": [
+    [
+     "plastic",
+     0.285
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392065.jpg": [
+    [
+     "plastic",
+     0.403
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392079.jpg": [
+    [
+     "plastic",
+     0.32
+    ],
+    [
+     "film",
+     0.25
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392094.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392110.jpg": [
+    [
+     "plastic",
+     0.766
+    ],
+    [
+     "plastic",
+     0.327
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392124.jpg": [
+    [
+     "paper",
+     0.903
+    ],
+    [
+     "film",
+     0.629
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392150.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392163.jpg": [
+    [
+     "plastic",
+     0.477
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/02/1796721392177.jpg": [
+    [
+     "paper",
+     0.774
+    ],
+    [
+     "film",
+     0.273
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522362.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522484.jpg": [
+    [
+     "film",
+     0.51
+    ],
+    [
+     "film",
+     0.372
+    ],
+    [
+     "film",
+     0.281
+    ],
+    [
+     "film",
+     0.252
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522499.jpg": [
+    [
+     "film",
+     0.439
+    ],
+    [
+     "film",
+     0.338
+    ],
+    [
+     "film",
+     0.3
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522513.jpg": [
+    [
+     "film",
+     0.541
+    ],
+    [
+     "paper",
+     0.264
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522526.jpg": [
+    [
+     "paper",
+     0.287
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522540.jpg": [
+    [
+     "plastic",
+     0.564
+    ],
+    [
+     "paper",
+     0.255
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/03/1796721522553.jpg": [
+    [
+     "film",
+     0.514
+    ],
+    [
+     "paper",
+     0.308
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829833.jpg": [
+    [
+     "film",
+     0.944
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829876.jpg": [
+    [
+     "film",
+     0.75
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829892.jpg": [
+    [
+     "film",
+     0.609
+    ],
+    [
+     "film",
+     0.453
+    ],
+    [
+     "film",
+     0.393
+    ],
+    [
+     "film",
+     0.386
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829908.jpg": [
+    [
+     "film",
+     0.449
+    ],
+    [
+     "film",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829925.jpg": [
+    [
+     "paper",
+     0.468
+    ],
+    [
+     "metal",
+     0.298
+    ],
+    [
+     "paper",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829944.jpg": [
+    [
+     "film",
+     0.783
+    ],
+    [
+     "plastic",
+     0.496
+    ],
+    [
+     "paper",
+     0.37
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829962.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/04/1796721829979.jpg": [
+    [
+     "film",
+     0.568
+    ],
+    [
+     "paper",
+     0.35
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040184.jpg": [
+    [
+     "film",
+     0.863
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040229.jpg": [
+    [
+     "paper",
+     0.849
+    ],
+    [
+     "film",
+     0.351
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040241.jpg": [
+    [
+     "film",
+     0.79
+    ],
+    [
+     "film",
+     0.409
+    ],
+    [
+     "film",
+     0.321
+    ],
+    [
+     "film",
+     0.264
+    ],
+    [
+     "film",
+     0.254
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040253.jpg": [
+    [
+     "film",
+     0.611
+    ],
+    [
+     "film",
+     0.548
+    ],
+    [
+     "film",
+     0.474
+    ],
+    [
+     "film",
+     0.434
+    ],
+    [
+     "film",
+     0.414
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040266.jpg": [
+    [
+     "paper",
+     0.816
+    ],
+    [
+     "film",
+     0.272
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040278.jpg": [
+    [
+     "film",
+     0.578
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040290.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040302.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/05/1796722040315.jpg": [
+    [
+     "paper",
+     0.911
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151018.jpg": [
+    [
+     "film",
+     0.911
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151115.jpg": [
+    [
+     "paper",
+     0.698
+    ],
+    [
+     "film",
+     0.514
+    ],
+    [
+     "film",
+     0.38
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151129.jpg": [
+    [
+     "film",
+     0.509
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151143.jpg": [
+    [
+     "film",
+     0.263
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151156.jpg": [
+    [
+     "paper",
+     0.643
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151170.jpg": [
+    [
+     "paper",
+     0.789
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151184.jpg": [
+    [
+     "paper",
+     0.974
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151198.jpg": [
+    [
+     "paper",
+     0.903
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151212.jpg": [
+    [
+     "paper",
+     0.817
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151225.jpg": [
+    [
+     "paper",
+     0.774
+    ],
+    [
+     "film",
+     0.451
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151238.jpg": [
+    [
+     "paper",
+     0.413
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/06/1796722151250.jpg": [
+    [
+     "paper",
+     0.912
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290327.jpg": [
+    [
+     "film",
+     0.444
+    ],
+    [
+     "film",
+     0.41
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290361.jpg": [
+    [
+     "paper",
+     0.684
+    ],
+    [
+     "film",
+     0.271
+    ],
+    [
+     "paper",
+     0.264
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290375.jpg": [
+    [
+     "film",
+     0.6
+    ],
+    [
+     "film",
+     0.296
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290389.jpg": [
+    [
+     "film",
+     0.683
+    ],
+    [
+     "paper",
+     0.574
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290402.jpg": [
+    [
+     "paper",
+     0.925
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290417.jpg": [
+    [
+     "paper",
+     0.51
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290430.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/07/1796722290444.jpg": [
+    [
+     "film",
+     0.551
+    ],
+    [
+     "paper",
+     0.26
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013546.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013630.jpg": [
+    [
+     "film",
+     0.355
+    ],
+    [
+     "film",
+     0.251
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013646.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013661.jpg": [
+    [
+     "paper",
+     0.744
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013676.jpg": [
+    [
+     "paper",
+     0.89
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013692.jpg": [
+    [
+     "paper",
+     0.291
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/08/1796752013709.jpg": [
+    [
+     "paper",
+     0.897
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132474.jpg": [
+    [
+     "paper",
+     0.913
+    ],
+    [
+     "film",
+     0.65
+    ],
+    [
+     "film",
+     0.499
+    ],
+    [
+     "film",
+     0.476
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132488.jpg": [
+    [
+     "paper",
+     0.8
+    ],
+    [
+     "film",
+     0.406
+    ],
+    [
+     "film",
+     0.312
+    ],
+    [
+     "film",
+     0.277
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132502.jpg": [
+    [
+     "film",
+     0.394
+    ],
+    [
+     "paper",
+     0.325
+    ],
+    [
+     "film",
+     0.303
+    ],
+    [
+     "film",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132515.jpg": [
+    [
+     "plastic",
+     0.93
+    ],
+    [
+     "film",
+     0.798
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132529.jpg": [
+    [
+     "film",
+     0.857
+    ],
+    [
+     "paper",
+     0.645
+    ],
+    [
+     "film",
+     0.392
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132542.jpg": [
+    [
+     "film",
+     0.846
+    ],
+    [
+     "plastic",
+     0.391
+    ],
+    [
+     "film",
+     0.391
+    ],
+    [
+     "plastic",
+     0.388
+    ],
+    [
+     "film",
+     0.343
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132557.jpg": [
+    [
+     "paper",
+     0.92
+    ],
+    [
+     "film",
+     0.38
+    ],
+    [
+     "film",
+     0.288
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132571.jpg": [
+    [
+     "film",
+     0.294
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132585.jpg": [
+    [
+     "plastic",
+     0.314
+    ],
+    [
+     "film",
+     0.28
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132598.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132612.jpg": [
+    [
+     "paper",
+     0.875
+    ],
+    [
+     "film",
+     0.601
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/09/1796752132625.jpg": [
+    [
+     "paper",
+     0.83
+    ],
+    [
+     "plastic",
+     0.367
+    ],
+    [
+     "plastic",
+     0.3
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261708.jpg": [
+    [
+     "paper",
+     0.517
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261722.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261737.jpg": [
+    [
+     "paper",
+     0.364
+    ],
+    [
+     "plastic",
+     0.339
+    ],
+    [
+     "film",
+     0.303
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261750.jpg": [
+    [
+     "paper",
+     0.926
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261764.jpg": [
+    [
+     "paper",
+     0.693
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/10/1796752261778.jpg": [
+    [
+     "paper",
+     0.794
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/ storage emulated 0 Android data com.miui.gallery cache SecurityShare 1796752594930.jpg": [
+    [
+     "paper",
+     0.416
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594899.jpg": [
+    [
+     "paper",
+     0.894
+    ],
+    [
+     "film",
+     0.355
+    ],
+    [
+     "film",
+     0.277
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594915.jpg": [
+    [
+     "paper",
+     0.356
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594946.jpg": [
+    [
+     "paper",
+     0.33
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594962.jpg": [
+    [
+     "paper",
+     0.429
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/11/1796752594976.jpg": [
+    [
+     "paper",
+     0.773
+    ],
+    [
+     "plastic",
+     0.388
+    ],
+    [
+     "film",
+     0.324
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669793.jpg": [
+    [
+     "film",
+     0.344
+    ],
+    [
+     "film",
+     0.282
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669807.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669821.jpg": [
+    [
+     "film",
+     0.937
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669834.jpg": [
+    [
+     "paper",
+     0.688
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669848.jpg": [
+    [
+     "paper",
+     0.877
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669861.jpg": [
+    [
+     "paper",
+     0.812
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669875.jpg": [
+    [
+     "paper",
+     0.96
+    ],
+    [
+     "film",
+     0.27
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669888.jpg": [
+    [
+     "paper",
+     0.708
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/12/1796752669902.jpg": [
+    [
+     "film",
+     0.849
+    ],
+    [
+     "film",
+     0.253
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815138.jpg": [
+    [
+     "film",
+     0.444
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815165.jpg": [
+    [
+     "film",
+     0.328
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815183.jpg": [
+    [
+     "paper",
+     0.379
+    ],
+    [
+     "paper",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815197.jpg": [
+    [
+     "film",
+     0.481
+    ],
+    [
+     "film",
+     0.345
+    ],
+    [
+     "film",
+     0.339
+    ],
+    [
+     "film",
+     0.262
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815211.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815224.jpg": [
+    [
+     "paper",
+     0.875
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/13/1796752815237.jpg": [
+    [
+     "paper",
+     0.891
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/14/1796753221984.jpg": [
+    [
+     "paper",
+     0.505
+    ],
+    [
+     "film",
+     0.446
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/14/1796753222014.jpg": [
+    [
+     "paper",
+     0.424
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/14/1796753222032.jpg": [
+    [
+     "paper",
+     0.553
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/paper/14/1796753222048.jpg": [
+    [
+     "paper",
+     0.53
+    ],
+    [
+     "film",
+     0.309
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/01/1796549342241.jpg": [
+    [
+     "film",
+     0.764
+    ],
+    [
+     "film",
+     0.421
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/01/1796549342256.jpg": [
+    [
+     "film",
+     0.337
+    ],
+    [
+     "plastic",
+     0.28
+    ],
+    [
+     "plastic",
+     0.273
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/01/1796549342270.jpg": [
+    [
+     "plastic",
+     0.926
+    ],
+    [
+     "plastic",
+     0.664
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/01/1796549342282.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342295.jpg": [
+    [
+     "plastic",
+     0.856
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342307.jpg": [
+    [
+     "film",
+     0.267
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342320.jpg": [
+    [
+     "plastic",
+     0.551
+    ],
+    [
+     "film",
+     0.428
+    ],
+    [
+     "film",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342333.jpg": [
+    [
+     "plastic",
+     0.932
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/02/1796549342345.jpg": [
+    [
+     "glass",
+     0.694
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342357.jpg": [
+    [
+     "paper",
+     0.357
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342370.jpg": [
+    [
+     "plastic",
+     0.483
+    ],
+    [
+     "glass",
+     0.482
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342383.jpg": [
+    [
+     "plastic",
+     0.598
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342395.jpg": [
+    [
+     "plastic",
+     0.752
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342408.jpg": [
+    [
+     "plastic",
+     0.89
+    ],
+    [
+     "paper",
+     0.786
+    ],
+    [
+     "plastic",
+     0.316
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342421.jpg": [
+    [
+     "plastic",
+     0.954
+    ],
+    [
+     "paper",
+     0.87
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/03/1796549342433.jpg": [
+    [
+     "plastic",
+     0.454
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342446.jpg": [
+    [
+     "glass",
+     0.37
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342458.jpg": [
+    [
+     "glass",
+     0.479
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342471.jpg": [
+    [
+     "plastic",
+     0.76
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342484.jpg": [
+    [
+     "plastic",
+     0.569
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342497.jpg": [
+    [
+     "plastic",
+     0.842
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342510.jpg": [
+    [
+     "plastic",
+     0.862
+    ],
+    [
+     "film",
+     0.769
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/04/1796549342523.jpg": [
+    [
+     "plastic",
+     0.948
+    ],
+    [
+     "plastic",
+     0.753
+    ],
+    [
+     "plastic",
+     0.644
+    ],
+    [
+     "paper",
+     0.508
+    ],
+    [
+     "film",
+     0.47
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342535.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342548.jpg": [
+    [
+     "plastic",
+     0.774
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342560.jpg": [
+    [
+     "metal",
+     0.521
+    ],
+    [
+     "metal",
+     0.343
+    ],
+    [
+     "metal",
+     0.27
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342573.jpg": [
+    [
+     "plastic",
+     0.682
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342585.jpg": [
+    [
+     "plastic",
+     0.596
+    ],
+    [
+     "film",
+     0.269
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/05/1796549342598.jpg": [
+    [
+     "plastic",
+     0.811
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342610.jpg": [
+    [
+     "plastic",
+     0.723
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342623.jpg": [
+    [
+     "plastic",
+     0.518
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342635.jpg": [
+    [
+     "plastic",
+     0.703
+    ],
+    [
+     "plastic",
+     0.645
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342648.jpg": [
+    [
+     "metal",
+     0.698
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342660.jpg": [
+    [
+     "plastic",
+     0.614
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342673.jpg": [
+    [
+     "plastic",
+     0.602
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342685.jpg": [
+    [
+     "plastic",
+     0.606
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796549342698.jpg": [
+    [
+     "plastic",
+     0.823
+    ],
+    [
+     "other",
+     0.374
+    ],
+    [
+     "plastic",
+     0.29
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796686867760.jpg": [
+    [
+     "metal",
+     0.968
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/06/1796686867780.jpg": [
+    [
+     "metal",
+     0.838
+    ],
+    [
+     "plastic",
+     0.755
+    ],
+    [
+     "film",
+     0.42
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342710.jpg": [
+    [
+     "plastic",
+     0.726
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342722.jpg": [
+    [
+     "plastic",
+     0.918
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342735.jpg": [
+    [
+     "plastic",
+     0.735
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342748.jpg": [
+    [
+     "plastic",
+     0.951
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/07/1796549342760.jpg": [
+    [
+     "plastic",
+     0.956
+    ],
+    [
+     "paper",
+     0.701
+    ],
+    [
+     "film",
+     0.374
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386897.jpg": [
+    [
+     "paper",
+     0.428
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386918.jpg": [
+    [
+     "plastic",
+     0.872
+    ],
+    [
+     "plastic",
+     0.849
+    ],
+    [
+     "paper",
+     0.449
+    ],
+    [
+     "plastic",
+     0.281
+    ],
+    [
+     "plastic",
+     0.272
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386935.jpg": [
+    [
+     "plastic",
+     0.879
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386950.jpg": [
+    [
+     "plastic",
+     0.671
+    ],
+    [
+     "film",
+     0.655
+    ],
+    [
+     "plastic",
+     0.415
+    ],
+    [
+     "plastic",
+     0.34
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386965.jpg": [
+    [
+     "plastic",
+     0.84
+    ],
+    [
+     "paper",
+     0.347
+    ],
+    [
+     "metal",
+     0.282
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386979.jpg": [
+    [
+     "plastic",
+     0.646
+    ],
+    [
+     "plastic",
+     0.595
+    ],
+    [
+     "film",
+     0.575
+    ],
+    [
+     "plastic",
+     0.459
+    ],
+    [
+     "paper",
+     0.303
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/08/1796637386993.jpg": [
+    [
+     "plastic",
+     0.45
+    ],
+    [
+     "film",
+     0.443
+    ],
+    [
+     "metal",
+     0.387
+    ],
+    [
+     "plastic",
+     0.369
+    ],
+    [
+     "paper",
+     0.293
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610220.jpg": [
+    [
+     "plastic",
+     0.282
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610242.jpg": [
+    [
+     "paper",
+     0.49
+    ],
+    [
+     "plastic",
+     0.388
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610260.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610275.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610289.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610302.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610316.jpg": [
+    [
+     "other",
+     0.289
+    ],
+    [
+     "glass",
+     0.277
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610329.jpg": [
+    [
+     "film",
+     0.545
+    ],
+    [
+     "plastic",
+     0.516
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/09/1796637610342.jpg": [
+    [
+     "plastic",
+     0.7
+    ],
+    [
+     "plastic",
+     0.432
+    ],
+    [
+     "plastic",
+     0.367
+    ],
+    [
+     "plastic",
+     0.254
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788747.jpg": [
+    [
+     "paper",
+     0.522
+    ],
+    [
+     "paper",
+     0.409
+    ],
+    [
+     "film",
+     0.368
+    ],
+    [
+     "metal",
+     0.328
+    ],
+    [
+     "paper",
+     0.309
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788779.jpg": [
+    [
+     "plastic",
+     0.43
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788794.jpg": [
+    [
+     "metal",
+     0.378
+    ],
+    [
+     "plastic",
+     0.302
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788808.jpg": [
+    [
+     "film",
+     0.886
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788822.jpg": [
+    [
+     "plastic",
+     0.802
+    ],
+    [
+     "plastic",
+     0.544
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637788836.jpg": [
+    [
+     "plastic",
+     0.905
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/10/1796637991724.jpg": [
+    [
+     "film",
+     0.529
+    ],
+    [
+     "plastic",
+     0.513
+    ],
+    [
+     "film",
+     0.456
+    ],
+    [
+     "paper",
+     0.31
+    ],
+    [
+     "plastic",
+     0.288
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068879.jpg": [
+    [
+     "metal",
+     0.454
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068895.jpg": [
+    [
+     "metal",
+     0.869
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068910.jpg": [
+    [
+     "plastic",
+     0.759
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068925.jpg": [
+    [
+     "plastic",
+     0.846
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068939.jpg": [
+    [
+     "metal",
+     0.62
+    ],
+    [
+     "film",
+     0.434
+    ],
+    [
+     "metal",
+     0.271
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068954.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068968.jpg": [
+    [
+     "plastic",
+     0.626
+    ],
+    [
+     "metal",
+     0.383
+    ],
+    [
+     "plastic",
+     0.337
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068982.jpg": [
+    [
+     "plastic",
+     0.754
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/11/1796638068996.jpg": [
+    [
+     "plastic",
+     0.765
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594767.jpg": [
+    [
+     "film",
+     0.507
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594806.jpg": [
+    [
+     "film",
+     0.584
+    ],
+    [
+     "paper",
+     0.413
+    ],
+    [
+     "paper",
+     0.371
+    ],
+    [
+     "paper",
+     0.348
+    ],
+    [
+     "film",
+     0.336
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594826.jpg": [
+    [
+     "film",
+     0.553
+    ],
+    [
+     "paper",
+     0.461
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594844.jpg": [
+    [
+     "film",
+     0.613
+    ],
+    [
+     "film",
+     0.326
+    ],
+    [
+     "paper",
+     0.318
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594859.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594874.jpg": [
+    [
+     "paper",
+     0.791
+    ],
+    [
+     "paper",
+     0.581
+    ],
+    [
+     "film",
+     0.567
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594888.jpg": [
+    [
+     "paper",
+     0.622
+    ],
+    [
+     "paper",
+     0.599
+    ],
+    [
+     "film",
+     0.407
+    ],
+    [
+     "film",
+     0.281
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594901.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/12/1796638594915.jpg": [
+    [
+     "paper",
+     0.615
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748124.jpg": [
+    [
+     "plastic",
+     0.787
+    ],
+    [
+     "plastic",
+     0.435
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748140.jpg": [
+    [
+     "plastic",
+     0.596
+    ],
+    [
+     "film",
+     0.397
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748155.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748169.jpg": [
+    [
+     "metal",
+     0.261
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748182.jpg": [
+    [
+     "film",
+     0.801
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748197.jpg": [
+    [
+     "plastic",
+     0.59
+    ],
+    [
+     "paper",
+     0.436
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748210.jpg": [
+    [
+     "plastic",
+     0.437
+    ],
+    [
+     "plastic",
+     0.377
+    ],
+    [
+     "plastic",
+     0.289
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/glass/13/1796638748225.jpg": [
+    [
+     "paper",
+     0.276
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947264.jpg": [
+    [
+     "metal",
+     0.689
+    ],
+    [
+     "plastic",
+     0.592
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947278.jpg": [
+    [
+     "metal",
+     0.955
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947291.jpg": [
+    [
+     "film",
+     0.822
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947304.jpg": [
+    [
+     "other",
+     0.378
+    ],
+    [
+     "plastic",
+     0.336
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947317.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947330.jpg": [
+    [
+     "metal",
+     0.727
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947343.jpg": [
+    [
+     "metal",
+     0.933
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947355.jpg": [
+    [
+     "plastic",
+     0.784
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947368.jpg": [
+    [
+     "plastic",
+     0.341
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947381.jpg": [
+    [
+     "plastic",
+     0.832
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/01/1796636947394.jpg": [
+    [
+     "plastic",
+     0.876
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932017.jpg": [
+    [
+     "plastic",
+     0.98
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932039.jpg": [
+    [
+     "plastic",
+     0.945
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932058.jpg": [
+    [
+     "plastic",
+     0.919
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932073.jpg": [
+    [
+     "plastic",
+     0.907
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932087.jpg": [
+    [
+     "metal",
+     0.418
+    ],
+    [
+     "plastic",
+     0.365
+    ],
+    [
+     "paper",
+     0.327
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932100.jpg": [
+    [
+     "paper",
+     0.388
+    ],
+    [
+     "paper",
+     0.289
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796683932113.jpg": [
+    [
+     "plastic",
+     0.656
+    ],
+    [
+     "paper",
+     0.566
+    ],
+    [
+     "plastic",
+     0.52
+    ],
+    [
+     "metal",
+     0.358
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474205.jpg": [
+    [
+     "plastic",
+     0.883
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474221.jpg": [
+    [
+     "plastic",
+     0.955
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474234.jpg": [
+    [
+     "metal",
+     0.727
+    ],
+    [
+     "plastic",
+     0.701
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474247.jpg": [
+    [
+     "metal",
+     0.423
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474260.jpg": [
+    [
+     "metal",
+     0.618
+    ],
+    [
+     "plastic",
+     0.37
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474272.jpg": [
+    [
+     "plastic",
+     0.827
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474285.jpg": [
+    [
+     "metal",
+     0.346
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684474297.jpg": [
+    [
+     "plastic",
+     0.974
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684536994.jpg": [
+    [
+     "plastic",
+     0.559
+    ],
+    [
+     "metal",
+     0.337
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684537012.jpg": [
+    [
+     "plastic",
+     0.447
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/02/1796684537028.jpg": [
+    [
+     "metal",
+     0.506
+    ],
+    [
+     "paper",
+     0.335
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615590.jpg": [
+    [
+     "plastic",
+     0.814
+    ],
+    [
+     "metal",
+     0.76
+    ],
+    [
+     "film",
+     0.322
+    ],
+    [
+     "film",
+     0.262
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615604.jpg": [
+    [
+     "plastic",
+     0.72
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615617.jpg": [
+    [
+     "plastic",
+     0.797
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615630.jpg": [
+    [
+     "plastic",
+     0.908
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615643.jpg": [
+    [
+     "plastic",
+     0.954
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615656.jpg": [
+    [
+     "plastic",
+     0.952
+    ],
+    [
+     "film",
+     0.619
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615669.jpg": [
+    [
+     "metal",
+     0.951
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615681.jpg": [
+    [
+     "plastic",
+     0.954
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684615694.jpg": [
+    [
+     "plastic",
+     0.816
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684708160.jpg": [
+    [
+     "plastic",
+     0.811
+    ],
+    [
+     "paper",
+     0.349
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/03/1796684708174.jpg": [
+    [
+     "plastic",
+     0.656
+    ],
+    [
+     "paper",
+     0.566
+    ],
+    [
+     "plastic",
+     0.52
+    ],
+    [
+     "metal",
+     0.358
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305729.jpg": [
+    [
+     "metal",
+     0.797
+    ],
+    [
+     "plastic",
+     0.611
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305749.jpg": [
+    [
+     "metal",
+     0.723
+    ],
+    [
+     "plastic",
+     0.475
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305765.jpg": [
+    [
+     "metal",
+     0.85
+    ],
+    [
+     "plastic",
+     0.512
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305778.jpg": [
+    [
+     "metal",
+     0.952
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685305791.jpg": [
+    [
+     "plastic",
+     0.849
+    ],
+    [
+     "metal",
+     0.381
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402610.jpg": [
+    [
+     "metal",
+     0.877
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402623.jpg": [
+    [
+     "plastic",
+     0.948
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402636.jpg": [
+    [
+     "plastic",
+     0.826
+    ],
+    [
+     "metal",
+     0.438
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402649.jpg": [
+    [
+     "metal",
+     0.797
+    ],
+    [
+     "plastic",
+     0.611
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/04/1796685402662.jpg": [
+    [
+     "plastic",
+     0.849
+    ],
+    [
+     "metal",
+     0.381
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485833.jpg": [
+    [
+     "paper",
+     0.867
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485851.jpg": [
+    [
+     "plastic",
+     0.977
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485865.jpg": [
+    [
+     "film",
+     0.781
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485878.jpg": [
+    [
+     "film",
+     0.785
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685485894.jpg": [
+    [
+     "paper",
+     0.717
+    ],
+    [
+     "film",
+     0.714
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685578872.jpg": [
+    [
+     "plastic",
+     0.921
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685578889.jpg": [
+    [
+     "plastic",
+     0.926
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685578904.jpg": [
+    [
+     "plastic",
+     0.929
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685578918.jpg": [
+    [
+     "plastic",
+     0.976
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685622241.jpg": [
+    [
+     "metal",
+     0.843
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685622258.jpg": [
+    [
+     "plastic",
+     0.919
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/05/1796685622273.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754709939.jpg": [
+    [
+     "film",
+     0.632
+    ],
+    [
+     "film",
+     0.576
+    ],
+    [
+     "film",
+     0.554
+    ],
+    [
+     "film",
+     0.546
+    ],
+    [
+     "film",
+     0.486
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754709957.jpg": [
+    [
+     "metal",
+     0.812
+    ],
+    [
+     "film",
+     0.296
+    ],
+    [
+     "film",
+     0.262
+    ],
+    [
+     "film",
+     0.254
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754709972.jpg": [
+    [
+     "metal",
+     0.94
+    ],
+    [
+     "film",
+     0.269
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754709986.jpg": [
+    [
+     "plastic",
+     0.694
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754710000.jpg": [
+    [
+     "plastic",
+     0.92
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754710013.jpg": [
+    [
+     "metal",
+     0.949
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/06/1796754710027.jpg": [
+    [
+     "plastic",
+     0.909
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778861.jpg": [
+    [
+     "metal",
+     0.717
+    ],
+    [
+     "plastic",
+     0.279
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778878.jpg": [
+    [
+     "metal",
+     0.404
+    ],
+    [
+     "film",
+     0.371
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778892.jpg": [
+    [
+     "paper",
+     0.417
+    ],
+    [
+     "paper",
+     0.393
+    ],
+    [
+     "metal",
+     0.365
+    ],
+    [
+     "plastic",
+     0.329
+    ],
+    [
+     "paper",
+     0.291
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778906.jpg": [
+    [
+     "metal",
+     0.919
+    ],
+    [
+     "plastic",
+     0.296
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778920.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778934.jpg": [
+    [
+     "plastic",
+     0.659
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778950.jpg": [
+    [
+     "metal",
+     0.956
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/07/1796754778964.jpg": [
+    [
+     "metal",
+     0.718
+    ],
+    [
+     "plastic",
+     0.313
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872376.jpg": [
+    [
+     "plastic",
+     0.768
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872392.jpg": [
+    [
+     "metal",
+     0.507
+    ],
+    [
+     "paper",
+     0.374
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872405.jpg": [
+    [
+     "paper",
+     0.554
+    ],
+    [
+     "film",
+     0.361
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872419.jpg": [
+    [
+     "metal",
+     0.857
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872433.jpg": [
+    [
+     "metal",
+     0.889
+    ],
+    [
+     "plastic",
+     0.512
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872446.jpg": [
+    [
+     "plastic",
+     0.753
+    ],
+    [
+     "film",
+     0.365
+    ],
+    [
+     "film",
+     0.351
+    ],
+    [
+     "film",
+     0.334
+    ],
+    [
+     "film",
+     0.298
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872460.jpg": [
+    [
+     "film",
+     0.473
+    ],
+    [
+     "film",
+     0.45
+    ],
+    [
+     "film",
+     0.392
+    ],
+    [
+     "film",
+     0.367
+    ],
+    [
+     "film",
+     0.325
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872474.jpg": [
+    [
+     "metal",
+     0.756
+    ],
+    [
+     "film",
+     0.405
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872488.jpg": [
+    [
+     "film",
+     0.784
+    ],
+    [
+     "film",
+     0.529
+    ],
+    [
+     "plastic",
+     0.526
+    ],
+    [
+     "film",
+     0.526
+    ],
+    [
+     "film",
+     0.504
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872501.jpg": [
+    [
+     "plastic",
+     0.911
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872515.jpg": [
+    [
+     "plastic",
+     0.937
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872528.jpg": [
+    [
+     "metal",
+     0.896
+    ],
+    [
+     "plastic",
+     0.739
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872542.jpg": [
+    [
+     "metal",
+     0.863
+    ],
+    [
+     "plastic",
+     0.494
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872556.jpg": [
+    [
+     "plastic",
+     0.664
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872570.jpg": [
+    [
+     "metal",
+     0.614
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/08/1796754872583.jpg": [
+    [
+     "metal",
+     0.648
+    ],
+    [
+     "paper",
+     0.354
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046212.jpg": [
+    [
+     "plastic",
+     0.415
+    ],
+    [
+     "paper",
+     0.396
+    ],
+    [
+     "film",
+     0.366
+    ],
+    [
+     "film",
+     0.333
+    ],
+    [
+     "film",
+     0.277
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046237.jpg": [
+    [
+     "paper",
+     0.737
+    ],
+    [
+     "film",
+     0.585
+    ],
+    [
+     "film",
+     0.439
+    ],
+    [
+     "paper",
+     0.394
+    ],
+    [
+     "film",
+     0.367
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046253.jpg": [
+    [
+     "film",
+     0.698
+    ],
+    [
+     "plastic",
+     0.674
+    ],
+    [
+     "film",
+     0.562
+    ],
+    [
+     "film",
+     0.27
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046267.jpg": [
+    [
+     "plastic",
+     0.903
+    ],
+    [
+     "film",
+     0.756
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046279.jpg": [
+    [
+     "plastic",
+     0.443
+    ],
+    [
+     "film",
+     0.361
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046291.jpg": [
+    [
+     "paper",
+     0.807
+    ],
+    [
+     "film",
+     0.471
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046304.jpg": [
+    [
+     "film",
+     0.566
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046316.jpg": [
+    [
+     "plastic",
+     0.965
+    ],
+    [
+     "metal",
+     0.284
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046329.jpg": [
+    [
+     "plastic",
+     0.963
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046341.jpg": [
+    [
+     "plastic",
+     0.945
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046354.jpg": [
+    [
+     "plastic",
+     0.835
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046366.jpg": [
+    [
+     "plastic",
+     0.914
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/metal/09/1796755046378.jpg": [
+    [
+     "plastic",
+     0.862
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863659.jpg": [
+    [
+     "metal",
+     0.976
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863679.jpg": [
+    [
+     "plastic",
+     0.915
+    ],
+    [
+     "other",
+     0.742
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863695.jpg": [
+    [
+     "film",
+     0.525
+    ],
+    [
+     "paper",
+     0.481
+    ],
+    [
+     "film",
+     0.325
+    ],
+    [
+     "film",
+     0.263
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863710.jpg": [
+    [
+     "paper",
+     0.497
+    ],
+    [
+     "film",
+     0.402
+    ],
+    [
+     "film",
+     0.348
+    ],
+    [
+     "paper",
+     0.347
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863726.jpg": [
+    [
+     "metal",
+     0.708
+    ],
+    [
+     "plastic",
+     0.501
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863741.jpg": [
+    [
+     "paper",
+     0.72
+    ],
+    [
+     "film",
+     0.266
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863755.jpg": [
+    [
+     "plastic",
+     0.975
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/01/1796638863769.jpg": [
+    [
+     "paper",
+     0.891
+    ],
+    [
+     "plastic",
+     0.589
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374594.jpg": [
+    [
+     "paper",
+     0.701
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374616.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374633.jpg": [],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374649.jpg": [
+    [
+     "metal",
+     0.363
+    ]
+   ],
+   "/content/drive/MyDrive/Dyplom_photos/other/02/1796681374663.jpg": [
+    [
+     "metal",
+     0.747
+    ],
+    [
+     "glass",
+     0.339
+    ]
+   ]
+  }
+ }
+}

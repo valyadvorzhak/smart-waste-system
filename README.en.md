@@ -229,13 +229,13 @@ Copies of the final JSON files used in the thesis are in `experiments/results/`.
 | 1: ladder E01–E09 (YOLO) | test mAP50 − E01 ≥ 0.05 and lower CI bound > 0 | best on validation is E07: 0.140 vs 0.140 | no |
 | 2: two-stage pipeline (YOLOv8s "waste" + YOLOv8n-cls) | same | 0.180 vs 0.140; difference 0.040, CI [0.003; 0.088] | no (significant but below threshold) |
 | 3: fraction classification, TrashNet | accuracy ≥ 0.85 | 0.953, CI [0.932; 0.971] | yes |
-| 3: fraction classification, own photos | accuracy ≥ 0.70 | see `own_test.json` (B_S3A) | no |
+| 3: fraction classification, own photos | accuracy ≥ 0.70 | 0.29, CI [0.18; 0.42] (450 photos, 52 items) | no |
 | 4: zero-shot YOLO-World (YOLOv8l-worldv2) | compared with E07 in one run | 0.219 vs 0.127; difference +0.092, CI [−0.017; 0.182], not significant; CPU 1369 ms vs 179 ms | – |
-| 5: RT-DETR-l (E10) | same as study 1 | 0.219 vs 0.144 (same run); difference +0.075, CI [0.032; 0.140]; CPU 1169 ms, T4 GPU 80 ms | yes for accuracy; misses the 200 ms CPU limit |
+| 5: RT-DETR-l (E10) | same as study 1 | 0.219 vs 0.144 (same run); difference +0.075, CI [0.032; 0.140]; CPU 1169 ms, T4 GPU 80–83 ms | yes for accuracy; misses the 200 ms CPU limit |
 
 The deployment recommendations that follow from these results:
 - **CPU-only edge node:** E07 (YOLOv8n), 45–117 ms per frame in ONNX.
-- **Node with a GPU:** RT-DETR-l (E10), 80 ms per frame on a T4.
+- **Node with a GPU:** RT-DETR-l (E10), about 80 ms per frame on a T4.
 
 The limits and conditions of use for each model are given in the model cards of the thesis (tables 3.15–3.16).
 

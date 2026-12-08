@@ -36,7 +36,7 @@ def tile(ax, img, dets, title, ok, gt_boxes=()):
     ax.imshow(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)); ax.set_xticks([]); ax.set_yticks([])
     for f, (x0, y0, x1, y1) in gt_boxes:
         ax.add_patch(Rectangle((x0, y0), x1 - x0, y1 - y0, fill=False, ec='lime', lw=1.4, ls='--'))
-    for i, (f, s, (x0, y0, x1, y1)) in enumerate(dets[:4]):
+    for i, (f, s, (x0, y0, x1, y1)) in reversed(list(enumerate(dets[:3]))):   # most confident box drawn last, so its label stays on top
         ax.add_patch(Rectangle((x0, y0), x1 - x0, y1 - y0, fill=False, ec=COL[f], lw=2.2 if i == 0 else 1.2))
         ax.text(x0, y0, f'{UA[f]} {s:.2f}'.replace('.', ','), color='white', fontsize=6.5, va='bottom',
                 bbox=dict(fc=COL[f], ec='none', pad=0.6, alpha=0.85))
@@ -79,7 +79,9 @@ for f in FR:
     for d in sorted(x for x in glob.glob(f'{PH}/{f}/*') if os.path.isdir(x)):
         for p in sorted(glob.glob(f'{d}/*')):
             if p.lower().endswith(EXT): data.append((p, f, f'{f}/{os.path.basename(d)}'))
-PRED = {k: {} for k in MODELS}; SUMMARY = {}
+PRED = {k: {} for k in MODELS}
+SUMMARY = json.load(open(f'{OUT}/gallery.json'))['summary'] if os.path.exists(f'{OUT}/gallery.json') else {}
+DONE = lambda name: os.path.exists(f'{OUT}/{name}')
 for k, m in MODELS.items():
     cands = []
     for p, f, item in data:
@@ -92,7 +94,8 @@ for k, m in MODELS.items():
     SUMMARY[k] = {'photos': len(cands), 'correct_all_photos': round(float(np.mean([c['ok'] for c in cands])), 3)}
     sel = pick(cands); items = []
     for c in sel:
-        img, s = small(cv2.imread(c['path'])); d = [(f_, sc, tuple(v * s for v in xy)) for f_, sc, xy in detect(m, img)]
+        full = cv2.imread(c['path']); img, s = small(full)          # boxes from the full image, scaled once
+        d = [(f_, sc, tuple(v * s for v in xy)) for f_, sc, xy in detect(m, full)]
         mark = '✓' if c['ok'] else '✗'
         items.append((img, d, f"еталон: {UA[c['frac']]} → {UA[c['pred']]} {mark}", c['ok']))
     grid(items, f'{OUT}/gal_photos_{k}.jpg')
@@ -106,7 +109,7 @@ LAB = {"VID_20261207_165808.mp4": "plastic/12", "VID_20261207_165824.mp4": "plas
        "VID_20261207_170421.mp4": "metal/03", "VID_20261207_170508.mp4": "metal/05", "VID_20261207_170540.mp4": "paper/02",
        "VID_20261207_170556.mp4": "paper/02", "VID_20261207_170605.mp4": "paper/01", "VID_20261207_170626.mp4": "paper/01", "VID_20261207_170741.mp4": "paper/02"}
 vc = []; m = MODELS['E10']
-for name in sorted(glob.glob(f'{PH}/VID_*.mp4')):
+for name in ([] if DONE('gal_video_E10.jpg') else sorted(glob.glob(f'{PH}/VID_*.mp4'))):
     base = os.path.basename(name)
     if base not in LAB: continue
     f = LAB[base].split('/')[0]; cap = cv2.VideoCapture(name); fps = cap.get(cv2.CAP_PROP_FPS) or 30; k = 0
@@ -118,18 +121,18 @@ for name in sorted(glob.glob(f'{PH}/VID_*.mp4')):
             if d: vc.append({'item': base, 'frac': f, 'pred': topf, 'ok': topf == f, 'score': d[0][1], 'img': fr, 'det': d, 't': k / fps})
         k += 1
     cap.release()
-SUMMARY['video_frames_E10'] = {'frames_with_detection': len(vc), 'correct': round(float(np.mean([c['ok'] for c in vc])), 3) if vc else None}
+if vc: SUMMARY['video_frames_E10'] = {'frames_with_detection': len(vc), 'correct': round(float(np.mean([c['ok'] for c in vc])), 3) if vc else None}
 sel = pick(vc, n_tiles=8, n_wrong=2)
-grid([(c['img'], c['det'], f"еталон: {UA[c['frac']]} → {UA[c['pred']]} {'✓' if c['ok'] else '✗'}", c['ok']) for c in sel], f'{OUT}/gal_video_E10.jpg')
-SUMMARY['video_frames_E10']['gallery'] = [{'video': c['item'], 't_s': round(c['t'], 1), 'truth': c['frac'], 'pred': c['pred'], 'ok': c['ok']} for c in sel]
-emit('VIDEO_E10', {kk: v for kk, v in SUMMARY['video_frames_E10'].items() if kk != 'gallery'}); del vc; gc.collect()
+if vc: grid([(c['img'], c['det'], f"еталон: {UA[c['frac']]} → {UA[c['pred']]} {'✓' if c['ok'] else '✗'}", c['ok']) for c in sel], f'{OUT}/gal_video_E10.jpg')
+if vc: SUMMARY['video_frames_E10']['gallery'] = [{'video': c['item'], 't_s': round(c['t'], 1), 'truth': c['frac'], 'pred': c['pred'], 'ok': c['ok']} for c in sel]
+emit('VIDEO_E10', {kk: v for kk, v in SUMMARY.get('video_frames_E10', {}).items() if kk != 'gallery'}); del vc; gc.collect()
 
 # ---------------- 3. TACO test images, E10 vs ground truth (needs cell 1: /content/data_v1) ----------------
 def iou(a, b):
     ix = max(0, min(a[2], b[2]) - max(a[0], b[0])); iy = max(0, min(a[3], b[3]) - max(a[1], b[1]))
     inter = ix * iy; u = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - inter
     return inter / u if u > 0 else 0.0
-if os.path.exists('/content/data_v1/test/images'):
+if os.path.exists('/content/data_v1/test/images') and not DONE('gal_taco_E10.jpg'):
     tc = []
     for p in sorted(glob.glob('/content/data_v1/test/images/*')):
         img = cv2.imread(p); h, w = img.shape[:2]; gt = []
@@ -153,14 +156,14 @@ if os.path.exists('/content/data_v1/test/images'):
     grid([(c['img'], c['det'], f"знайдено {c['tp']} з {c['n']}, хибних {c['nd'] - c['tp']}", c['ok'], c['gt']) for c in sel], f'{OUT}/gal_taco_E10.jpg')
     SUMMARY['taco_test_E10']['gallery'] = [{'image': os.path.basename(c['item']), 'tp': c['tp'], 'gt': c['n'], 'det': c['nd'], 'ok': c['ok']} for c in sel]
     emit('TACO_E10', {kk: v for kk, v in SUMMARY['taco_test_E10'].items() if kk != 'gallery'}); del tc; gc.collect()
-else:
+elif not DONE('gal_taco_E10.jpg'):
     print('TACO test images not found: run cell 1 first; TACO gallery skipped')
 
 # ---------------- 4. half-filled mesh containers (Dyplom_photos/half/<container>/*.jpg): qualitative only ----------------
 # No ground truth here: shows what the detector E10 and the segmentation model S01 (YOLOv8n-seg, cell 8) see inside a
 # half-filled mesh container; mask share is over the whole frame, not over the container opening (formula 2.13 needs it).
 HALF = sorted(p for p in glob.glob(f'{PH}/half/*/*') if p.lower().endswith(EXT))
-if HALF:
+if HALF and not DONE('gal_half_E10.jpg'):
     seg = YOLO(f'{ROOT}/runs/S01/weights/best.pt'); items = []; HS = []
     for p in HALF:
         img, _ = small(cv2.imread(p)); d = detect(MODELS['E10'], img)
