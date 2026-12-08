@@ -139,7 +139,7 @@ own_imgs = sorted(glob.glob(f'{OD}/train/images/*.jpg'))
 open(lst, 'w').write('\n'.join(own_imgs * 3) + '\n')    # own photos repeated x3 (small set)
 yaml.safe_dump({'path': '/', 'train': base_train + [lst], 'val': '/content/data_v1/valid/images', 'names': {i: n for i, n in enumerate(FR)}},
                open('/content/own_ft.yaml', 'w'))
-rid = 'E10'
+rid = 'OWN_FT'   # was 'E10' before 8.12.2026; renamed so that it cannot clash with E10 = RT-DETR (cell 13)
 if not os.path.exists(f'{ROOT}/runs/{rid}/weights/best.pt'):
     YOLO(W(BEST)).train(data='/content/own_ft.yaml', epochs=30, imgsz=640, batch=16, patience=10, seed=0, deterministic=True,
                         lr0=0.002, project=f'{ROOT}/runs', name=rid, exist_ok=True, verbose=False, plots=True, save_period=10)
