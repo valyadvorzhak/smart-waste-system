@@ -156,5 +156,26 @@ if os.path.exists('/content/data_v1/test/images'):
 else:
     print('TACO test images not found: run cell 1 first; TACO gallery skipped')
 
+# ---------------- 4. half-filled mesh containers (Dyplom_photos/half/<container>/*.jpg): qualitative only ----------------
+# No ground truth here: shows what the detector E10 and the segmentation model S01 (YOLOv8n-seg, cell 8) see inside a
+# half-filled mesh container; mask share is over the whole frame, not over the container opening (formula 2.13 needs it).
+HALF = sorted(p for p in glob.glob(f'{PH}/half/*/*') if p.lower().endswith(EXT))
+if HALF:
+    seg = YOLO(f'{ROOT}/runs/S01/weights/best.pt'); items = []; HS = []
+    for p in HALF:
+        img, _ = small(cv2.imread(p)); d = detect(MODELS['E10'], img)
+        with torch.inference_mode():
+            r = seg.predict(img, conf=CONF, imgsz=640, verbose=False, retina_masks=True)[0]
+        mk = (r.masks.data.cpu().numpy().max(0) > 0.5) if r.masks is not None else np.zeros(img.shape[:2], bool)
+        if mk.shape != img.shape[:2]: mk = cv2.resize(mk.astype(np.uint8), (img.shape[1], img.shape[0])) > 0
+        ov = img.copy(); ov[mk] = (0.55 * ov[mk] + 0.45 * np.array([180, 60, 200])).astype(np.uint8)   # magenta masks
+        cnt = {}
+        for f_, _, _ in d: cnt[f_] = cnt.get(f_, 0) + 1
+        main = max(cnt, key=cnt.get) if cnt else 'none'
+        HS.append({'photo': os.path.relpath(p, PH), 'objects': len(d), 'by_fraction': cnt, 'mask_share_frame': round(float(mk.mean()), 3)})
+        items.append((ov, d, f"{os.path.basename(os.path.dirname(p))}: {len(d)} об., переважно {UA[main]}", True))
+    grid(items[:12], f'{OUT}/gal_half_E10.jpg', ncol=3)
+    SUMMARY['half_containers'] = HS; emit('HALF', HS)
+
 json.dump({'summary': SUMMARY, 'predictions_top5': PRED}, open(f'{OUT}/gallery.json', 'w'), ensure_ascii=False, indent=1)
 emit('DONE', {'saved': sorted(os.listdir(OUT))}); print('=== END ===')
