@@ -8,7 +8,7 @@
 #     sorting-station classifier S3A (5 fractions, film reported separately) on the same photos, criterion >= 0.70.
 #  C. Own videos (Dyplom_photos/VID_*.mp4, labels given by the author): frames sampled at 5 fps, detector E07;
 #     every video is one episode (all sampled frames); rules: first hit (union) vs k of N with abstention,
-#     thresholds from cell 3; outcome per video: correct / wrong / abstain / nothing; descriptive (15 videos).
+#     thresholds from cell 3; outcome per video: correct / wrong / abstain / nothing; descriptive (16 videos).
 import os, glob, json, time
 import numpy as np, cv2, torch
 from ultralytics import YOLO, RTDETR
@@ -166,7 +166,7 @@ LAB = {"VID_20261207_165808.mp4": "plastic/12", "VID_20261207_165824.mp4": "plas
        "VID_20261207_165942.mp4": "metal/02", "VID_20261207_170006.mp4": "metal/02", "VID_20261207_170226.mp4": "glass/06",
        "VID_20261207_170244.mp4": "glass/06", "VID_20261207_170344.mp4": "other/02", "VID_20261207_170403.mp4": "metal/03",
        "VID_20261207_170421.mp4": "metal/03", "VID_20261207_170508.mp4": "metal/05", "VID_20261207_170540.mp4": "paper/02",
-       "VID_20261207_170556.mp4": "paper/02", "VID_20261207_170605.mp4": "paper/01", "VID_20261207_170626.mp4": "paper/01"}
+       "VID_20261207_170556.mp4": "paper/02", "VID_20261207_170605.mp4": "paper/01", "VID_20261207_170626.mp4": "paper/01", "VID_20261207_170741.mp4": "paper/02"}
 VID = {}; sheet = []
 for name in sorted(glob.glob(f'{PH}/VID_*.mp4')):
     base = os.path.basename(name); cap = cv2.VideoCapture(name); fps = cap.get(cv2.CAP_PROP_FPS) or 30
@@ -202,5 +202,18 @@ if sheet:
         ax.imshow(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)); ax.set_title(f"{base[13:19]} {LAB.get(base, '?')} → {top(s)} {s.max():.2f}", fontsize=8)
     fig.tight_layout(); fig.savefig(f'{OUT}/videos_sheet.jpg', dpi=110); plt.close(fig)
 
+# ---------------- D. GPU latency (batch 1, 640 px, PyTorch FP32), for the industrial scenario ----------------
+if torch.cuda.is_available():
+    def gpu_ms(model, n=50):
+        ims = TI[:n]
+        for p in ims[:10]: model.predict(p, imgsz=640, device=0, verbose=False)           # warm-up
+        t = []
+        for p in ims:
+            torch.cuda.synchronize(); t0 = time.perf_counter(); model.predict(p, imgsz=640, device=0, verbose=False)
+            torch.cuda.synchronize(); t.append((time.perf_counter() - t0) * 1000)
+        return round(float(np.median(t)), 1)
+    RES['D_gpu_ms_median'] = {k: gpu_ms(m) for k, m in MODELS.items()}
+    RES['D_gpu'] = torch.cuda.get_device_name(0)
+    emit('D_GPU', {'ms': RES['D_gpu_ms_median'], 'gpu': RES['D_gpu']})
 json.dump(RES, open(f'{OUT}/own_test.json', 'w'), ensure_ascii=False, indent=1)
 emit('DONE', {'saved': f'{OUT}/own_test.json'}); print('=== END ===')
